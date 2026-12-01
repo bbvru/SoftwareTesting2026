@@ -1,0 +1,326 @@
+
+[1/9] ./mvnw clean package && docker build
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------< de.campusshop:dispatch-manifest-hub >-----------------
+[INFO] Building dispatch-manifest-hub cw2
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.4.0:clean (default-clean) @ dispatch-manifest-hub ---
+[INFO] Deleting C:\Users\bbvru\OneDrive - University of Edinburgh\year 3\ILP\CW2 template\submission\source\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ dispatch-manifest-hub ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ dispatch-manifest-hub ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 40 source files with javac [debug parameters release 21] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ dispatch-manifest-hub ---
+[INFO] skip non existing resourceDirectory C:\Users\bbvru\OneDrive - University of Edinburgh\year 3\ILP\CW2 template\submission\source\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ dispatch-manifest-hub ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 8 source files with javac [debug parameters release 21] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.5.2:test (default-test) @ dispatch-manifest-hub ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running de.campusshop.dispatch.client.RestTariffClientTest
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+12:55:52.467 [main] WARN de.campusshop.dispatch.client.RestTariffClient -- No tariff for TRF-350
+12:55:52.483 [main] WARN de.campusshop.dispatch.client.RestTariffClient -- No tariff for TRF-1
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.924 s -- in de.campusshop.dispatch.client.RestTariffClientTest
+[INFO] Running de.campusshop.dispatch.client.SimulationTariffClientTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in de.campusshop.dispatch.client.SimulationTariffClientTest
+[INFO] Running de.campusshop.dispatch.controller.ShipmentApiIntegrationTest
+12:55:52.694 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [de.campusshop.dispatch.controller.ShipmentApiIntegrationTest]: ShipmentApiIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+12:55:52.972 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration de.campusshop.dispatch.DispatchApplication for test class de.campusshop.dispatch.controller.ShipmentApiIntegrationTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.4.1)
+
+2026-12-01T12:55:53.991Z  INFO 24412 --- [dispatch-manifest-hub] [           main] d.c.d.c.ShipmentApiIntegrationTest       : Starting ShipmentApiIntegrationTest using Java 21.0.12.1 with PID 24412 (started by bbvru in C:\Users\bbvru\OneDrive - University of Edinburgh\year 3\ILP\CW2 template\submission\source)
+2026-12-01T12:55:53.993Z  INFO 24412 --- [dispatch-manifest-hub] [           main] d.c.d.c.ShipmentApiIntegrationTest       : The following 1 profile is active: "inmemory"
+2026-12-01T12:55:57.812Z  INFO 24412 --- [dispatch-manifest-hub] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-01T12:55:57.814Z  INFO 24412 --- [dispatch-manifest-hub] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-01T12:55:57.842Z  INFO 24412 --- [dispatch-manifest-hub] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoints beneath base path '/actuator'
+2026-12-01T12:55:57.864Z  INFO 24412 --- [dispatch-manifest-hub] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 47 ms
+2026-12-01T12:55:57.975Z  INFO 24412 --- [dispatch-manifest-hub] [           main] d.c.d.c.ShipmentApiIntegrationTest       : Started ShipmentApiIntegrationTest in 4.775 seconds (process running for 7.539)
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build what is described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org/mockito/Mockito.html#0.3
+Java HotSpot(TM) 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+2026-12-01T12:55:59.754Z  INFO 24412 --- [dispatch-manifest-hub] [           main] d.c.d.s.ShipmentRegistrationService      : Registered shipment 8f643fd7-690f-4327-a464-5a6050c72766 for manifest 11111111-1111-4111-8111-111111111111 (2 parcels, total 16.99)
+2026-12-01T12:55:59.841Z  INFO 24412 --- [dispatch-manifest-hub] [           main] d.c.d.service.ShipmentQueryService       : Deleted shipment 8f643fd7-690f-4327-a464-5a6050c72766 and its archived manifest manifests/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa/8f643fd7-690f-4327-a464-5a6050c72766.json
+2026-12-01T12:55:59.866Z  INFO 24412 --- [dispatch-manifest-hub] [           main] d.c.d.s.ShipmentRegistrationService      : Registered shipment 09deb026-edf2-4065-a39e-c4d2ff832b32 for manifest 33333333-3333-4333-8333-333333333333 (1 parcels, total 8.25)
+2026-12-01T12:55:59.872Z  INFO 24412 --- [dispatch-manifest-hub] [           main] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 33333333-3333-4333-8333-333333333333 rejected
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 7.401 s -- in de.campusshop.dispatch.controller.ShipmentApiIntegrationTest
+[INFO] Running de.campusshop.dispatch.mapper.ManifestMapperTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.018 s -- in de.campusshop.dispatch.mapper.ManifestMapperTest
+[INFO] Running de.campusshop.dispatch.repository.DynamoShipmentRepositoryTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.379 s -- in de.campusshop.dispatch.repository.DynamoShipmentRepositoryTest
+[INFO] Running de.campusshop.dispatch.repository.S3ManifestArchiveTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.209 s -- in de.campusshop.dispatch.repository.S3ManifestArchiveTest
+[INFO] Running de.campusshop.dispatch.service.ChargeCalculatorTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.023 s -- in de.campusshop.dispatch.service.ChargeCalculatorTest
+[INFO] Running de.campusshop.dispatch.service.ShipmentRegistrationServiceTest
+2026-12-01T12:56:02.854Z  INFO 24412 --- [dispatch-manifest-hub] [           main] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 4b1d2c3e-5f60-4a71-8b92-a3b4c5d6e7f8 rejected
+2026-12-01T12:56:02.879Z ERROR 24412 --- [dispatch-manifest-hub] [           main] d.c.d.s.ShipmentRegistrationService      : DynamoDB write failed for shipment 5db97436-92f9-4c60-8c6d-ce0eacd88359; removing archived manifest manifests/9c8b7a65-4d3e-4f21-9a0b-1c2d3e4f5a6b/5db97436-92f9-4c60-8c6d-ce0eacd88359.json
+
+java.lang.IllegalStateException: DynamoDB down
+	at de.campusshop.dispatch.service.ShipmentRegistrationService.register(ShipmentRegistrationService.java:108) ~[classes/:na]
+	at de.campusshop.dispatch.service.ShipmentRegistrationServiceTest.lambda$failedIndexWriteRemovesTheArchivedManifest$1(ShipmentRegistrationServiceTest.java:141) ~[test-classes/:na]
+	at org.assertj.core.api.ThrowableAssert.catchThrowable(ThrowableAssert.java:63) ~[assertj-core-3.26.3.jar:na]
+	at org.assertj.core.api.AssertionsForClassTypes.catchThrowable(AssertionsForClassTypes.java:904) ~[assertj-core-3.26.3.jar:na]
+	at org.assertj.core.api.Assertions.catchThrowable(Assertions.java:1470) ~[assertj-core-3.26.3.jar:na]
+	at org.assertj.core.api.Assertions.assertThatThrownBy(Assertions.java:1313) ~[assertj-core-3.26.3.jar:na]
+	at de.campusshop.dispatch.service.ShipmentRegistrationServiceTest.failedIndexWriteRemovesTheArchivedManifest(ShipmentRegistrationServiceTest.java:141) ~[test-classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:767) ~[junit-platform-commons-1.11.4.jar:1.11.4]
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:147) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$8(TestMethodTestDescriptor.java:217) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:213) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:138) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:68) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:156) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:146) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:144) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:143) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:100) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596) ~[na:na]
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:160) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:146) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:144) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:143) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:100) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596) ~[na:na]
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:160) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:146) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:144) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:143) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:100) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198) ~[junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169) ~[junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93) ~[junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58) ~[junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141) ~[junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57) ~[junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103) ~[junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85) ~[junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47) ~[junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56) ~[surefire-junit-platform-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184) ~[surefire-junit-platform-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148) ~[surefire-junit-platform-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122) ~[surefire-junit-platform-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385) ~[surefire-booter-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162) ~[surefire-booter-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507) ~[surefire-booter-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495) ~[surefire-booter-3.5.2.jar:3.5.2]
+
+2026-12-01T12:56:02.905Z  WARN 24412 --- [dispatch-manifest-hub] [           main] d.c.d.s.ShipmentRegistrationService      : Parcel 2 (TRF-350) of shipment 7844786d-fd15-4703-82e4-1770b88064a7 is UNRATED
+2026-12-01T12:56:02.906Z  INFO 24412 --- [dispatch-manifest-hub] [           main] d.c.d.s.ShipmentRegistrationService      : Registered shipment 7844786d-fd15-4703-82e4-1770b88064a7 for manifest 4b1d2c3e-5f60-4a71-8b92-a3b4c5d6e7f8 (2 parcels, total 8.25)
+2026-12-01T12:56:02.930Z  INFO 24412 --- [dispatch-manifest-hub] [           main] d.c.d.s.ShipmentRegistrationService      : Registered shipment 0a83b9d9-b4f4-4eb1-a2e1-b4dd1b05a512 for manifest 4b1d2c3e-5f60-4a71-8b92-a3b4c5d6e7f8 (2 parcels, total 16.99)
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.310 s -- in de.campusshop.dispatch.service.ShipmentRegistrationServiceTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 31, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ dispatch-manifest-hub ---
+[INFO] Building jar: C:\Users\bbvru\OneDrive - University of Edinburgh\year 3\ILP\CW2 template\submission\source\target\dispatch-manifest-hub-cw2.jar
+[INFO] 
+[INFO] --- spring-boot:3.4.1:repackage (repackage) @ dispatch-manifest-hub ---
+[INFO] Replacing main artifact C:\Users\bbvru\OneDrive - University of Edinburgh\year 3\ILP\CW2 template\submission\source\target\dispatch-manifest-hub-cw2.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to C:\Users\bbvru\OneDrive - University of Edinburgh\year 3\ILP\CW2 template\submission\source\target\dispatch-manifest-hub-cw2.jar.original
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  24.332 s
+[INFO] Finished at: 2026-12-01T12:56:04Z
+[INFO] ------------------------------------------------------------------------
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 543B 0.0s done
+#1 DONE 0.1s
+
+#2 resolve image config for docker-image://docker.io/docker/dockerfile:1
+#2 DONE 3.7s
+
+#3 docker-image://docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
+#3 resolve docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183 0.0s done
+#3 CACHED
+
+#4 [internal] load metadata for docker.io/library/maven:3.9-eclipse-temurin-21
+#4 DONE 0.8s
+
+#5 [internal] load metadata for docker.io/library/eclipse-temurin:21-jre
+#5 DONE 1.4s
+
+#6 [internal] load .dockerignore
+#6 transferring context: 2B done
+#6 DONE 0.0s
+
+#7 [build 1/6] FROM docker.io/library/maven:3.9-eclipse-temurin-21@sha256:99e61abcff91a9b1333463bd8451fb18495d6eba9250ac66a338b518f8278320
+#7 resolve docker.io/library/maven:3.9-eclipse-temurin-21@sha256:99e61abcff91a9b1333463bd8451fb18495d6eba9250ac66a338b518f8278320 0.0s done
+#7 DONE 0.0s
+
+#8 [internal] load build context
+#8 transferring context: 95.47kB 0.0s done
+#8 DONE 0.1s
+
+#9 [build 2/6] WORKDIR /app
+#9 CACHED
+
+#10 [build 3/6] COPY pom.xml .
+#10 CACHED
+
+#11 [build 4/6] RUN mvn -q -B -DskipTests dependency:go-offline
+#11 CACHED
+
+#12 [build 5/6] COPY src ./src
+#12 CACHED
+
+#13 [build 6/6] RUN mvn -q -B -DskipTests clean package
+#13 CACHED
+
+#14 [stage-1 1/3] FROM docker.io/library/eclipse-temurin:21-jre@sha256:efbdac94c75eb3fb454923e1e312e3b4756a737bc2fc195b5d4d49f288c498b3
+#14 resolve docker.io/library/eclipse-temurin:21-jre@sha256:efbdac94c75eb3fb454923e1e312e3b4756a737bc2fc195b5d4d49f288c498b3 0.0s done
+#14 sha256:7818db99cc7954fb6ad5c09264c02157dd8740057a60ceb5702abffcea1f2a62 2.46kB / 2.46kB 0.1s done
+#14 sha256:b5b925f3272bbb975103b99ecfaf671fa0dd871232390e17bf0065fcdc5b51a5 157B / 157B 0.2s done
+#14 sha256:2d060c786d1df879b2af239777dc4c1b556aeaa32b836cbc262d75eef8538413 0B / 52.41MB 0.3s
+#14 sha256:93c9b995065d8ae0fd83cb5cc47b1d94433ab0ac0077a7d8a224c8821075245d 0B / 26.10MB 0.2s
+#14 sha256:2d060c786d1df879b2af239777dc4c1b556aeaa32b836cbc262d75eef8538413 3.15MB / 52.41MB 0.6s
+#14 sha256:2d060c786d1df879b2af239777dc4c1b556aeaa32b836cbc262d75eef8538413 7.34MB / 52.41MB 0.9s
+#14 sha256:93c9b995065d8ae0fd83cb5cc47b1d94433ab0ac0077a7d8a224c8821075245d 2.10MB / 26.10MB 0.9s
+#14 sha256:93c9b995065d8ae0fd83cb5cc47b1d94433ab0ac0077a7d8a224c8821075245d 4.19MB / 26.10MB 1.1s
+#14 sha256:2d060c786d1df879b2af239777dc4c1b556aeaa32b836cbc262d75eef8538413 10.49MB / 52.41MB 1.2s
+#14 sha256:93c9b995065d8ae0fd83cb5cc47b1d94433ab0ac0077a7d8a224c8821075245d 7.34MB / 26.10MB 1.4s
+#14 sha256:2d060c786d1df879b2af239777dc4c1b556aeaa32b836cbc262d75eef8538413 13.63MB / 52.41MB 1.5s
+#14 sha256:2d060c786d1df879b2af239777dc4c1b556aeaa32b836cbc262d75eef8538413 16.78MB / 52.41MB 1.7s
+#14 sha256:93c9b995065d8ae0fd83cb5cc47b1d94433ab0ac0077a7d8a224c8821075245d 10.49MB / 26.10MB 1.7s
+#14 sha256:93c9b995065d8ae0fd83cb5cc47b1d94433ab0ac0077a7d8a224c8821075245d 12.58MB / 26.10MB 1.8s
+#14 sha256:2d060c786d1df879b2af239777dc4c1b556aeaa32b836cbc262d75eef8538413 20.97MB / 52.41MB 2.1s
+#14 sha256:93c9b995065d8ae0fd83cb5cc47b1d94433ab0ac0077a7d8a224c8821075245d 15.73MB / 26.10MB 2.1s
+#14 sha256:2d060c786d1df879b2af239777dc4c1b556aeaa32b836cbc262d75eef8538413 25.17MB / 52.41MB 2.4s
+#14 sha256:93c9b995065d8ae0fd83cb5cc47b1d94433ab0ac0077a7d8a224c8821075245d 18.87MB / 26.10MB 2.4s
+#14 sha256:2d060c786d1df879b2af239777dc4c1b556aeaa32b836cbc262d75eef8538413 29.36MB / 52.41MB 2.7s
+#14 sha256:93c9b995065d8ae0fd83cb5cc47b1d94433ab0ac0077a7d8a224c8821075245d 20.97MB / 26.10MB 2.7s
+#14 sha256:93c9b995065d8ae0fd83cb5cc47b1d94433ab0ac0077a7d8a224c8821075245d 23.07MB / 26.10MB 2.9s
+#14 sha256:2d060c786d1df879b2af239777dc4c1b556aeaa32b836cbc262d75eef8538413 33.55MB / 52.41MB 3.0s
+#14 sha256:93c9b995065d8ae0fd83cb5cc47b1d94433ab0ac0077a7d8a224c8821075245d 25.17MB / 26.10MB 3.2s
+#14 sha256:2d060c786d1df879b2af239777dc4c1b556aeaa32b836cbc262d75eef8538413 38.80MB / 52.41MB 3.5s
+#14 sha256:93c9b995065d8ae0fd83cb5cc47b1d94433ab0ac0077a7d8a224c8821075245d 26.10MB / 26.10MB 3.3s done
+#14 extracting sha256:93c9b995065d8ae0fd83cb5cc47b1d94433ab0ac0077a7d8a224c8821075245d
+#14 sha256:2d060c786d1df879b2af239777dc4c1b556aeaa32b836cbc262d75eef8538413 44.04MB / 52.41MB 3.8s
+#14 sha256:2d060c786d1df879b2af239777dc4c1b556aeaa32b836cbc262d75eef8538413 49.28MB / 52.41MB 4.1s
+#14 sha256:2d060c786d1df879b2af239777dc4c1b556aeaa32b836cbc262d75eef8538413 52.41MB / 52.41MB 4.3s done
+#14 extracting sha256:93c9b995065d8ae0fd83cb5cc47b1d94433ab0ac0077a7d8a224c8821075245d 0.9s done
+#14 extracting sha256:2d060c786d1df879b2af239777dc4c1b556aeaa32b836cbc262d75eef8538413
+#14 extracting sha256:2d060c786d1df879b2af239777dc4c1b556aeaa32b836cbc262d75eef8538413 0.8s done
+#14 DONE 5.2s
+
+#14 [stage-1 1/3] FROM docker.io/library/eclipse-temurin:21-jre@sha256:efbdac94c75eb3fb454923e1e312e3b4756a737bc2fc195b5d4d49f288c498b3
+#14 extracting sha256:b5b925f3272bbb975103b99ecfaf671fa0dd871232390e17bf0065fcdc5b51a5 0.0s done
+#14 extracting sha256:7818db99cc7954fb6ad5c09264c02157dd8740057a60ceb5702abffcea1f2a62 0.0s done
+#14 DONE 5.3s
+
+#15 [stage-1 2/3] WORKDIR /app
+#15 DONE 0.3s
+
+#16 [stage-1 3/3] COPY --from=build /app/target/*.jar app.jar
+#16 DONE 0.3s
+
+#17 exporting to image
+#17 exporting layers
+#17 exporting layers 1.3s done
+#17 exporting manifest sha256:1fe6ff63c5fa1668c4527ed0f88b1b5984b322dbd9f391e1451f07a94f8f8857 0.0s done
+#17 exporting config sha256:2c61762e9c972d2eda2216ba524bc127a6280d4382defaa8af14f4c513331ba1 0.0s done
+#17 exporting attestation manifest sha256:94da32f26ca24b9ca6c41a4a1c4899bba363676695736865c4795a84f0e5f2e6 0.0s done
+#17 exporting manifest list sha256:45670dcce20605931f4504d05daa0b23b27c10e62d71bd4e750ffb32e660958a 0.0s done
+#17 naming to docker.io/library/ilp:cw2 done
+#17 unpacking to docker.io/library/ilp:cw2
+#17 unpacking to docker.io/library/ilp:cw2 2.1s done
+#17 DONE 3.5s
+  OK    image ilp:cw2 built
+
+[2/9] docker save (the tar that goes into your submission zip)
+  OK    ilp_submission_image.tar written (150M)
+
+[3/9] docker rmi + docker load (the marker only ever sees the tar)
+  OK    image restored from the tar alone
+
+[4/9] docker compose up localstack + aws-init + tariff-service (marking mode)
+ Network source_default Creating 
+ Network source_default Created 
+ Container source-tariff-service-1 Creating 
+ Container source-localstack-1 Creating 
+ Container source-tariff-service-1 Created 
+ Container source-localstack-1 Created 
+ Container source-aws-init-1 Creating 
+ Container source-aws-init-1 Created 
+ Container source-tariff-service-1 Starting 
+ Container source-localstack-1 Starting 
+ Container source-tariff-service-1 Started 
+ Container source-localstack-1 Started 
+ Container source-localstack-1 Waiting 
+ Container source-localstack-1 Healthy 
+ Container source-aws-init-1 Starting 
+ Container source-aws-init-1 Started 
+  OK    LocalStack up, bucket + table created, tariff service running
+
+[5/9] docker run on the Compose network (marker-style env vars)
+  OK    container ilp-marker-test running, service under test: http://localhost:32771
+
+[6/9] waiting for GET /actuator/health = UP (timeout 90s)
+  OK    service is UP
+
+[7/9] POST /dispatch/manifests (marked request P3)
+  OK    P3: 201 — response matches the spec sample
+
+[8/9] GET /carriers/{carrierId}/shipments (the shipment is indexed, P7)
+  OK    P7: 200 — response matches the spec sample
+
+[9/9] teardown
+
+  OK    container and environment removed (the marker discards them too)
+RESULT: PASSED — ilp_submission_image.tar reproduces the marker's run end to end; finish with the checklist in Appendix H.
