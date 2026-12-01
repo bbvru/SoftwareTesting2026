@@ -1,0 +1,13 @@
+# Maven build output
+target/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Docker image export (ilp_submission_image.tar is far over GitHub's 100 MB limit)
+*.tar
+
+# OS files
+.DS_Store
+Thumbs.db
