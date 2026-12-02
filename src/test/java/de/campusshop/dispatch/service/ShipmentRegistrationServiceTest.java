@@ -147,6 +147,21 @@ class ShipmentRegistrationServiceTest {
         verify(archive).remove(key.getValue()); // the same object is removed again
     }
 
+    // T1 (R8): a failure while pricing, after archiving, must also remove the archived manifest
+    @Test
+    void failureWhilePricingRemovesTheArchivedManifest() {
+        Tariff broken = new Tariff("TRF-1", "Standard", null, new BigDecimal("1.20"), new BigDecimal("0.10"));
+        when(tariffClient.findTariff("TRF-1")).thenReturn(Optional.of(broken)); // baseFee missing
+
+        assertThatThrownBy(() -> service.register(manifest("TRF-1", "TRF-2"), rawManifest))
+                .isInstanceOf(NullPointerException.class);
+
+        ArgumentCaptor<String> key = ArgumentCaptor.forClass(String.class);
+        verify(archive).archive(key.capture(), eq(rawManifest));
+        verify(archive).remove(key.getValue());   // fails today: nothing removes it
+        verify(shipments, never()).put(any());
+    }
+
     /** A manifest with two parcels: the first weighs 2.5 kg, the second 0.8 kg. */
     private static DispatchManifest manifest(String firstCode, String secondCode) {
         return new DispatchManifest(MANIFEST_NO,
