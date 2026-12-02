@@ -1,0 +1,602 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------< de.campusshop:dispatch-manifest-hub >-----------------
+[INFO] Building dispatch-manifest-hub cw2
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (prepare-agent) @ dispatch-manifest-hub ---
+[INFO] argLine set to "-javaagent:C:\\Users\\bbvru\\.m2\\repository\\org\\jacoco\\org.jacoco.agent\\0.8.12\\org.jacoco.agent-0.8.12-runtime.jar=destfile=C:\\Users\\bbvru\\OneDrive - University of Edinburgh\\year 3\\ILP\\CW2 template\\submission\\source\\target\\jacoco.exec"
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ dispatch-manifest-hub ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ dispatch-manifest-hub ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 40 source files with javac [debug parameters release 21] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ dispatch-manifest-hub ---
+[INFO] skip non existing resourceDirectory C:\Users\bbvru\OneDrive - University of Edinburgh\year 3\ILP\CW2 template\submission\source\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ dispatch-manifest-hub ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 9 source files with javac [debug parameters release 21] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.5.2:test (default-test) @ dispatch-manifest-hub ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running de.campusshop.dispatch.client.RestTariffClientTest
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+15:11:22.553 [main] WARN de.campusshop.dispatch.client.RestTariffClient -- No tariff for TRF-350: tariff service answered HTTP 404
+15:11:22.573 [main] WARN de.campusshop.dispatch.client.RestTariffClient -- No tariff for TRF-350: tariff service answered HTTP 404
+15:11:22.599 [main] WARN de.campusshop.dispatch.client.RestTariffClient -- No tariff for TRF-1: tariff service answered HTTP 500
+15:11:22.610 [main] WARN de.campusshop.dispatch.client.RestTariffClient -- No tariff for TRF-1: tariff service answered HTTP 500
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.788 s -- in de.campusshop.dispatch.client.RestTariffClientTest
+[INFO] Running de.campusshop.dispatch.client.SimulationTariffClientTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 s -- in de.campusshop.dispatch.client.SimulationTariffClientTest
+[INFO] Running de.campusshop.dispatch.controller.ShipmentApiIntegrationTest
+15:11:23.028 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [de.campusshop.dispatch.controller.ShipmentApiIntegrationTest]: ShipmentApiIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+15:11:23.515 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration de.campusshop.dispatch.DispatchApplication for test class de.campusshop.dispatch.controller.ShipmentApiIntegrationTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.4.1)
+
+2026-12-02T15:11:25.047Z  INFO 10792 --- [dispatch-manifest-hub] [           main] d.c.d.c.ShipmentApiIntegrationTest       : Starting ShipmentApiIntegrationTest using Java 21.0.12.1 with PID 10792 (started by bbvru in C:\Users\bbvru\OneDrive - University of Edinburgh\year 3\ILP\CW2 template\submission\source)
+2026-12-02T15:11:25.050Z  INFO 10792 --- [dispatch-manifest-hub] [           main] d.c.d.c.ShipmentApiIntegrationTest       : The following 1 profile is active: "inmemory"
+2026-12-02T15:11:30.122Z  INFO 10792 --- [dispatch-manifest-hub] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-02T15:11:30.127Z  INFO 10792 --- [dispatch-manifest-hub] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-02T15:11:30.165Z  INFO 10792 --- [dispatch-manifest-hub] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoints beneath base path '/actuator'
+2026-12-02T15:11:30.186Z  INFO 10792 --- [dispatch-manifest-hub] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 56 ms
+2026-12-02T15:11:30.308Z  INFO 10792 --- [dispatch-manifest-hub] [           main] d.c.d.c.ShipmentApiIntegrationTest       : Started ShipmentApiIntegrationTest in 6.396 seconds (process running for 11.922)
+2026-12-02T15:11:33.139Z  INFO 10792 --- [dispatch-manifest-hub] [           main] d.c.d.s.ShipmentRegistrationService      : Registered shipment c9215b6c-3392-4fcc-9eb7-9fee469190e2 for manifest 11111111-1111-4111-8111-111111111111 (2 parcels, total 16.99)
+2026-12-02T15:11:33.290Z  INFO 10792 --- [dispatch-manifest-hub] [           main] d.c.d.service.ShipmentQueryService       : Deleted shipment c9215b6c-3392-4fcc-9eb7-9fee469190e2 and its archived manifest manifests/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa/c9215b6c-3392-4fcc-9eb7-9fee469190e2.json
+2026-12-02T15:11:33.323Z  INFO 10792 --- [dispatch-manifest-hub] [           main] d.c.d.s.ShipmentRegistrationService      : Registered shipment d9f68b8c-05bc-4a44-a960-764fbe923bb0 for manifest 33333333-3333-4333-8333-333333333333 (1 parcels, total 8.25)
+2026-12-02T15:11:33.330Z  INFO 10792 --- [dispatch-manifest-hub] [           main] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 33333333-3333-4333-8333-333333333333 rejected
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 10.77 s -- in de.campusshop.dispatch.controller.ShipmentApiIntegrationTest
+[INFO] Running de.campusshop.dispatch.mapper.ManifestMapperTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.030 s -- in de.campusshop.dispatch.mapper.ManifestMapperTest
+[INFO] Running de.campusshop.dispatch.repository.DynamoShipmentRepositoryTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.408 s -- in de.campusshop.dispatch.repository.DynamoShipmentRepositoryTest
+[INFO] Running de.campusshop.dispatch.repository.S3ManifestArchiveTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.459 s -- in de.campusshop.dispatch.repository.S3ManifestArchiveTest
+[INFO] Running de.campusshop.dispatch.service.ChargeCalculatorTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.020 s -- in de.campusshop.dispatch.service.ChargeCalculatorTest
+[INFO] Running de.campusshop.dispatch.service.ConcurrentRegistrationTest
+2026-12-02T15:11:37.519Z  INFO 10792 --- [dispatch-manifest-hub] [pool-2-thread-1] d.c.d.s.ShipmentRegistrationService      : Registered shipment f78f5601-7fb0-41bd-b573-477f3a37c9d8 for manifest 2fc7fb5c-f2e4-4c72-954b-00bcc4425f45 (1 parcels, total 8.25)
+2026-12-02T15:11:37.520Z  INFO 10792 --- [dispatch-manifest-hub] [pool-2-thread-2] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 2fc7fb5c-f2e4-4c72-954b-00bcc4425f45 rejected
+2026-12-02T15:11:37.527Z  INFO 10792 --- [dispatch-manifest-hub] [pool-3-thread-2] d.c.d.s.ShipmentRegistrationService      : Registered shipment 8acf6fcc-c05a-44b8-bd47-58e6da5a02b7 for manifest 407d8da6-1b56-4fc4-b498-a4ac13ba2a9e (1 parcels, total 8.25)
+2026-12-02T15:11:37.530Z  INFO 10792 --- [dispatch-manifest-hub] [pool-3-thread-1] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 407d8da6-1b56-4fc4-b498-a4ac13ba2a9e rejected
+2026-12-02T15:11:37.534Z  INFO 10792 --- [dispatch-manifest-hub] [pool-4-thread-1] d.c.d.s.ShipmentRegistrationService      : Registered shipment 3953c00b-f66e-4bd1-8a50-3a0f231f0e8f for manifest bba64ffc-7f9f-4581-8f58-a5a47b5746d7 (1 parcels, total 8.25)
+2026-12-02T15:11:37.535Z  INFO 10792 --- [dispatch-manifest-hub] [pool-4-thread-2] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest bba64ffc-7f9f-4581-8f58-a5a47b5746d7 rejected
+2026-12-02T15:11:37.538Z  INFO 10792 --- [dispatch-manifest-hub] [pool-5-thread-1] d.c.d.s.ShipmentRegistrationService      : Registered shipment b638d21b-96d4-49e9-bc79-bf61d73e6b86 for manifest d0468126-123f-4671-b641-9dd740360d94 (1 parcels, total 8.25)
+2026-12-02T15:11:37.543Z  INFO 10792 --- [dispatch-manifest-hub] [pool-5-thread-2] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest d0468126-123f-4671-b641-9dd740360d94 rejected
+2026-12-02T15:11:37.546Z  INFO 10792 --- [dispatch-manifest-hub] [pool-6-thread-2] d.c.d.s.ShipmentRegistrationService      : Registered shipment 4b107c1d-94ab-45ef-b178-dff6419b3720 for manifest 80e8f507-75f8-4714-931c-87f3ae09790e (1 parcels, total 8.25)
+2026-12-02T15:11:37.547Z  INFO 10792 --- [dispatch-manifest-hub] [pool-6-thread-1] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 80e8f507-75f8-4714-931c-87f3ae09790e rejected
+2026-12-02T15:11:37.550Z  INFO 10792 --- [dispatch-manifest-hub] [pool-7-thread-1] d.c.d.s.ShipmentRegistrationService      : Registered shipment d8fabd06-77f7-4a10-a70b-c344b80760ea for manifest e5110471-b462-4ecc-b14e-e2286c3789c4 (1 parcels, total 8.25)
+2026-12-02T15:11:37.551Z  INFO 10792 --- [dispatch-manifest-hub] [pool-7-thread-2] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest e5110471-b462-4ecc-b14e-e2286c3789c4 rejected
+2026-12-02T15:11:37.554Z  INFO 10792 --- [dispatch-manifest-hub] [pool-8-thread-1] d.c.d.s.ShipmentRegistrationService      : Registered shipment e8a0c5b4-940a-4d84-8f89-73dceb958aee for manifest 155f0ab3-27ac-46f7-a019-eeae0cef79a3 (1 parcels, total 8.25)
+2026-12-02T15:11:37.554Z  INFO 10792 --- [dispatch-manifest-hub] [pool-8-thread-2] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 155f0ab3-27ac-46f7-a019-eeae0cef79a3 rejected
+2026-12-02T15:11:37.555Z  INFO 10792 --- [dispatch-manifest-hub] [pool-9-thread-1] d.c.d.s.ShipmentRegistrationService      : Registered shipment d4d27891-9b70-4c73-a6a9-8c3da6d2e9f8 for manifest f808485b-2000-4b66-9f43-c46a28f49036 (1 parcels, total 8.25)
+2026-12-02T15:11:37.556Z  INFO 10792 --- [dispatch-manifest-hub] [pool-9-thread-2] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest f808485b-2000-4b66-9f43-c46a28f49036 rejected
+2026-12-02T15:11:37.557Z  INFO 10792 --- [dispatch-manifest-hub] [ool-10-thread-2] d.c.d.s.ShipmentRegistrationService      : Registered shipment 18634239-4e72-4876-bdb1-98b8a82eaedb for manifest ec5c9e51-efcc-44c0-8ded-9c2854dd2841 (1 parcels, total 8.25)
+2026-12-02T15:11:37.558Z  INFO 10792 --- [dispatch-manifest-hub] [ool-10-thread-1] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest ec5c9e51-efcc-44c0-8ded-9c2854dd2841 rejected
+2026-12-02T15:11:37.560Z  INFO 10792 --- [dispatch-manifest-hub] [ool-11-thread-1] d.c.d.s.ShipmentRegistrationService      : Registered shipment d9a21028-bd2d-4a67-bda2-8f51fcb71bb0 for manifest a35c13cd-89d6-4467-a119-2849b18691f7 (1 parcels, total 8.25)
+2026-12-02T15:11:37.560Z  INFO 10792 --- [dispatch-manifest-hub] [ool-11-thread-2] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest a35c13cd-89d6-4467-a119-2849b18691f7 rejected
+2026-12-02T15:11:37.562Z  INFO 10792 --- [dispatch-manifest-hub] [ool-12-thread-1] d.c.d.s.ShipmentRegistrationService      : Registered shipment 2f7be56b-ceab-4f89-86ae-632a8a222d0c for manifest aaa4ed63-030c-4d1e-b359-ff18cdd666a3 (1 parcels, total 8.25)
+2026-12-02T15:11:37.563Z  INFO 10792 --- [dispatch-manifest-hub] [ool-12-thread-2] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest aaa4ed63-030c-4d1e-b359-ff18cdd666a3 rejected
+2026-12-02T15:11:37.565Z  INFO 10792 --- [dispatch-manifest-hub] [ool-13-thread-1] d.c.d.s.ShipmentRegistrationService      : Registered shipment 8c37254e-7a00-4f77-bf00-c2d59fa63803 for manifest 0a907194-8a10-470b-a1c5-0aefe6267b91 (1 parcels, total 8.25)
+2026-12-02T15:11:37.568Z  INFO 10792 --- [dispatch-manifest-hub] [ool-13-thread-2] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 0a907194-8a10-470b-a1c5-0aefe6267b91 rejected
+2026-12-02T15:11:37.570Z  INFO 10792 --- [dispatch-manifest-hub] [ool-14-thread-2] d.c.d.s.ShipmentRegistrationService      : Registered shipment 394bf23f-18a1-4f9b-aa23-cd4b2087c320 for manifest 0c85daa6-08cb-45bf-b3d0-314c17b38a3a (1 parcels, total 8.25)
+2026-12-02T15:11:37.571Z  INFO 10792 --- [dispatch-manifest-hub] [ool-14-thread-1] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 0c85daa6-08cb-45bf-b3d0-314c17b38a3a rejected
+2026-12-02T15:11:37.574Z  INFO 10792 --- [dispatch-manifest-hub] [ool-15-thread-2] d.c.d.s.ShipmentRegistrationService      : Registered shipment 194d7b73-c30e-44d0-bbdf-ec0a09e211ed for manifest c3c25016-4f09-46a5-a561-cdc675d783e1 (1 parcels, total 8.25)
+2026-12-02T15:11:37.575Z  INFO 10792 --- [dispatch-manifest-hub] [ool-15-thread-1] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest c3c25016-4f09-46a5-a561-cdc675d783e1 rejected
+2026-12-02T15:11:37.579Z  INFO 10792 --- [dispatch-manifest-hub] [ool-16-thread-1] d.c.d.s.ShipmentRegistrationService      : Registered shipment 5ab28c4b-c2be-496f-9932-0d24e4e28e2a for manifest 8d4d6f75-64a7-4b12-8aad-655cbb79f7e4 (1 parcels, total 8.25)
+2026-12-02T15:11:37.580Z  INFO 10792 --- [dispatch-manifest-hub] [ool-16-thread-2] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 8d4d6f75-64a7-4b12-8aad-655cbb79f7e4 rejected
+2026-12-02T15:11:37.580Z  INFO 10792 --- [dispatch-manifest-hub] [ool-17-thread-1] d.c.d.s.ShipmentRegistrationService      : Registered shipment 4c1c4953-6606-410b-924a-4b335b9c9c52 for manifest fb6ee291-8585-4d18-a42a-93a9c2df984e (1 parcels, total 8.25)
+2026-12-02T15:11:37.582Z  INFO 10792 --- [dispatch-manifest-hub] [ool-17-thread-2] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest fb6ee291-8585-4d18-a42a-93a9c2df984e rejected
+2026-12-02T15:11:37.583Z  INFO 10792 --- [dispatch-manifest-hub] [ool-18-thread-1] d.c.d.s.ShipmentRegistrationService      : Registered shipment a851eb53-2140-4cc5-b7de-ba78999cf470 for manifest e9ad77b5-35a5-4fa5-a2d3-e6c7f9b01d37 (1 parcels, total 8.25)
+2026-12-02T15:11:37.584Z  INFO 10792 --- [dispatch-manifest-hub] [ool-18-thread-2] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest e9ad77b5-35a5-4fa5-a2d3-e6c7f9b01d37 rejected
+2026-12-02T15:11:37.586Z  INFO 10792 --- [dispatch-manifest-hub] [ool-19-thread-1] d.c.d.s.ShipmentRegistrationService      : Registered shipment aed23f13-0411-424a-9299-fc877ae982a6 for manifest 4dd7ff2f-6464-41c8-87b7-33b33416f3c4 (1 parcels, total 8.25)
+2026-12-02T15:11:37.587Z  INFO 10792 --- [dispatch-manifest-hub] [ool-19-thread-2] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 4dd7ff2f-6464-41c8-87b7-33b33416f3c4 rejected
+2026-12-02T15:11:37.588Z  INFO 10792 --- [dispatch-manifest-hub] [ool-20-thread-1] d.c.d.s.ShipmentRegistrationService      : Registered shipment 3921e48c-dcfd-4a7d-bb16-edf19016a210 for manifest d1aaf3b9-b1cd-4107-af46-c8c9ee5a3c56 (1 parcels, total 8.25)
+2026-12-02T15:11:37.589Z  INFO 10792 --- [dispatch-manifest-hub] [ool-20-thread-2] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest d1aaf3b9-b1cd-4107-af46-c8c9ee5a3c56 rejected
+2026-12-02T15:11:37.591Z  INFO 10792 --- [dispatch-manifest-hub] [ool-21-thread-1] d.c.d.s.ShipmentRegistrationService      : Registered shipment 50baa7a4-fe95-463c-8d7b-1e8660f1417d for manifest 5ad3365e-6bf8-41fe-a51d-d8988942c458 (1 parcels, total 8.25)
+2026-12-02T15:11:37.592Z  INFO 10792 --- [dispatch-manifest-hub] [ool-21-thread-2] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 5ad3365e-6bf8-41fe-a51d-d8988942c458 rejected
+M3: 2 threads -> 0 of 20 repetitions registered the manifest more than once
+2026-12-02T15:11:37.613Z  INFO 10792 --- [dispatch-manifest-hub] [ool-22-thread-1] d.c.d.s.ShipmentRegistrationService      : Registered shipment 909a07f9-d1cb-44bd-975c-77d4abb9cb5e for manifest 642f6188-9206-4313-ad64-6144382e8354 (1 parcels, total 8.25)
+2026-12-02T15:11:37.614Z  INFO 10792 --- [dispatch-manifest-hub] [ool-22-thread-4] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 642f6188-9206-4313-ad64-6144382e8354 rejected
+2026-12-02T15:11:37.615Z  INFO 10792 --- [dispatch-manifest-hub] [ool-22-thread-5] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 642f6188-9206-4313-ad64-6144382e8354 rejected
+2026-12-02T15:11:37.616Z  INFO 10792 --- [dispatch-manifest-hub] [ool-22-thread-3] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 642f6188-9206-4313-ad64-6144382e8354 rejected
+2026-12-02T15:11:37.617Z  INFO 10792 --- [dispatch-manifest-hub] [ool-22-thread-2] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 642f6188-9206-4313-ad64-6144382e8354 rejected
+2026-12-02T15:11:37.620Z  INFO 10792 --- [dispatch-manifest-hub] [ool-23-thread-1] d.c.d.s.ShipmentRegistrationService      : Registered shipment e32a8c08-d1e6-4fc0-bbbd-2cf98797d62f for manifest 9a87a436-3e83-4c08-96c7-f1e45e43266a (1 parcels, total 8.25)
+2026-12-02T15:11:37.620Z  INFO 10792 --- [dispatch-manifest-hub] [ool-23-thread-2] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 9a87a436-3e83-4c08-96c7-f1e45e43266a rejected
+2026-12-02T15:11:37.620Z  INFO 10792 --- [dispatch-manifest-hub] [ool-23-thread-5] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 9a87a436-3e83-4c08-96c7-f1e45e43266a rejected
+2026-12-02T15:11:37.620Z  INFO 10792 --- [dispatch-manifest-hub] [ool-23-thread-4] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 9a87a436-3e83-4c08-96c7-f1e45e43266a rejected
+2026-12-02T15:11:37.621Z  INFO 10792 --- [dispatch-manifest-hub] [ool-23-thread-3] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 9a87a436-3e83-4c08-96c7-f1e45e43266a rejected
+2026-12-02T15:11:37.624Z  INFO 10792 --- [dispatch-manifest-hub] [ool-24-thread-1] d.c.d.s.ShipmentRegistrationService      : Registered shipment 256823d2-dee8-45cf-9ac9-3186ba0a60e1 for manifest a62e0400-451d-4c8d-8667-75b3d63e03b8 (1 parcels, total 8.25)
+2026-12-02T15:11:37.624Z  INFO 10792 --- [dispatch-manifest-hub] [ool-24-thread-5] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest a62e0400-451d-4c8d-8667-75b3d63e03b8 rejected
+2026-12-02T15:11:37.624Z  INFO 10792 --- [dispatch-manifest-hub] [ool-24-thread-4] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest a62e0400-451d-4c8d-8667-75b3d63e03b8 rejected
+2026-12-02T15:11:37.625Z  INFO 10792 --- [dispatch-manifest-hub] [ool-24-thread-3] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest a62e0400-451d-4c8d-8667-75b3d63e03b8 rejected
+2026-12-02T15:11:37.626Z  INFO 10792 --- [dispatch-manifest-hub] [ool-24-thread-2] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest a62e0400-451d-4c8d-8667-75b3d63e03b8 rejected
+2026-12-02T15:11:37.628Z  INFO 10792 --- [dispatch-manifest-hub] [ool-25-thread-3] d.c.d.s.ShipmentRegistrationService      : Registered shipment 10a27a7d-13f5-4507-8ac4-4ad6131f23fc for manifest 3275a6ac-2782-428a-b6f9-333297abe996 (1 parcels, total 8.25)
+2026-12-02T15:11:37.629Z  INFO 10792 --- [dispatch-manifest-hub] [ool-25-thread-4] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 3275a6ac-2782-428a-b6f9-333297abe996 rejected
+2026-12-02T15:11:37.629Z  INFO 10792 --- [dispatch-manifest-hub] [ool-25-thread-5] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 3275a6ac-2782-428a-b6f9-333297abe996 rejected
+2026-12-02T15:11:37.630Z  INFO 10792 --- [dispatch-manifest-hub] [ool-25-thread-1] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 3275a6ac-2782-428a-b6f9-333297abe996 rejected
+2026-12-02T15:11:37.631Z  INFO 10792 --- [dispatch-manifest-hub] [ool-25-thread-2] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 3275a6ac-2782-428a-b6f9-333297abe996 rejected
+2026-12-02T15:11:37.633Z  INFO 10792 --- [dispatch-manifest-hub] [ool-26-thread-2] d.c.d.s.ShipmentRegistrationService      : Registered shipment f9298fbc-621c-41c4-9f1e-d2da8ece3822 for manifest 096551c0-ecea-49de-8a5f-c5837b8a7436 (1 parcels, total 8.25)
+2026-12-02T15:11:37.633Z  INFO 10792 --- [dispatch-manifest-hub] [ool-26-thread-4] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 096551c0-ecea-49de-8a5f-c5837b8a7436 rejected
+2026-12-02T15:11:37.634Z  INFO 10792 --- [dispatch-manifest-hub] [ool-26-thread-5] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 096551c0-ecea-49de-8a5f-c5837b8a7436 rejected
+2026-12-02T15:11:37.634Z  INFO 10792 --- [dispatch-manifest-hub] [ool-26-thread-3] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 096551c0-ecea-49de-8a5f-c5837b8a7436 rejected
+2026-12-02T15:11:37.634Z  INFO 10792 --- [dispatch-manifest-hub] [ool-26-thread-1] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 096551c0-ecea-49de-8a5f-c5837b8a7436 rejected
+2026-12-02T15:11:37.637Z  INFO 10792 --- [dispatch-manifest-hub] [ool-27-thread-2] d.c.d.s.ShipmentRegistrationService      : Registered shipment c040f9aa-e925-4404-b9e6-ff97f48be9eb for manifest faada9bc-3d2c-4490-a0a6-e0161836a6c7 (1 parcels, total 8.25)
+2026-12-02T15:11:37.638Z  INFO 10792 --- [dispatch-manifest-hub] [ool-27-thread-5] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest faada9bc-3d2c-4490-a0a6-e0161836a6c7 rejected
+2026-12-02T15:11:37.638Z  INFO 10792 --- [dispatch-manifest-hub] [ool-27-thread-4] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest faada9bc-3d2c-4490-a0a6-e0161836a6c7 rejected
+2026-12-02T15:11:37.638Z  INFO 10792 --- [dispatch-manifest-hub] [ool-27-thread-3] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest faada9bc-3d2c-4490-a0a6-e0161836a6c7 rejected
+2026-12-02T15:11:37.640Z  INFO 10792 --- [dispatch-manifest-hub] [ool-27-thread-1] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest faada9bc-3d2c-4490-a0a6-e0161836a6c7 rejected
+2026-12-02T15:11:37.642Z  INFO 10792 --- [dispatch-manifest-hub] [ool-28-thread-1] d.c.d.s.ShipmentRegistrationService      : Registered shipment cf79690b-815e-45f3-9071-481b5dc06e0c for manifest 9d1112ad-785f-4b74-93f2-fc77b6c0de33 (1 parcels, total 8.25)
+2026-12-02T15:11:37.643Z  INFO 10792 --- [dispatch-manifest-hub] [ool-28-thread-3] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 9d1112ad-785f-4b74-93f2-fc77b6c0de33 rejected
+2026-12-02T15:11:37.644Z  INFO 10792 --- [dispatch-manifest-hub] [ool-28-thread-5] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 9d1112ad-785f-4b74-93f2-fc77b6c0de33 rejected
+2026-12-02T15:11:37.644Z  INFO 10792 --- [dispatch-manifest-hub] [ool-28-thread-4] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 9d1112ad-785f-4b74-93f2-fc77b6c0de33 rejected
+2026-12-02T15:11:37.644Z  INFO 10792 --- [dispatch-manifest-hub] [ool-28-thread-2] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 9d1112ad-785f-4b74-93f2-fc77b6c0de33 rejected
+2026-12-02T15:11:37.646Z  INFO 10792 --- [dispatch-manifest-hub] [ool-29-thread-3] d.c.d.s.ShipmentRegistrationService      : Registered shipment 8067f8e3-cb81-444f-97bf-791df6d9de2e for manifest 2b799bfb-d05d-49e1-ae58-079ae30689d1 (1 parcels, total 8.25)
+2026-12-02T15:11:37.646Z  INFO 10792 --- [dispatch-manifest-hub] [ool-29-thread-4] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 2b799bfb-d05d-49e1-ae58-079ae30689d1 rejected
+2026-12-02T15:11:37.647Z  INFO 10792 --- [dispatch-manifest-hub] [ool-29-thread-5] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 2b799bfb-d05d-49e1-ae58-079ae30689d1 rejected
+2026-12-02T15:11:37.648Z  INFO 10792 --- [dispatch-manifest-hub] [ool-29-thread-2] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 2b799bfb-d05d-49e1-ae58-079ae30689d1 rejected
+2026-12-02T15:11:37.648Z  INFO 10792 --- [dispatch-manifest-hub] [ool-29-thread-1] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 2b799bfb-d05d-49e1-ae58-079ae30689d1 rejected
+2026-12-02T15:11:37.650Z  INFO 10792 --- [dispatch-manifest-hub] [ool-30-thread-1] d.c.d.s.ShipmentRegistrationService      : Registered shipment 79839e8c-4717-466a-9179-025671de34d8 for manifest 29f5a62c-4544-4f85-8bf7-b94320bfde27 (1 parcels, total 8.25)
+2026-12-02T15:11:37.651Z  INFO 10792 --- [dispatch-manifest-hub] [ool-30-thread-5] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 29f5a62c-4544-4f85-8bf7-b94320bfde27 rejected
+2026-12-02T15:11:37.651Z  INFO 10792 --- [dispatch-manifest-hub] [ool-30-thread-4] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 29f5a62c-4544-4f85-8bf7-b94320bfde27 rejected
+2026-12-02T15:11:37.651Z  INFO 10792 --- [dispatch-manifest-hub] [ool-30-thread-2] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 29f5a62c-4544-4f85-8bf7-b94320bfde27 rejected
+2026-12-02T15:11:37.651Z  INFO 10792 --- [dispatch-manifest-hub] [ool-30-thread-3] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 29f5a62c-4544-4f85-8bf7-b94320bfde27 rejected
+2026-12-02T15:11:37.655Z  INFO 10792 --- [dispatch-manifest-hub] [ool-31-thread-1] d.c.d.s.ShipmentRegistrationService      : Registered shipment 72a14b2b-c976-412a-ad7f-ecb8baa1061f for manifest faf0c653-1135-427c-948c-6cb8ae4f13a9 (1 parcels, total 8.25)
+2026-12-02T15:11:37.655Z  INFO 10792 --- [dispatch-manifest-hub] [ool-31-thread-2] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest faf0c653-1135-427c-948c-6cb8ae4f13a9 rejected
+2026-12-02T15:11:37.655Z  INFO 10792 --- [dispatch-manifest-hub] [ool-31-thread-3] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest faf0c653-1135-427c-948c-6cb8ae4f13a9 rejected
+2026-12-02T15:11:37.655Z  INFO 10792 --- [dispatch-manifest-hub] [ool-31-thread-4] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest faf0c653-1135-427c-948c-6cb8ae4f13a9 rejected
+2026-12-02T15:11:37.656Z  INFO 10792 --- [dispatch-manifest-hub] [ool-31-thread-5] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest faf0c653-1135-427c-948c-6cb8ae4f13a9 rejected
+2026-12-02T15:11:37.658Z  INFO 10792 --- [dispatch-manifest-hub] [ool-32-thread-1] d.c.d.s.ShipmentRegistrationService      : Registered shipment 3989794a-6680-4a9f-a74b-f3492e30db15 for manifest b7572e66-9cf5-4556-88e3-e2844a0877fd (1 parcels, total 8.25)
+2026-12-02T15:11:37.658Z  INFO 10792 --- [dispatch-manifest-hub] [ool-32-thread-5] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest b7572e66-9cf5-4556-88e3-e2844a0877fd rejected
+2026-12-02T15:11:37.659Z  INFO 10792 --- [dispatch-manifest-hub] [ool-32-thread-4] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest b7572e66-9cf5-4556-88e3-e2844a0877fd rejected
+2026-12-02T15:11:37.659Z  INFO 10792 --- [dispatch-manifest-hub] [ool-32-thread-3] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest b7572e66-9cf5-4556-88e3-e2844a0877fd rejected
+2026-12-02T15:11:37.659Z  INFO 10792 --- [dispatch-manifest-hub] [ool-32-thread-2] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest b7572e66-9cf5-4556-88e3-e2844a0877fd rejected
+2026-12-02T15:11:37.662Z  INFO 10792 --- [dispatch-manifest-hub] [ool-33-thread-1] d.c.d.s.ShipmentRegistrationService      : Registered shipment 8cfc1ceb-fbaf-44d4-a741-2759a2d43684 for manifest 59de8feb-804a-4357-8cc5-61a7a77b18d4 (1 parcels, total 8.25)
+2026-12-02T15:11:37.662Z  INFO 10792 --- [dispatch-manifest-hub] [ool-33-thread-5] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 59de8feb-804a-4357-8cc5-61a7a77b18d4 rejected
+2026-12-02T15:11:37.662Z  INFO 10792 --- [dispatch-manifest-hub] [ool-33-thread-3] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 59de8feb-804a-4357-8cc5-61a7a77b18d4 rejected
+2026-12-02T15:11:37.663Z  INFO 10792 --- [dispatch-manifest-hub] [ool-33-thread-4] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 59de8feb-804a-4357-8cc5-61a7a77b18d4 rejected
+2026-12-02T15:11:37.664Z  INFO 10792 --- [dispatch-manifest-hub] [ool-33-thread-2] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 59de8feb-804a-4357-8cc5-61a7a77b18d4 rejected
+2026-12-02T15:11:37.666Z  INFO 10792 --- [dispatch-manifest-hub] [ool-34-thread-3] d.c.d.s.ShipmentRegistrationService      : Registered shipment 7572a044-13d9-4682-bcd7-28f2bd6db762 for manifest 9a1a8c05-09f8-4241-97b7-4c4475416eff (1 parcels, total 8.25)
+2026-12-02T15:11:37.667Z  INFO 10792 --- [dispatch-manifest-hub] [ool-34-thread-4] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 9a1a8c05-09f8-4241-97b7-4c4475416eff rejected
+2026-12-02T15:11:37.667Z  INFO 10792 --- [dispatch-manifest-hub] [ool-34-thread-2] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 9a1a8c05-09f8-4241-97b7-4c4475416eff rejected
+2026-12-02T15:11:37.667Z  INFO 10792 --- [dispatch-manifest-hub] [ool-34-thread-5] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 9a1a8c05-09f8-4241-97b7-4c4475416eff rejected
+2026-12-02T15:11:37.667Z  INFO 10792 --- [dispatch-manifest-hub] [ool-34-thread-1] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 9a1a8c05-09f8-4241-97b7-4c4475416eff rejected
+2026-12-02T15:11:37.671Z  INFO 10792 --- [dispatch-manifest-hub] [ool-35-thread-1] d.c.d.s.ShipmentRegistrationService      : Registered shipment 82df11c3-3143-47e7-96f8-e908228ccfcf for manifest 98dd1efa-a0fb-493b-88b1-c12feb5d81b5 (1 parcels, total 8.25)
+2026-12-02T15:11:37.671Z  INFO 10792 --- [dispatch-manifest-hub] [ool-35-thread-4] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 98dd1efa-a0fb-493b-88b1-c12feb5d81b5 rejected
+2026-12-02T15:11:37.672Z  INFO 10792 --- [dispatch-manifest-hub] [ool-35-thread-5] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 98dd1efa-a0fb-493b-88b1-c12feb5d81b5 rejected
+2026-12-02T15:11:37.672Z  INFO 10792 --- [dispatch-manifest-hub] [ool-35-thread-3] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 98dd1efa-a0fb-493b-88b1-c12feb5d81b5 rejected
+2026-12-02T15:11:37.672Z  INFO 10792 --- [dispatch-manifest-hub] [ool-35-thread-2] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 98dd1efa-a0fb-493b-88b1-c12feb5d81b5 rejected
+2026-12-02T15:11:37.675Z  INFO 10792 --- [dispatch-manifest-hub] [ool-36-thread-3] d.c.d.s.ShipmentRegistrationService      : Registered shipment b326fa19-a6ec-4592-b290-db6c7c51d735 for manifest a2e890ec-5655-4855-bce4-1f3a03ac6881 (1 parcels, total 8.25)
+2026-12-02T15:11:37.676Z  INFO 10792 --- [dispatch-manifest-hub] [ool-36-thread-5] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest a2e890ec-5655-4855-bce4-1f3a03ac6881 rejected
+2026-12-02T15:11:37.676Z  INFO 10792 --- [dispatch-manifest-hub] [ool-36-thread-4] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest a2e890ec-5655-4855-bce4-1f3a03ac6881 rejected
+2026-12-02T15:11:37.677Z  INFO 10792 --- [dispatch-manifest-hub] [ool-36-thread-1] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest a2e890ec-5655-4855-bce4-1f3a03ac6881 rejected
+2026-12-02T15:11:37.678Z  INFO 10792 --- [dispatch-manifest-hub] [ool-36-thread-2] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest a2e890ec-5655-4855-bce4-1f3a03ac6881 rejected
+2026-12-02T15:11:37.681Z  INFO 10792 --- [dispatch-manifest-hub] [ool-37-thread-2] d.c.d.s.ShipmentRegistrationService      : Registered shipment 7f16c063-488d-45c1-b227-67cf802a246d for manifest ed37ad0b-c49a-4007-8c43-dfd7aaac68e4 (1 parcels, total 8.25)
+2026-12-02T15:11:37.682Z  INFO 10792 --- [dispatch-manifest-hub] [ool-37-thread-4] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest ed37ad0b-c49a-4007-8c43-dfd7aaac68e4 rejected
+2026-12-02T15:11:37.683Z  INFO 10792 --- [dispatch-manifest-hub] [ool-37-thread-5] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest ed37ad0b-c49a-4007-8c43-dfd7aaac68e4 rejected
+2026-12-02T15:11:37.683Z  INFO 10792 --- [dispatch-manifest-hub] [ool-37-thread-1] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest ed37ad0b-c49a-4007-8c43-dfd7aaac68e4 rejected
+2026-12-02T15:11:37.684Z  INFO 10792 --- [dispatch-manifest-hub] [ool-37-thread-3] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest ed37ad0b-c49a-4007-8c43-dfd7aaac68e4 rejected
+2026-12-02T15:11:37.687Z  INFO 10792 --- [dispatch-manifest-hub] [ool-38-thread-1] d.c.d.s.ShipmentRegistrationService      : Registered shipment 9620f762-a258-421a-9f9b-b545c8a4d47a for manifest 5eccf46e-5b0a-411c-80ef-275709335845 (1 parcels, total 8.25)
+2026-12-02T15:11:37.688Z  INFO 10792 --- [dispatch-manifest-hub] [ool-38-thread-2] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 5eccf46e-5b0a-411c-80ef-275709335845 rejected
+2026-12-02T15:11:37.688Z  INFO 10792 --- [dispatch-manifest-hub] [ool-38-thread-4] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 5eccf46e-5b0a-411c-80ef-275709335845 rejected
+2026-12-02T15:11:37.688Z  INFO 10792 --- [dispatch-manifest-hub] [ool-38-thread-5] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 5eccf46e-5b0a-411c-80ef-275709335845 rejected
+2026-12-02T15:11:37.689Z  INFO 10792 --- [dispatch-manifest-hub] [ool-38-thread-3] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 5eccf46e-5b0a-411c-80ef-275709335845 rejected
+2026-12-02T15:11:37.695Z  INFO 10792 --- [dispatch-manifest-hub] [ool-39-thread-2] d.c.d.s.ShipmentRegistrationService      : Registered shipment 956f3916-167d-44a9-9b70-6f7c6a24eae5 for manifest 5514efd0-b8a8-4bae-8760-f8447101ccbd (1 parcels, total 8.25)
+2026-12-02T15:11:37.696Z  INFO 10792 --- [dispatch-manifest-hub] [ool-39-thread-5] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 5514efd0-b8a8-4bae-8760-f8447101ccbd rejected
+2026-12-02T15:11:37.696Z  INFO 10792 --- [dispatch-manifest-hub] [ool-39-thread-3] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 5514efd0-b8a8-4bae-8760-f8447101ccbd rejected
+2026-12-02T15:11:37.697Z  INFO 10792 --- [dispatch-manifest-hub] [ool-39-thread-1] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 5514efd0-b8a8-4bae-8760-f8447101ccbd rejected
+2026-12-02T15:11:37.698Z  INFO 10792 --- [dispatch-manifest-hub] [ool-39-thread-4] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 5514efd0-b8a8-4bae-8760-f8447101ccbd rejected
+2026-12-02T15:11:37.700Z  INFO 10792 --- [dispatch-manifest-hub] [ool-40-thread-1] d.c.d.s.ShipmentRegistrationService      : Registered shipment 2c8b2414-1b3b-4c63-aefe-b8384a25ef69 for manifest d18a10d8-9e5c-4ea5-ab39-9062044ea8f9 (1 parcels, total 8.25)
+2026-12-02T15:11:37.701Z  INFO 10792 --- [dispatch-manifest-hub] [ool-40-thread-4] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest d18a10d8-9e5c-4ea5-ab39-9062044ea8f9 rejected
+2026-12-02T15:11:37.701Z  INFO 10792 --- [dispatch-manifest-hub] [ool-40-thread-5] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest d18a10d8-9e5c-4ea5-ab39-9062044ea8f9 rejected
+2026-12-02T15:11:37.702Z  INFO 10792 --- [dispatch-manifest-hub] [ool-40-thread-3] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest d18a10d8-9e5c-4ea5-ab39-9062044ea8f9 rejected
+2026-12-02T15:11:37.702Z  INFO 10792 --- [dispatch-manifest-hub] [ool-40-thread-2] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest d18a10d8-9e5c-4ea5-ab39-9062044ea8f9 rejected
+2026-12-02T15:11:37.705Z  INFO 10792 --- [dispatch-manifest-hub] [ool-41-thread-2] d.c.d.s.ShipmentRegistrationService      : Registered shipment 5a1847e3-64c1-4143-84f7-5ca05b03fe97 for manifest fee58714-2c04-4f65-8f1f-35b9f6096eb9 (1 parcels, total 8.25)
+2026-12-02T15:11:37.706Z  INFO 10792 --- [dispatch-manifest-hub] [ool-41-thread-5] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest fee58714-2c04-4f65-8f1f-35b9f6096eb9 rejected
+2026-12-02T15:11:37.707Z  INFO 10792 --- [dispatch-manifest-hub] [ool-41-thread-4] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest fee58714-2c04-4f65-8f1f-35b9f6096eb9 rejected
+2026-12-02T15:11:37.707Z  INFO 10792 --- [dispatch-manifest-hub] [ool-41-thread-3] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest fee58714-2c04-4f65-8f1f-35b9f6096eb9 rejected
+2026-12-02T15:11:37.707Z  INFO 10792 --- [dispatch-manifest-hub] [ool-41-thread-1] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest fee58714-2c04-4f65-8f1f-35b9f6096eb9 rejected
+M3: 5 threads -> 0 of 20 repetitions registered the manifest more than once
+2026-12-02T15:11:37.731Z  INFO 10792 --- [dispatch-manifest-hub] [ool-42-thread-1] d.c.d.s.ShipmentRegistrationService      : Registered shipment 85fd86ee-5749-4453-a9ca-5d909b25915f for manifest e0aea834-8aa9-4893-bfb8-f64273ad9d20 (1 parcels, total 8.25)
+2026-12-02T15:11:37.735Z  INFO 10792 --- [dispatch-manifest-hub] [ool-42-thread-2] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest e0aea834-8aa9-4893-bfb8-f64273ad9d20 rejected
+2026-12-02T15:11:37.738Z  INFO 10792 --- [dispatch-manifest-hub] [ool-42-thread-3] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest e0aea834-8aa9-4893-bfb8-f64273ad9d20 rejected
+2026-12-02T15:11:37.738Z  INFO 10792 --- [dispatch-manifest-hub] [ool-42-thread-8] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest e0aea834-8aa9-4893-bfb8-f64273ad9d20 rejected
+2026-12-02T15:11:37.739Z  INFO 10792 --- [dispatch-manifest-hub] [ol-42-thread-10] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest e0aea834-8aa9-4893-bfb8-f64273ad9d20 rejected
+2026-12-02T15:11:37.739Z  INFO 10792 --- [dispatch-manifest-hub] [ool-42-thread-9] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest e0aea834-8aa9-4893-bfb8-f64273ad9d20 rejected
+2026-12-02T15:11:37.739Z  INFO 10792 --- [dispatch-manifest-hub] [ool-42-thread-7] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest e0aea834-8aa9-4893-bfb8-f64273ad9d20 rejected
+2026-12-02T15:11:37.739Z  INFO 10792 --- [dispatch-manifest-hub] [ool-42-thread-5] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest e0aea834-8aa9-4893-bfb8-f64273ad9d20 rejected
+2026-12-02T15:11:37.740Z  INFO 10792 --- [dispatch-manifest-hub] [ool-42-thread-6] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest e0aea834-8aa9-4893-bfb8-f64273ad9d20 rejected
+2026-12-02T15:11:37.741Z  INFO 10792 --- [dispatch-manifest-hub] [ool-42-thread-4] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest e0aea834-8aa9-4893-bfb8-f64273ad9d20 rejected
+2026-12-02T15:11:37.746Z  INFO 10792 --- [dispatch-manifest-hub] [ool-43-thread-1] d.c.d.s.ShipmentRegistrationService      : Registered shipment f0143677-88ee-476d-90c1-0589792c5b4b for manifest c5da48b5-3a94-4372-88ee-087bd2717f4b (1 parcels, total 8.25)
+2026-12-02T15:11:37.746Z  INFO 10792 --- [dispatch-manifest-hub] [ol-43-thread-10] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest c5da48b5-3a94-4372-88ee-087bd2717f4b rejected
+2026-12-02T15:11:37.747Z  INFO 10792 --- [dispatch-manifest-hub] [ool-43-thread-8] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest c5da48b5-3a94-4372-88ee-087bd2717f4b rejected
+2026-12-02T15:11:37.748Z  INFO 10792 --- [dispatch-manifest-hub] [ool-43-thread-7] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest c5da48b5-3a94-4372-88ee-087bd2717f4b rejected
+2026-12-02T15:11:37.748Z  INFO 10792 --- [dispatch-manifest-hub] [ool-43-thread-5] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest c5da48b5-3a94-4372-88ee-087bd2717f4b rejected
+2026-12-02T15:11:37.749Z  INFO 10792 --- [dispatch-manifest-hub] [ool-43-thread-9] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest c5da48b5-3a94-4372-88ee-087bd2717f4b rejected
+2026-12-02T15:11:37.749Z  INFO 10792 --- [dispatch-manifest-hub] [ool-43-thread-6] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest c5da48b5-3a94-4372-88ee-087bd2717f4b rejected
+2026-12-02T15:11:37.749Z  INFO 10792 --- [dispatch-manifest-hub] [ool-43-thread-3] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest c5da48b5-3a94-4372-88ee-087bd2717f4b rejected
+2026-12-02T15:11:37.749Z  INFO 10792 --- [dispatch-manifest-hub] [ool-43-thread-4] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest c5da48b5-3a94-4372-88ee-087bd2717f4b rejected
+2026-12-02T15:11:37.751Z  INFO 10792 --- [dispatch-manifest-hub] [ool-43-thread-2] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest c5da48b5-3a94-4372-88ee-087bd2717f4b rejected
+2026-12-02T15:11:37.754Z  INFO 10792 --- [dispatch-manifest-hub] [ool-44-thread-1] d.c.d.s.ShipmentRegistrationService      : Registered shipment fe3df86a-7ea9-4a57-a418-a8c59879df9b for manifest 1eba1a6d-e1ec-4df6-964d-701b5e1fe480 (1 parcels, total 8.25)
+2026-12-02T15:11:37.754Z  INFO 10792 --- [dispatch-manifest-hub] [ool-44-thread-9] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 1eba1a6d-e1ec-4df6-964d-701b5e1fe480 rejected
+2026-12-02T15:11:37.755Z  INFO 10792 --- [dispatch-manifest-hub] [ool-44-thread-3] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 1eba1a6d-e1ec-4df6-964d-701b5e1fe480 rejected
+2026-12-02T15:11:37.755Z  INFO 10792 --- [dispatch-manifest-hub] [ol-44-thread-10] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 1eba1a6d-e1ec-4df6-964d-701b5e1fe480 rejected
+2026-12-02T15:11:37.755Z  INFO 10792 --- [dispatch-manifest-hub] [ool-44-thread-6] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 1eba1a6d-e1ec-4df6-964d-701b5e1fe480 rejected
+2026-12-02T15:11:37.755Z  INFO 10792 --- [dispatch-manifest-hub] [ool-44-thread-8] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 1eba1a6d-e1ec-4df6-964d-701b5e1fe480 rejected
+2026-12-02T15:11:37.756Z  INFO 10792 --- [dispatch-manifest-hub] [ool-44-thread-7] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 1eba1a6d-e1ec-4df6-964d-701b5e1fe480 rejected
+2026-12-02T15:11:37.756Z  INFO 10792 --- [dispatch-manifest-hub] [ool-44-thread-4] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 1eba1a6d-e1ec-4df6-964d-701b5e1fe480 rejected
+2026-12-02T15:11:37.756Z  INFO 10792 --- [dispatch-manifest-hub] [ool-44-thread-5] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 1eba1a6d-e1ec-4df6-964d-701b5e1fe480 rejected
+2026-12-02T15:11:37.756Z  INFO 10792 --- [dispatch-manifest-hub] [ool-44-thread-2] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 1eba1a6d-e1ec-4df6-964d-701b5e1fe480 rejected
+2026-12-02T15:11:37.761Z  INFO 10792 --- [dispatch-manifest-hub] [ool-45-thread-1] d.c.d.s.ShipmentRegistrationService      : Registered shipment 3ab52b93-bbdd-4f99-82b4-9fb5effe689f for manifest 0f158711-93ce-472f-9983-827f85b237e0 (1 parcels, total 8.25)
+2026-12-02T15:11:37.761Z  INFO 10792 --- [dispatch-manifest-hub] [ol-45-thread-10] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 0f158711-93ce-472f-9983-827f85b237e0 rejected
+2026-12-02T15:11:37.763Z  INFO 10792 --- [dispatch-manifest-hub] [ool-45-thread-9] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 0f158711-93ce-472f-9983-827f85b237e0 rejected
+2026-12-02T15:11:37.763Z  INFO 10792 --- [dispatch-manifest-hub] [ool-45-thread-8] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 0f158711-93ce-472f-9983-827f85b237e0 rejected
+2026-12-02T15:11:37.763Z  INFO 10792 --- [dispatch-manifest-hub] [ool-45-thread-3] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 0f158711-93ce-472f-9983-827f85b237e0 rejected
+2026-12-02T15:11:37.763Z  INFO 10792 --- [dispatch-manifest-hub] [ool-45-thread-4] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 0f158711-93ce-472f-9983-827f85b237e0 rejected
+2026-12-02T15:11:37.763Z  INFO 10792 --- [dispatch-manifest-hub] [ool-45-thread-5] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 0f158711-93ce-472f-9983-827f85b237e0 rejected
+2026-12-02T15:11:37.763Z  INFO 10792 --- [dispatch-manifest-hub] [ool-45-thread-2] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 0f158711-93ce-472f-9983-827f85b237e0 rejected
+2026-12-02T15:11:37.763Z  INFO 10792 --- [dispatch-manifest-hub] [ool-45-thread-6] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 0f158711-93ce-472f-9983-827f85b237e0 rejected
+2026-12-02T15:11:37.763Z  INFO 10792 --- [dispatch-manifest-hub] [ool-45-thread-7] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 0f158711-93ce-472f-9983-827f85b237e0 rejected
+2026-12-02T15:11:37.770Z  INFO 10792 --- [dispatch-manifest-hub] [ool-46-thread-8] d.c.d.s.ShipmentRegistrationService      : Registered shipment 8ee11682-dea6-4e6f-8262-3ad861e67695 for manifest f0125e88-bb77-440c-813d-2e8401b406ad (1 parcels, total 8.25)
+2026-12-02T15:11:37.771Z  INFO 10792 --- [dispatch-manifest-hub] [ol-46-thread-10] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest f0125e88-bb77-440c-813d-2e8401b406ad rejected
+2026-12-02T15:11:37.771Z  INFO 10792 --- [dispatch-manifest-hub] [ool-46-thread-9] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest f0125e88-bb77-440c-813d-2e8401b406ad rejected
+2026-12-02T15:11:37.771Z  INFO 10792 --- [dispatch-manifest-hub] [ool-46-thread-7] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest f0125e88-bb77-440c-813d-2e8401b406ad rejected
+2026-12-02T15:11:37.773Z  INFO 10792 --- [dispatch-manifest-hub] [ool-46-thread-6] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest f0125e88-bb77-440c-813d-2e8401b406ad rejected
+2026-12-02T15:11:37.774Z  INFO 10792 --- [dispatch-manifest-hub] [ool-46-thread-5] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest f0125e88-bb77-440c-813d-2e8401b406ad rejected
+2026-12-02T15:11:37.774Z  INFO 10792 --- [dispatch-manifest-hub] [ool-46-thread-4] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest f0125e88-bb77-440c-813d-2e8401b406ad rejected
+2026-12-02T15:11:37.774Z  INFO 10792 --- [dispatch-manifest-hub] [ool-46-thread-3] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest f0125e88-bb77-440c-813d-2e8401b406ad rejected
+2026-12-02T15:11:37.775Z  INFO 10792 --- [dispatch-manifest-hub] [ool-46-thread-2] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest f0125e88-bb77-440c-813d-2e8401b406ad rejected
+2026-12-02T15:11:37.775Z  INFO 10792 --- [dispatch-manifest-hub] [ool-46-thread-1] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest f0125e88-bb77-440c-813d-2e8401b406ad rejected
+2026-12-02T15:11:37.777Z  INFO 10792 --- [dispatch-manifest-hub] [ool-47-thread-7] d.c.d.s.ShipmentRegistrationService      : Registered shipment a5f71b44-76ec-46bc-b175-de3ac8ddfab9 for manifest af655562-d4ca-4093-868e-4f5078069f3e (1 parcels, total 8.25)
+2026-12-02T15:11:37.779Z  INFO 10792 --- [dispatch-manifest-hub] [ol-47-thread-10] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest af655562-d4ca-4093-868e-4f5078069f3e rejected
+2026-12-02T15:11:37.779Z  INFO 10792 --- [dispatch-manifest-hub] [ool-47-thread-9] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest af655562-d4ca-4093-868e-4f5078069f3e rejected
+2026-12-02T15:11:37.780Z  INFO 10792 --- [dispatch-manifest-hub] [ool-47-thread-8] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest af655562-d4ca-4093-868e-4f5078069f3e rejected
+2026-12-02T15:11:37.780Z  INFO 10792 --- [dispatch-manifest-hub] [ool-47-thread-5] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest af655562-d4ca-4093-868e-4f5078069f3e rejected
+2026-12-02T15:11:37.780Z  INFO 10792 --- [dispatch-manifest-hub] [ool-47-thread-3] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest af655562-d4ca-4093-868e-4f5078069f3e rejected
+2026-12-02T15:11:37.780Z  INFO 10792 --- [dispatch-manifest-hub] [ool-47-thread-2] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest af655562-d4ca-4093-868e-4f5078069f3e rejected
+2026-12-02T15:11:37.780Z  INFO 10792 --- [dispatch-manifest-hub] [ool-47-thread-4] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest af655562-d4ca-4093-868e-4f5078069f3e rejected
+2026-12-02T15:11:37.780Z  INFO 10792 --- [dispatch-manifest-hub] [ool-47-thread-1] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest af655562-d4ca-4093-868e-4f5078069f3e rejected
+2026-12-02T15:11:37.781Z  INFO 10792 --- [dispatch-manifest-hub] [ool-47-thread-6] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest af655562-d4ca-4093-868e-4f5078069f3e rejected
+2026-12-02T15:11:37.784Z  INFO 10792 --- [dispatch-manifest-hub] [ool-48-thread-1] d.c.d.s.ShipmentRegistrationService      : Registered shipment 93c973ae-8627-42b7-96d1-3adc5d8cc11b for manifest 66f0b6f5-f85c-4d79-923a-0c29d5b2775e (1 parcels, total 8.25)
+2026-12-02T15:11:37.784Z  INFO 10792 --- [dispatch-manifest-hub] [ool-48-thread-8] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 66f0b6f5-f85c-4d79-923a-0c29d5b2775e rejected
+2026-12-02T15:11:37.784Z  INFO 10792 --- [dispatch-manifest-hub] [ol-48-thread-10] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 66f0b6f5-f85c-4d79-923a-0c29d5b2775e rejected
+2026-12-02T15:11:37.785Z  INFO 10792 --- [dispatch-manifest-hub] [ool-48-thread-9] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 66f0b6f5-f85c-4d79-923a-0c29d5b2775e rejected
+2026-12-02T15:11:37.785Z  INFO 10792 --- [dispatch-manifest-hub] [ool-48-thread-7] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 66f0b6f5-f85c-4d79-923a-0c29d5b2775e rejected
+2026-12-02T15:11:37.785Z  INFO 10792 --- [dispatch-manifest-hub] [ool-48-thread-6] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 66f0b6f5-f85c-4d79-923a-0c29d5b2775e rejected
+2026-12-02T15:11:37.785Z  INFO 10792 --- [dispatch-manifest-hub] [ool-48-thread-5] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 66f0b6f5-f85c-4d79-923a-0c29d5b2775e rejected
+2026-12-02T15:11:37.785Z  INFO 10792 --- [dispatch-manifest-hub] [ool-48-thread-4] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 66f0b6f5-f85c-4d79-923a-0c29d5b2775e rejected
+2026-12-02T15:11:37.785Z  INFO 10792 --- [dispatch-manifest-hub] [ool-48-thread-3] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 66f0b6f5-f85c-4d79-923a-0c29d5b2775e rejected
+2026-12-02T15:11:37.785Z  INFO 10792 --- [dispatch-manifest-hub] [ool-48-thread-2] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 66f0b6f5-f85c-4d79-923a-0c29d5b2775e rejected
+2026-12-02T15:11:37.789Z  INFO 10792 --- [dispatch-manifest-hub] [ool-49-thread-1] d.c.d.s.ShipmentRegistrationService      : Registered shipment 8f664d54-1bc2-413b-9ab1-b481b90d6cda for manifest ff835a0c-ee59-464f-8fef-23b8e72783ce (1 parcels, total 8.25)
+2026-12-02T15:11:37.790Z  INFO 10792 --- [dispatch-manifest-hub] [ool-49-thread-8] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest ff835a0c-ee59-464f-8fef-23b8e72783ce rejected
+2026-12-02T15:11:37.790Z  INFO 10792 --- [dispatch-manifest-hub] [ool-49-thread-9] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest ff835a0c-ee59-464f-8fef-23b8e72783ce rejected
+2026-12-02T15:11:37.790Z  INFO 10792 --- [dispatch-manifest-hub] [ol-49-thread-10] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest ff835a0c-ee59-464f-8fef-23b8e72783ce rejected
+2026-12-02T15:11:37.790Z  INFO 10792 --- [dispatch-manifest-hub] [ool-49-thread-4] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest ff835a0c-ee59-464f-8fef-23b8e72783ce rejected
+2026-12-02T15:11:37.790Z  INFO 10792 --- [dispatch-manifest-hub] [ool-49-thread-7] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest ff835a0c-ee59-464f-8fef-23b8e72783ce rejected
+2026-12-02T15:11:37.790Z  INFO 10792 --- [dispatch-manifest-hub] [ool-49-thread-3] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest ff835a0c-ee59-464f-8fef-23b8e72783ce rejected
+2026-12-02T15:11:37.790Z  INFO 10792 --- [dispatch-manifest-hub] [ool-49-thread-6] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest ff835a0c-ee59-464f-8fef-23b8e72783ce rejected
+2026-12-02T15:11:37.790Z  INFO 10792 --- [dispatch-manifest-hub] [ool-49-thread-5] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest ff835a0c-ee59-464f-8fef-23b8e72783ce rejected
+2026-12-02T15:11:37.790Z  INFO 10792 --- [dispatch-manifest-hub] [ool-49-thread-2] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest ff835a0c-ee59-464f-8fef-23b8e72783ce rejected
+2026-12-02T15:11:37.793Z  INFO 10792 --- [dispatch-manifest-hub] [ool-50-thread-2] d.c.d.s.ShipmentRegistrationService      : Registered shipment 3f06a191-a51b-43f3-a3b7-1074407e9da1 for manifest 5123d752-a2a1-4cbc-95f4-ceee0ec40025 (1 parcels, total 8.25)
+2026-12-02T15:11:37.794Z  INFO 10792 --- [dispatch-manifest-hub] [ool-50-thread-8] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 5123d752-a2a1-4cbc-95f4-ceee0ec40025 rejected
+2026-12-02T15:11:37.795Z  INFO 10792 --- [dispatch-manifest-hub] [ool-50-thread-9] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 5123d752-a2a1-4cbc-95f4-ceee0ec40025 rejected
+2026-12-02T15:11:37.796Z  INFO 10792 --- [dispatch-manifest-hub] [ool-50-thread-4] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 5123d752-a2a1-4cbc-95f4-ceee0ec40025 rejected
+2026-12-02T15:11:37.796Z  INFO 10792 --- [dispatch-manifest-hub] [ol-50-thread-10] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 5123d752-a2a1-4cbc-95f4-ceee0ec40025 rejected
+2026-12-02T15:11:37.797Z  INFO 10792 --- [dispatch-manifest-hub] [ool-50-thread-1] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 5123d752-a2a1-4cbc-95f4-ceee0ec40025 rejected
+2026-12-02T15:11:37.797Z  INFO 10792 --- [dispatch-manifest-hub] [ool-50-thread-6] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 5123d752-a2a1-4cbc-95f4-ceee0ec40025 rejected
+2026-12-02T15:11:37.797Z  INFO 10792 --- [dispatch-manifest-hub] [ool-50-thread-7] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 5123d752-a2a1-4cbc-95f4-ceee0ec40025 rejected
+2026-12-02T15:11:37.799Z  INFO 10792 --- [dispatch-manifest-hub] [ool-50-thread-5] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 5123d752-a2a1-4cbc-95f4-ceee0ec40025 rejected
+2026-12-02T15:11:37.799Z  INFO 10792 --- [dispatch-manifest-hub] [ool-50-thread-3] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 5123d752-a2a1-4cbc-95f4-ceee0ec40025 rejected
+2026-12-02T15:11:37.799Z  INFO 10792 --- [dispatch-manifest-hub] [ool-51-thread-2] d.c.d.s.ShipmentRegistrationService      : Registered shipment 92e02097-2e2f-4e61-ba24-db754280e16a for manifest 9f5af713-4e88-415b-b989-0fb9a39bb17c (1 parcels, total 8.25)
+2026-12-02T15:11:37.801Z  INFO 10792 --- [dispatch-manifest-hub] [ool-51-thread-5] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 9f5af713-4e88-415b-b989-0fb9a39bb17c rejected
+2026-12-02T15:11:37.802Z  INFO 10792 --- [dispatch-manifest-hub] [ool-51-thread-3] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 9f5af713-4e88-415b-b989-0fb9a39bb17c rejected
+2026-12-02T15:11:37.802Z  INFO 10792 --- [dispatch-manifest-hub] [ool-51-thread-4] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 9f5af713-4e88-415b-b989-0fb9a39bb17c rejected
+2026-12-02T15:11:37.802Z  INFO 10792 --- [dispatch-manifest-hub] [ool-51-thread-6] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 9f5af713-4e88-415b-b989-0fb9a39bb17c rejected
+2026-12-02T15:11:37.802Z  INFO 10792 --- [dispatch-manifest-hub] [ool-51-thread-8] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 9f5af713-4e88-415b-b989-0fb9a39bb17c rejected
+2026-12-02T15:11:37.802Z  INFO 10792 --- [dispatch-manifest-hub] [ol-51-thread-10] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 9f5af713-4e88-415b-b989-0fb9a39bb17c rejected
+2026-12-02T15:11:37.802Z  INFO 10792 --- [dispatch-manifest-hub] [ool-51-thread-7] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 9f5af713-4e88-415b-b989-0fb9a39bb17c rejected
+2026-12-02T15:11:37.802Z  INFO 10792 --- [dispatch-manifest-hub] [ool-51-thread-1] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 9f5af713-4e88-415b-b989-0fb9a39bb17c rejected
+2026-12-02T15:11:37.802Z  INFO 10792 --- [dispatch-manifest-hub] [ool-51-thread-9] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 9f5af713-4e88-415b-b989-0fb9a39bb17c rejected
+2026-12-02T15:11:37.805Z  INFO 10792 --- [dispatch-manifest-hub] [ool-52-thread-4] d.c.d.s.ShipmentRegistrationService      : Registered shipment 95129154-c8db-4b4c-9a5d-4351597a16b7 for manifest d12fae79-fe02-4b68-b316-995a6438e941 (1 parcels, total 8.25)
+2026-12-02T15:11:37.805Z  INFO 10792 --- [dispatch-manifest-hub] [ol-52-thread-10] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest d12fae79-fe02-4b68-b316-995a6438e941 rejected
+2026-12-02T15:11:37.806Z  INFO 10792 --- [dispatch-manifest-hub] [ool-52-thread-9] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest d12fae79-fe02-4b68-b316-995a6438e941 rejected
+2026-12-02T15:11:37.806Z  INFO 10792 --- [dispatch-manifest-hub] [ool-52-thread-6] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest d12fae79-fe02-4b68-b316-995a6438e941 rejected
+2026-12-02T15:11:37.807Z  INFO 10792 --- [dispatch-manifest-hub] [ool-52-thread-8] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest d12fae79-fe02-4b68-b316-995a6438e941 rejected
+2026-12-02T15:11:37.807Z  INFO 10792 --- [dispatch-manifest-hub] [ool-52-thread-7] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest d12fae79-fe02-4b68-b316-995a6438e941 rejected
+2026-12-02T15:11:37.807Z  INFO 10792 --- [dispatch-manifest-hub] [ool-52-thread-5] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest d12fae79-fe02-4b68-b316-995a6438e941 rejected
+2026-12-02T15:11:37.807Z  INFO 10792 --- [dispatch-manifest-hub] [ool-52-thread-3] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest d12fae79-fe02-4b68-b316-995a6438e941 rejected
+2026-12-02T15:11:37.808Z  INFO 10792 --- [dispatch-manifest-hub] [ool-52-thread-2] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest d12fae79-fe02-4b68-b316-995a6438e941 rejected
+2026-12-02T15:11:37.808Z  INFO 10792 --- [dispatch-manifest-hub] [ool-52-thread-1] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest d12fae79-fe02-4b68-b316-995a6438e941 rejected
+2026-12-02T15:11:37.814Z  INFO 10792 --- [dispatch-manifest-hub] [ool-53-thread-1] d.c.d.s.ShipmentRegistrationService      : Registered shipment e2a27b73-7d2f-44ce-b518-267994d83c77 for manifest 9f1c7e28-0657-4d84-ae88-69fbcb5cb356 (1 parcels, total 8.25)
+2026-12-02T15:11:37.814Z  INFO 10792 --- [dispatch-manifest-hub] [ol-53-thread-10] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 9f1c7e28-0657-4d84-ae88-69fbcb5cb356 rejected
+2026-12-02T15:11:37.814Z  INFO 10792 --- [dispatch-manifest-hub] [ool-53-thread-9] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 9f1c7e28-0657-4d84-ae88-69fbcb5cb356 rejected
+2026-12-02T15:11:37.815Z  INFO 10792 --- [dispatch-manifest-hub] [ool-53-thread-8] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 9f1c7e28-0657-4d84-ae88-69fbcb5cb356 rejected
+2026-12-02T15:11:37.815Z  INFO 10792 --- [dispatch-manifest-hub] [ool-53-thread-7] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 9f1c7e28-0657-4d84-ae88-69fbcb5cb356 rejected
+2026-12-02T15:11:37.816Z  INFO 10792 --- [dispatch-manifest-hub] [ool-53-thread-6] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 9f1c7e28-0657-4d84-ae88-69fbcb5cb356 rejected
+2026-12-02T15:11:37.816Z  INFO 10792 --- [dispatch-manifest-hub] [ool-53-thread-5] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 9f1c7e28-0657-4d84-ae88-69fbcb5cb356 rejected
+2026-12-02T15:11:37.817Z  INFO 10792 --- [dispatch-manifest-hub] [ool-53-thread-4] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 9f1c7e28-0657-4d84-ae88-69fbcb5cb356 rejected
+2026-12-02T15:11:37.818Z  INFO 10792 --- [dispatch-manifest-hub] [ool-53-thread-3] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 9f1c7e28-0657-4d84-ae88-69fbcb5cb356 rejected
+2026-12-02T15:11:37.818Z  INFO 10792 --- [dispatch-manifest-hub] [ool-53-thread-2] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 9f1c7e28-0657-4d84-ae88-69fbcb5cb356 rejected
+2026-12-02T15:11:37.822Z  INFO 10792 --- [dispatch-manifest-hub] [ool-54-thread-4] d.c.d.s.ShipmentRegistrationService      : Registered shipment 971b5c11-3e59-4f0f-afce-f811355785e1 for manifest f38e5f1d-8392-48da-ac1d-6b921598b731 (1 parcels, total 8.25)
+2026-12-02T15:11:37.822Z  INFO 10792 --- [dispatch-manifest-hub] [ool-54-thread-7] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest f38e5f1d-8392-48da-ac1d-6b921598b731 rejected
+2026-12-02T15:11:37.823Z  INFO 10792 --- [dispatch-manifest-hub] [ool-54-thread-9] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest f38e5f1d-8392-48da-ac1d-6b921598b731 rejected
+2026-12-02T15:11:37.823Z  INFO 10792 --- [dispatch-manifest-hub] [ol-54-thread-10] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest f38e5f1d-8392-48da-ac1d-6b921598b731 rejected
+2026-12-02T15:11:37.823Z  INFO 10792 --- [dispatch-manifest-hub] [ool-54-thread-8] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest f38e5f1d-8392-48da-ac1d-6b921598b731 rejected
+2026-12-02T15:11:37.823Z  INFO 10792 --- [dispatch-manifest-hub] [ool-54-thread-3] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest f38e5f1d-8392-48da-ac1d-6b921598b731 rejected
+2026-12-02T15:11:37.824Z  INFO 10792 --- [dispatch-manifest-hub] [ool-54-thread-6] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest f38e5f1d-8392-48da-ac1d-6b921598b731 rejected
+2026-12-02T15:11:37.824Z  INFO 10792 --- [dispatch-manifest-hub] [ool-54-thread-5] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest f38e5f1d-8392-48da-ac1d-6b921598b731 rejected
+2026-12-02T15:11:37.824Z  INFO 10792 --- [dispatch-manifest-hub] [ool-54-thread-2] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest f38e5f1d-8392-48da-ac1d-6b921598b731 rejected
+2026-12-02T15:11:37.824Z  INFO 10792 --- [dispatch-manifest-hub] [ool-54-thread-1] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest f38e5f1d-8392-48da-ac1d-6b921598b731 rejected
+2026-12-02T15:11:37.829Z  INFO 10792 --- [dispatch-manifest-hub] [ool-55-thread-2] d.c.d.s.ShipmentRegistrationService      : Registered shipment 552014cd-0168-4765-b629-e4505928c604 for manifest 5242e28d-3da7-44d0-8784-94a48d2bb7b7 (1 parcels, total 8.25)
+2026-12-02T15:11:37.830Z  INFO 10792 --- [dispatch-manifest-hub] [ol-55-thread-10] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 5242e28d-3da7-44d0-8784-94a48d2bb7b7 rejected
+2026-12-02T15:11:37.830Z  INFO 10792 --- [dispatch-manifest-hub] [ool-55-thread-9] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 5242e28d-3da7-44d0-8784-94a48d2bb7b7 rejected
+2026-12-02T15:11:37.831Z  INFO 10792 --- [dispatch-manifest-hub] [ool-55-thread-8] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 5242e28d-3da7-44d0-8784-94a48d2bb7b7 rejected
+2026-12-02T15:11:37.831Z  INFO 10792 --- [dispatch-manifest-hub] [ool-55-thread-7] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 5242e28d-3da7-44d0-8784-94a48d2bb7b7 rejected
+2026-12-02T15:11:37.832Z  INFO 10792 --- [dispatch-manifest-hub] [ool-55-thread-6] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 5242e28d-3da7-44d0-8784-94a48d2bb7b7 rejected
+2026-12-02T15:11:37.832Z  INFO 10792 --- [dispatch-manifest-hub] [ool-55-thread-5] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 5242e28d-3da7-44d0-8784-94a48d2bb7b7 rejected
+2026-12-02T15:11:37.832Z  INFO 10792 --- [dispatch-manifest-hub] [ool-55-thread-4] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 5242e28d-3da7-44d0-8784-94a48d2bb7b7 rejected
+2026-12-02T15:11:37.832Z  INFO 10792 --- [dispatch-manifest-hub] [ool-55-thread-3] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 5242e28d-3da7-44d0-8784-94a48d2bb7b7 rejected
+2026-12-02T15:11:37.832Z  INFO 10792 --- [dispatch-manifest-hub] [ool-55-thread-1] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 5242e28d-3da7-44d0-8784-94a48d2bb7b7 rejected
+2026-12-02T15:11:37.835Z  INFO 10792 --- [dispatch-manifest-hub] [ool-56-thread-3] d.c.d.s.ShipmentRegistrationService      : Registered shipment 2912a48c-ce9a-4f4d-ac7c-43bd760b3622 for manifest 6bb3111b-41b8-48b2-b73c-a44c89f3b230 (1 parcels, total 8.25)
+2026-12-02T15:11:37.835Z  INFO 10792 --- [dispatch-manifest-hub] [ol-56-thread-10] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 6bb3111b-41b8-48b2-b73c-a44c89f3b230 rejected
+2026-12-02T15:11:37.835Z  INFO 10792 --- [dispatch-manifest-hub] [ool-56-thread-9] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 6bb3111b-41b8-48b2-b73c-a44c89f3b230 rejected
+2026-12-02T15:11:37.836Z  INFO 10792 --- [dispatch-manifest-hub] [ool-56-thread-8] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 6bb3111b-41b8-48b2-b73c-a44c89f3b230 rejected
+2026-12-02T15:11:37.836Z  INFO 10792 --- [dispatch-manifest-hub] [ool-56-thread-7] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 6bb3111b-41b8-48b2-b73c-a44c89f3b230 rejected
+2026-12-02T15:11:37.836Z  INFO 10792 --- [dispatch-manifest-hub] [ool-56-thread-5] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 6bb3111b-41b8-48b2-b73c-a44c89f3b230 rejected
+2026-12-02T15:11:37.837Z  INFO 10792 --- [dispatch-manifest-hub] [ool-56-thread-6] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 6bb3111b-41b8-48b2-b73c-a44c89f3b230 rejected
+2026-12-02T15:11:37.837Z  INFO 10792 --- [dispatch-manifest-hub] [ool-56-thread-4] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 6bb3111b-41b8-48b2-b73c-a44c89f3b230 rejected
+2026-12-02T15:11:37.837Z  INFO 10792 --- [dispatch-manifest-hub] [ool-56-thread-1] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 6bb3111b-41b8-48b2-b73c-a44c89f3b230 rejected
+2026-12-02T15:11:37.837Z  INFO 10792 --- [dispatch-manifest-hub] [ool-56-thread-2] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 6bb3111b-41b8-48b2-b73c-a44c89f3b230 rejected
+2026-12-02T15:11:37.841Z  INFO 10792 --- [dispatch-manifest-hub] [ool-57-thread-1] d.c.d.s.ShipmentRegistrationService      : Registered shipment 75a5af49-168e-43f3-b5a8-f64dae92375e for manifest 7b7e6197-a78e-40b3-a8a4-6b28a1cebc22 (1 parcels, total 8.25)
+2026-12-02T15:11:37.841Z  INFO 10792 --- [dispatch-manifest-hub] [ol-57-thread-10] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 7b7e6197-a78e-40b3-a8a4-6b28a1cebc22 rejected
+2026-12-02T15:11:37.841Z  INFO 10792 --- [dispatch-manifest-hub] [ool-57-thread-9] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 7b7e6197-a78e-40b3-a8a4-6b28a1cebc22 rejected
+2026-12-02T15:11:37.841Z  INFO 10792 --- [dispatch-manifest-hub] [ool-57-thread-8] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 7b7e6197-a78e-40b3-a8a4-6b28a1cebc22 rejected
+2026-12-02T15:11:37.842Z  INFO 10792 --- [dispatch-manifest-hub] [ool-57-thread-7] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 7b7e6197-a78e-40b3-a8a4-6b28a1cebc22 rejected
+2026-12-02T15:11:37.842Z  INFO 10792 --- [dispatch-manifest-hub] [ool-57-thread-5] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 7b7e6197-a78e-40b3-a8a4-6b28a1cebc22 rejected
+2026-12-02T15:11:37.842Z  INFO 10792 --- [dispatch-manifest-hub] [ool-57-thread-3] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 7b7e6197-a78e-40b3-a8a4-6b28a1cebc22 rejected
+2026-12-02T15:11:37.843Z  INFO 10792 --- [dispatch-manifest-hub] [ool-57-thread-4] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 7b7e6197-a78e-40b3-a8a4-6b28a1cebc22 rejected
+2026-12-02T15:11:37.843Z  INFO 10792 --- [dispatch-manifest-hub] [ool-57-thread-2] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 7b7e6197-a78e-40b3-a8a4-6b28a1cebc22 rejected
+2026-12-02T15:11:37.844Z  INFO 10792 --- [dispatch-manifest-hub] [ool-57-thread-6] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 7b7e6197-a78e-40b3-a8a4-6b28a1cebc22 rejected
+2026-12-02T15:11:37.846Z  INFO 10792 --- [dispatch-manifest-hub] [ool-58-thread-4] d.c.d.s.ShipmentRegistrationService      : Registered shipment 82849ff4-7aa8-424f-b200-08b8e3fd1f2d for manifest e3c0591a-0ac2-43f3-8b89-ad69e6cdcdf8 (1 parcels, total 8.25)
+2026-12-02T15:11:37.847Z  INFO 10792 --- [dispatch-manifest-hub] [ool-58-thread-9] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest e3c0591a-0ac2-43f3-8b89-ad69e6cdcdf8 rejected
+2026-12-02T15:11:37.847Z  INFO 10792 --- [dispatch-manifest-hub] [ool-58-thread-8] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest e3c0591a-0ac2-43f3-8b89-ad69e6cdcdf8 rejected
+2026-12-02T15:11:37.848Z  INFO 10792 --- [dispatch-manifest-hub] [ol-58-thread-10] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest e3c0591a-0ac2-43f3-8b89-ad69e6cdcdf8 rejected
+2026-12-02T15:11:37.848Z  INFO 10792 --- [dispatch-manifest-hub] [ool-58-thread-5] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest e3c0591a-0ac2-43f3-8b89-ad69e6cdcdf8 rejected
+2026-12-02T15:11:37.848Z  INFO 10792 --- [dispatch-manifest-hub] [ool-58-thread-6] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest e3c0591a-0ac2-43f3-8b89-ad69e6cdcdf8 rejected
+2026-12-02T15:11:37.848Z  INFO 10792 --- [dispatch-manifest-hub] [ool-58-thread-7] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest e3c0591a-0ac2-43f3-8b89-ad69e6cdcdf8 rejected
+2026-12-02T15:11:37.849Z  INFO 10792 --- [dispatch-manifest-hub] [ool-58-thread-2] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest e3c0591a-0ac2-43f3-8b89-ad69e6cdcdf8 rejected
+2026-12-02T15:11:37.849Z  INFO 10792 --- [dispatch-manifest-hub] [ool-58-thread-3] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest e3c0591a-0ac2-43f3-8b89-ad69e6cdcdf8 rejected
+2026-12-02T15:11:37.850Z  INFO 10792 --- [dispatch-manifest-hub] [ool-58-thread-1] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest e3c0591a-0ac2-43f3-8b89-ad69e6cdcdf8 rejected
+2026-12-02T15:11:37.853Z  INFO 10792 --- [dispatch-manifest-hub] [ool-59-thread-2] d.c.d.s.ShipmentRegistrationService      : Registered shipment bc211651-551f-4c16-a7a3-b34661434348 for manifest 0e6781bd-2f88-4cb3-bf88-fa52d9c9395c (1 parcels, total 8.25)
+2026-12-02T15:11:37.854Z  INFO 10792 --- [dispatch-manifest-hub] [ool-59-thread-8] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 0e6781bd-2f88-4cb3-bf88-fa52d9c9395c rejected
+2026-12-02T15:11:37.854Z  INFO 10792 --- [dispatch-manifest-hub] [ol-59-thread-10] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 0e6781bd-2f88-4cb3-bf88-fa52d9c9395c rejected
+2026-12-02T15:11:37.854Z  INFO 10792 --- [dispatch-manifest-hub] [ool-59-thread-9] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 0e6781bd-2f88-4cb3-bf88-fa52d9c9395c rejected
+2026-12-02T15:11:37.854Z  INFO 10792 --- [dispatch-manifest-hub] [ool-59-thread-4] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 0e6781bd-2f88-4cb3-bf88-fa52d9c9395c rejected
+2026-12-02T15:11:37.854Z  INFO 10792 --- [dispatch-manifest-hub] [ool-59-thread-5] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 0e6781bd-2f88-4cb3-bf88-fa52d9c9395c rejected
+2026-12-02T15:11:37.854Z  INFO 10792 --- [dispatch-manifest-hub] [ool-59-thread-6] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 0e6781bd-2f88-4cb3-bf88-fa52d9c9395c rejected
+2026-12-02T15:11:37.857Z  INFO 10792 --- [dispatch-manifest-hub] [ool-59-thread-3] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 0e6781bd-2f88-4cb3-bf88-fa52d9c9395c rejected
+2026-12-02T15:11:37.857Z  INFO 10792 --- [dispatch-manifest-hub] [ool-59-thread-1] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 0e6781bd-2f88-4cb3-bf88-fa52d9c9395c rejected
+2026-12-02T15:11:37.857Z  INFO 10792 --- [dispatch-manifest-hub] [ool-59-thread-7] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 0e6781bd-2f88-4cb3-bf88-fa52d9c9395c rejected
+2026-12-02T15:11:37.859Z  INFO 10792 --- [dispatch-manifest-hub] [ool-60-thread-2] d.c.d.s.ShipmentRegistrationService      : Registered shipment 4a8ca4fd-cc69-4ab5-81ff-b89c4e9c3102 for manifest 8047c56c-9c69-4c7f-b418-43434682d2d9 (1 parcels, total 8.25)
+2026-12-02T15:11:37.859Z  INFO 10792 --- [dispatch-manifest-hub] [ol-60-thread-10] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 8047c56c-9c69-4c7f-b418-43434682d2d9 rejected
+2026-12-02T15:11:37.861Z  INFO 10792 --- [dispatch-manifest-hub] [ool-60-thread-9] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 8047c56c-9c69-4c7f-b418-43434682d2d9 rejected
+2026-12-02T15:11:37.861Z  INFO 10792 --- [dispatch-manifest-hub] [ool-60-thread-8] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 8047c56c-9c69-4c7f-b418-43434682d2d9 rejected
+2026-12-02T15:11:37.861Z  INFO 10792 --- [dispatch-manifest-hub] [ool-60-thread-7] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 8047c56c-9c69-4c7f-b418-43434682d2d9 rejected
+2026-12-02T15:11:37.861Z  INFO 10792 --- [dispatch-manifest-hub] [ool-60-thread-4] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 8047c56c-9c69-4c7f-b418-43434682d2d9 rejected
+2026-12-02T15:11:37.861Z  INFO 10792 --- [dispatch-manifest-hub] [ool-60-thread-6] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 8047c56c-9c69-4c7f-b418-43434682d2d9 rejected
+2026-12-02T15:11:37.862Z  INFO 10792 --- [dispatch-manifest-hub] [ool-60-thread-1] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 8047c56c-9c69-4c7f-b418-43434682d2d9 rejected
+2026-12-02T15:11:37.863Z  INFO 10792 --- [dispatch-manifest-hub] [ool-60-thread-3] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 8047c56c-9c69-4c7f-b418-43434682d2d9 rejected
+2026-12-02T15:11:37.863Z  INFO 10792 --- [dispatch-manifest-hub] [ool-60-thread-5] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 8047c56c-9c69-4c7f-b418-43434682d2d9 rejected
+2026-12-02T15:11:37.865Z  INFO 10792 --- [dispatch-manifest-hub] [ool-61-thread-1] d.c.d.s.ShipmentRegistrationService      : Registered shipment 12cb8c5e-d387-479b-8f42-39d56232cf50 for manifest b1f0360a-9e03-485d-adcf-b800902cd668 (1 parcels, total 8.25)
+2026-12-02T15:11:37.866Z  INFO 10792 --- [dispatch-manifest-hub] [ol-61-thread-10] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest b1f0360a-9e03-485d-adcf-b800902cd668 rejected
+2026-12-02T15:11:37.866Z  INFO 10792 --- [dispatch-manifest-hub] [ool-61-thread-9] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest b1f0360a-9e03-485d-adcf-b800902cd668 rejected
+2026-12-02T15:11:37.866Z  INFO 10792 --- [dispatch-manifest-hub] [ool-61-thread-8] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest b1f0360a-9e03-485d-adcf-b800902cd668 rejected
+2026-12-02T15:11:37.867Z  INFO 10792 --- [dispatch-manifest-hub] [ool-61-thread-7] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest b1f0360a-9e03-485d-adcf-b800902cd668 rejected
+2026-12-02T15:11:37.867Z  INFO 10792 --- [dispatch-manifest-hub] [ool-61-thread-6] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest b1f0360a-9e03-485d-adcf-b800902cd668 rejected
+2026-12-02T15:11:37.867Z  INFO 10792 --- [dispatch-manifest-hub] [ool-61-thread-4] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest b1f0360a-9e03-485d-adcf-b800902cd668 rejected
+2026-12-02T15:11:37.867Z  INFO 10792 --- [dispatch-manifest-hub] [ool-61-thread-5] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest b1f0360a-9e03-485d-adcf-b800902cd668 rejected
+2026-12-02T15:11:37.867Z  INFO 10792 --- [dispatch-manifest-hub] [ool-61-thread-3] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest b1f0360a-9e03-485d-adcf-b800902cd668 rejected
+2026-12-02T15:11:37.867Z  INFO 10792 --- [dispatch-manifest-hub] [ool-61-thread-2] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest b1f0360a-9e03-485d-adcf-b800902cd668 rejected
+M3: 10 threads -> 0 of 20 repetitions registered the manifest more than once
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.444 s -- in de.campusshop.dispatch.service.ConcurrentRegistrationTest
+[INFO] Running de.campusshop.dispatch.service.ShipmentRegistrationServiceTest
+2026-12-02T15:11:38.170Z  INFO 10792 --- [dispatch-manifest-hub] [           main] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 4b1d2c3e-5f60-4a71-8b92-a3b4c5d6e7f8 rejected
+2026-12-02T15:11:38.195Z ERROR 10792 --- [dispatch-manifest-hub] [           main] d.c.d.s.ShipmentRegistrationService      : Registration of shipment cee7c88b-283a-4b48-963b-4a71f1e9434c failed; removing archived manifest manifests/9c8b7a65-4d3e-4f21-9a0b-1c2d3e4f5a6b/cee7c88b-283a-4b48-963b-4a71f1e9434c.json
+
+java.lang.NullPointerException: Cannot invoke "java.math.BigDecimal.add(java.math.BigDecimal)" because the return value of "de.campusshop.dispatch.model.Tariff.baseFee()" is null
+	at de.campusshop.dispatch.service.ChargeCalculator.charge(ChargeCalculator.java:18) ~[classes/:na]
+	at de.campusshop.dispatch.service.ShipmentRegistrationService.registerLocked(ShipmentRegistrationService.java:105) ~[classes/:na]
+	at de.campusshop.dispatch.service.ShipmentRegistrationService.register(ShipmentRegistrationService.java:74) ~[classes/:na]
+	at de.campusshop.dispatch.service.ShipmentRegistrationServiceTest.lambda$failureWhilePricingRemovesTheArchivedManifest$2(ShipmentRegistrationServiceTest.java:156) ~[test-classes/:na]
+	at org.assertj.core.api.ThrowableAssert.catchThrowable(ThrowableAssert.java:63) ~[assertj-core-3.26.3.jar:na]
+	at org.assertj.core.api.AssertionsForClassTypes.catchThrowable(AssertionsForClassTypes.java:904) ~[assertj-core-3.26.3.jar:na]
+	at org.assertj.core.api.Assertions.catchThrowable(Assertions.java:1470) ~[assertj-core-3.26.3.jar:na]
+	at org.assertj.core.api.Assertions.assertThatThrownBy(Assertions.java:1313) ~[assertj-core-3.26.3.jar:na]
+	at de.campusshop.dispatch.service.ShipmentRegistrationServiceTest.failureWhilePricingRemovesTheArchivedManifest(ShipmentRegistrationServiceTest.java:156) ~[test-classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:767) ~[junit-platform-commons-1.11.4.jar:1.11.4]
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:147) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$8(TestMethodTestDescriptor.java:217) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:213) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:138) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:68) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:156) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:146) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:144) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:143) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:100) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596) ~[na:na]
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:160) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:146) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:144) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:143) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:100) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596) ~[na:na]
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:160) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:146) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:144) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:143) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:100) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198) ~[junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169) ~[junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93) ~[junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58) ~[junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141) ~[junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57) ~[junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103) ~[junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85) ~[junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47) ~[junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56) ~[surefire-junit-platform-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184) ~[surefire-junit-platform-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148) ~[surefire-junit-platform-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122) ~[surefire-junit-platform-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385) ~[surefire-booter-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162) ~[surefire-booter-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507) ~[surefire-booter-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495) ~[surefire-booter-3.5.2.jar:3.5.2]
+
+2026-12-02T15:11:38.236Z ERROR 10792 --- [dispatch-manifest-hub] [           main] d.c.d.s.ShipmentRegistrationService      : Registration of shipment dc7fa8a3-9b3a-45a6-84ca-6bc858bfdd52 failed; removing archived manifest manifests/9c8b7a65-4d3e-4f21-9a0b-1c2d3e4f5a6b/dc7fa8a3-9b3a-45a6-84ca-6bc858bfdd52.json
+
+java.lang.IllegalStateException: DynamoDB down
+	at de.campusshop.dispatch.service.ShipmentRegistrationService.registerLocked(ShipmentRegistrationService.java:125) ~[classes/:na]
+	at de.campusshop.dispatch.service.ShipmentRegistrationService.register(ShipmentRegistrationService.java:74) ~[classes/:na]
+	at de.campusshop.dispatch.service.ShipmentRegistrationServiceTest.lambda$failedIndexWriteRemovesTheArchivedManifest$1(ShipmentRegistrationServiceTest.java:141) ~[test-classes/:na]
+	at org.assertj.core.api.ThrowableAssert.catchThrowable(ThrowableAssert.java:63) ~[assertj-core-3.26.3.jar:na]
+	at org.assertj.core.api.AssertionsForClassTypes.catchThrowable(AssertionsForClassTypes.java:904) ~[assertj-core-3.26.3.jar:na]
+	at org.assertj.core.api.Assertions.catchThrowable(Assertions.java:1470) ~[assertj-core-3.26.3.jar:na]
+	at org.assertj.core.api.Assertions.assertThatThrownBy(Assertions.java:1313) ~[assertj-core-3.26.3.jar:na]
+	at de.campusshop.dispatch.service.ShipmentRegistrationServiceTest.failedIndexWriteRemovesTheArchivedManifest(ShipmentRegistrationServiceTest.java:141) ~[test-classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:767) ~[junit-platform-commons-1.11.4.jar:1.11.4]
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:147) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$8(TestMethodTestDescriptor.java:217) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:213) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:138) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:68) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:156) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:146) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:144) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:143) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:100) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596) ~[na:na]
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:160) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:146) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:144) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:143) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:100) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596) ~[na:na]
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:160) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:146) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:144) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:143) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:100) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198) ~[junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169) ~[junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93) ~[junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58) ~[junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141) ~[junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57) ~[junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103) ~[junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85) ~[junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47) ~[junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56) ~[surefire-junit-platform-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184) ~[surefire-junit-platform-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148) ~[surefire-junit-platform-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122) ~[surefire-junit-platform-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385) ~[surefire-booter-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162) ~[surefire-booter-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507) ~[surefire-booter-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495) ~[surefire-booter-3.5.2.jar:3.5.2]
+
+2026-12-02T15:11:38.262Z  WARN 10792 --- [dispatch-manifest-hub] [           main] d.c.d.s.ShipmentRegistrationService      : Parcel 2 (TRF-350) of shipment ef323034-63f0-4af7-b75f-2441716c1b5c is UNRATED
+2026-12-02T15:11:38.262Z  INFO 10792 --- [dispatch-manifest-hub] [           main] d.c.d.s.ShipmentRegistrationService      : Registered shipment ef323034-63f0-4af7-b75f-2441716c1b5c for manifest 4b1d2c3e-5f60-4a71-8b92-a3b4c5d6e7f8 (2 parcels, total 8.25)
+2026-12-02T15:11:38.274Z  INFO 10792 --- [dispatch-manifest-hub] [           main] d.c.d.s.ShipmentRegistrationService      : Registered shipment feba210e-3046-48e8-a8b6-6ef55a45ec5a for manifest 4b1d2c3e-5f60-4a71-8b92-a3b4c5d6e7f8 (2 parcels, total 16.99)
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.399 s -- in de.campusshop.dispatch.service.ShipmentRegistrationServiceTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 37, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jacoco:0.8.12:report (report) @ dispatch-manifest-hub ---
+[INFO] Loading execution data file C:\Users\bbvru\OneDrive - University of Edinburgh\year 3\ILP\CW2 template\submission\source\target\jacoco.exec
+[INFO] Analyzed bundle 'dispatch-manifest-hub' with 40 classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  29.880 s
+[INFO] Finished at: 2026-12-02T15:11:39Z
+[INFO] ------------------------------------------------------------------------

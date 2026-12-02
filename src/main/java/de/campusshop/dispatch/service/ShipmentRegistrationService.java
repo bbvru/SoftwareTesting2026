@@ -46,6 +46,11 @@ public class ShipmentRegistrationService {
     private final ManifestMapper mapper;
     private final Clock clock;
 
+    /** Lock stripes: registrations of the same manifestNo run one at a time (D2, M3). */
+    private static final int LOCK_STRIPES = 64;
+    private final Object[] manifestLocks =
+            java.util.stream.Stream.generate(Object::new).limit(LOCK_STRIPES).toArray();
+
     public ShipmentRegistrationService(ShipmentRepository shipments, ManifestArchive archive, TariffClient tariffClient,
                                        ChargeCalculator calculator, ManifestMapper mapper, Clock clock) {
         this.shipments = shipments;
@@ -61,6 +66,16 @@ public class ShipmentRegistrationService {
      * @param rawManifest the request body exactly as received; this is what goes to S3
      */
     public ShipmentRecord register(DispatchManifest manifest, byte[] rawManifest) {
+        // The duplicate check and the DynamoDB write must not interleave for the same manifestNo,
+        // otherwise concurrent requests all pass the check (D2). This holds within one instance;
+        // across instances a conditional DynamoDB write would be needed (see LO4).
+        Object lock = manifestLocks[Math.floorMod(manifest.manifestNo().hashCode(), LOCK_STRIPES)];
+        synchronized (lock) {
+            return registerLocked(manifest, rawManifest);
+        }
+    }
+
+    private ShipmentRecord registerLocked(DispatchManifest manifest, byte[] rawManifest) {
         String manifestNo = manifest.manifestNo();
         String carrierId = manifest.carrier().carrierId();
 
