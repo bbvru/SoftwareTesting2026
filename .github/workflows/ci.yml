@@ -1,0 +1,55 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the code
+        uses: actions/checkout@v4
+
+      - name: Set up Java 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+
+      - name: Build, run tests and measure coverage
+        run: ./mvnw -B verify
+
+      - name: Write test and coverage summary
+        if: always()
+        run: |
+          {
+            echo "### Test results"
+            tests=$(grep -ho 'tests="[0-9]*"' target/surefire-reports/TEST-*.xml 2>/dev/null | tr -dc '0-9\n' | awk '{s+=$1} END{print s+0}')
+            fails=$(grep -ho 'failures="[0-9]*"' target/surefire-reports/TEST-*.xml 2>/dev/null | tr -dc '0-9\n' | awk '{s+=$1} END{print s+0}')
+            echo "Tests run: $tests, failures: $fails"
+            echo
+            if [ -f target/site/jacoco/jacoco.csv ]; then
+              awk -F, 'NR>1{bm+=$6;bc+=$7;lm+=$8;lc+=$9} END{printf "### Coverage (JaCoCo)\n\n| Line | Branch |\n|---|---|\n| %.1f%% | %.1f%% |\n",100*lc/(lm+lc),100*bc/(bm+bc)}' target/site/jacoco/jacoco.csv
+            else
+              echo "No coverage report (the build failed before it was generated)."
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload test and coverage reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-reports
+          path: |
+            target/surefire-reports/
+            target/site/jacoco/
+
+      - name: Upload the jar
+        uses: actions/upload-artifact@v4
+        with:
+          name: dispatch-manifest-hub-jar
+          path: target/*.jar
