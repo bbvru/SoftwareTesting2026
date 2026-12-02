@@ -4,6 +4,9 @@ import de.campusshop.dispatch.mapper.ManifestMapper;
 import de.campusshop.dispatch.model.Tariff;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.extension.ExtendWith;
+import org.springframework.boot.test.system.CapturedOutput;
+import org.springframework.boot.test.system.OutputCaptureExtension;
 import org.springframework.http.HttpMethod;
 import org.springframework.http.MediaType;
 import org.springframework.test.web.client.MockRestServiceServer;
@@ -18,7 +21,7 @@ import static org.springframework.test.web.client.response.MockRestResponseCreat
 import static org.springframework.test.web.client.response.MockRestResponseCreators.withServerError;
 import static org.springframework.test.web.client.response.MockRestResponseCreators.withSuccess;
 
-
+@ExtendWith(OutputCaptureExtension.class)
 class RestTariffClientTest {
     private static final String BASE_URL = "http://tariff-service:8082";
 
@@ -69,5 +72,26 @@ class RestTariffClientTest {
 
         assertThat(client.findTariff("TRF-1")).isEmpty();
         server.verify();
+    }
+
+    // 2a
+    @Test
+    void notFoundIsLoggedWithItsStatus(CapturedOutput output) {
+        server.expect(requestTo(BASE_URL + "/tariffs/TRF-350"))
+                .andRespond(withResourceNotFound());
+
+        client.findTariff("TRF-350");
+
+        assertThat(output).contains("TRF-350").contains("404");
+    }
+
+    @Test
+    void serverErrorIsLoggedWithItsStatus(CapturedOutput output) {
+        server.expect(requestTo(BASE_URL + "/tariffs/TRF-1"))
+                .andRespond(withServerError());
+
+        client.findTariff("TRF-1");
+
+        assertThat(output).contains("TRF-1").contains("500");
     }
 }
