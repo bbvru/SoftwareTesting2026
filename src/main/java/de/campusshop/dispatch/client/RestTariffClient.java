@@ -12,6 +12,8 @@ import org.springframework.web.client.RestClientException;
 
 import java.util.Optional;
 
+import org.springframework.web.client.RestClientResponseException;
+
 /**
  * Calls the external tariff service ({@code GET {url}/tariffs/{tariffCode}}).
  *
@@ -52,8 +54,11 @@ public class RestTariffClient implements TariffClient {
 
             return Optional.of(mapper.toTariff(response));
 
+        } catch (RestClientResponseException e) {
+            log.warn("No tariff for {}: tariff service answered HTTP {}", tariffCode, e.getStatusCode().value());
+            return Optional.empty();
         } catch (RestClientException e) {
-            log.warn("No tariff for {}", tariffCode);
+            log.warn("No tariff for {}: tariff service call failed ({})", tariffCode, e.getMessage());
             return Optional.empty();
         }
     }
