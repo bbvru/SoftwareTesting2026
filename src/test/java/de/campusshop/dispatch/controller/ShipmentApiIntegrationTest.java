@@ -15,6 +15,11 @@ import static org.springframework.test.web.servlet.request.MockMvcRequestBuilder
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.post;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;
 
+import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.Arguments;
+import org.junit.jupiter.params.provider.MethodSource;
+import java.util.stream.Stream;
+
 /**
  * Drives the whole API in-process with the {@code inmemory} profile (in-memory S3 and DynamoDB
  * replacements) and simulated tariffs, so no Docker is needed.
@@ -127,4 +132,46 @@ class ShipmentApiIntegrationTest {
                 .andExpect(status().isConflict())
                 .andExpect(jsonPath("$.errorCode").value("DUPLICATE_MANIFEST"));
     }
+
+    // T6 (R3): one invalid class per request (equivalence partitioning); each is rejected and nothing is stored
+    private static final String T6_CARRIER = "dddddddd-dddd-4ddd-8ddd-dddddddddddd";
+
+    private static String manifestWith(String manifestNo, String dispatchDate, String parcels) {
+        return """
+                { "manifestNo": "%s",
+                  "carrier": { "carrierId": "%s", "name": "Campus Couriers", "contactEmail": "ops@campus-couriers.example" },
+                  "dispatchDate": %s,
+                  "parcels": %s }
+                """.formatted(manifestNo, T6_CARRIER, dispatchDate, parcels);
+    }
+
+    static Stream<Arguments> invalidManifestClasses() {
+        return Stream.of(
+                Arguments.of("blank tariffCode",
+                        manifestWith("44444444-4444-4444-8444-444444444441", "\"2026-11-20\"",
+                                "[ { \"tariffCode\": \"\", \"weightKg\": 1 } ]"), "VALIDATION_FAILED"),
+                Arguments.of("null parcel in the list",
+                        manifestWith("44444444-4444-4444-8444-444444444442", "\"2026-11-20\"", "[ null ]"),
+                        "VALIDATION_FAILED"),
+                Arguments.of("negative weight",
+                        manifestWith("44444444-4444-4444-8444-444444444443", "\"2026-11-20\"",
+                                "[ { \"tariffCode\": \"TRF-1\", \"weightKg\": -1 } ]"), "VALIDATION_FAILED"),
+                Arguments.of("dispatchDate in the wrong format",
+                        manifestWith("44444444-4444-4444-8444-444444444444", "\"20/11/2026\"",
+                                "[ { \"tariffCode\": \"TRF-1\", \"weightKg\": 1 } ]"), "VALIDATION_FAILED"),
+                Arguments.of("body is not JSON", "{ not json", "MALFORMED_MANIFEST"));
+    }
+
+    @ParameterizedTest(name = "rejects: {0}")
+    @MethodSource("invalidManifestClasses")
+    void invalidManifestClassIsRejectedAndNothingStored(String label, String body, String errorCode) throws Exception {
+        mvc.perform(post("/dispatch/manifests").contentType(MediaType.APPLICATION_JSON).content(body))
+                .andExpect(status().isBadRequest())
+                .andExpect(jsonPath("$.errorCode").value(errorCode));
+
+        mvc.perform(get("/carriers/{id}/shipments", T6_CARRIER))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.length()").value(0));   // nothing was stored
+    }
+
 }
