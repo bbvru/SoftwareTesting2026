@@ -1,0 +1,8 @@
+T3: waiting for http://localhost:8080/actuator/health ...
+T3: carrier 52ae04e1-7f5f-4422-a5ff-25696754402e
+T3: registered dispatchDate 2026-11-22 -> HTTP 201
+T3: registered dispatchDate 2026-11-20 -> HTTP 201
+T3: registered dispatchDate 2026-11-21 -> HTTP 201
+T3: expected order: 2026-11-20 2026-11-21 2026-11-22
+T3: actual order:   2026-11-20 2026-11-21 2026-11-22
+T3 PASS: shipments returned oldest dispatchDate first (real DynamoDB index)
