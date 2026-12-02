@@ -1,0 +1,567 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------< de.campusshop:dispatch-manifest-hub >-----------------
+[INFO] Building dispatch-manifest-hub cw2
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (prepare-agent) @ dispatch-manifest-hub ---
+[INFO] argLine set to "-javaagent:C:\\Users\\bbvru\\.m2\\repository\\org\\jacoco\\org.jacoco.agent\\0.8.12\\org.jacoco.agent-0.8.12-runtime.jar=destfile=C:\\Users\\bbvru\\OneDrive - University of Edinburgh\\year 3\\ILP\\CW2 template\\submission\\source\\target\\jacoco.exec"
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ dispatch-manifest-hub ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ dispatch-manifest-hub ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ dispatch-manifest-hub ---
+[INFO] skip non existing resourceDirectory C:\Users\bbvru\OneDrive - University of Edinburgh\year 3\ILP\CW2 template\submission\source\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ dispatch-manifest-hub ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 9 source files with javac [debug parameters release 21] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.5.2:test (default-test) @ dispatch-manifest-hub ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running de.campusshop.dispatch.service.ConcurrentRegistrationTest
+15:04:07.289 [pool-2-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment e5de6db0-2470-421f-8e87-8d7db15ef55c for manifest aefd5c0b-f30e-4d85-9260-5a9429d81f5b (1 parcels, total 8.25)
+15:04:07.289 [pool-2-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 78968de3-abdc-4cfb-8369-0fd9a0f06e38 for manifest aefd5c0b-f30e-4d85-9260-5a9429d81f5b (1 parcels, total 8.25)
+15:04:07.316 [pool-3-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 7eb2c0e3-c00d-473e-9fba-6132d78b6052 for manifest ccbfb085-065c-47d0-962c-9d8fbd6d6891 (1 parcels, total 8.25)
+15:04:07.316 [pool-3-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 0d708300-7263-484d-a83d-f9b1365b4cdc for manifest ccbfb085-065c-47d0-962c-9d8fbd6d6891 (1 parcels, total 8.25)
+15:04:07.318 [pool-4-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 89c25610-26dc-43b0-86b6-fae4e8b376ba for manifest 39313740-4f8c-4bd2-8728-0d7ed8e468b3 (1 parcels, total 8.25)
+15:04:07.318 [pool-4-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 5749d181-4cc6-4d37-b083-0dd92ee308f3 for manifest 39313740-4f8c-4bd2-8728-0d7ed8e468b3 (1 parcels, total 8.25)
+15:04:07.319 [pool-5-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 837154a0-c0bf-4c07-a992-1b528fab18fe for manifest 2e3a1359-38bb-4112-ae94-9ce9d1500169 (1 parcels, total 8.25)
+15:04:07.319 [pool-5-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment f3e8eb38-e7a0-486d-9356-abdd3e3c5acb for manifest 2e3a1359-38bb-4112-ae94-9ce9d1500169 (1 parcels, total 8.25)
+15:04:07.320 [pool-6-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 8f35ec4a-a971-4953-9e68-fa3377308b21 for manifest 65815b9b-ea04-4eb2-af33-560e1e244995 (1 parcels, total 8.25)
+15:04:07.320 [pool-6-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 8c33b97a-b4ab-464f-ab46-285d8c57351a for manifest 65815b9b-ea04-4eb2-af33-560e1e244995 (1 parcels, total 8.25)
+15:04:07.322 [pool-7-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 981c988e-84e2-46f5-95b8-c3b65b7292a2 for manifest 7656bad2-882e-4d8d-8f74-75df2555c257 (1 parcels, total 8.25)
+15:04:07.322 [pool-7-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 0027a9e5-2ec2-46ae-aaf4-6b3ee1245867 for manifest 7656bad2-882e-4d8d-8f74-75df2555c257 (1 parcels, total 8.25)
+15:04:07.323 [pool-8-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment a44fa7f1-f3c3-4922-99bf-f7f41f5f1536 for manifest 6c211ec1-1c07-4756-84ce-6ec9693fec4d (1 parcels, total 8.25)
+15:04:07.323 [pool-8-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment f1f29a62-23cb-428c-a4d3-c87cf8868417 for manifest 6c211ec1-1c07-4756-84ce-6ec9693fec4d (1 parcels, total 8.25)
+15:04:07.325 [pool-9-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment cf733a94-1e7e-4d2d-8409-4df8a51a6ca9 for manifest 084b48e2-6e7d-465b-a1fa-a554ada498e8 (1 parcels, total 8.25)
+15:04:07.325 [pool-9-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 9bda6124-b3ea-4a32-bdfe-d910992b6766 for manifest 084b48e2-6e7d-465b-a1fa-a554ada498e8 (1 parcels, total 8.25)
+15:04:07.325 [pool-10-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 01c7dece-882b-4118-9479-53cd430ec88d for manifest 1b440922-617c-4534-a360-50b92f1696ae (1 parcels, total 8.25)
+15:04:07.326 [pool-10-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 2df14bc7-2095-46da-be14-aa6d9599d579 for manifest 1b440922-617c-4534-a360-50b92f1696ae (1 parcels, total 8.25)
+15:04:07.327 [pool-11-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 77db42ce-c272-45bb-b36c-21fd1262ea17 for manifest 29891864-a2ad-43b5-bc6b-da643d4edbc3 (1 parcels, total 8.25)
+15:04:07.327 [pool-11-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 82a41bab-3bbd-4873-bd21-8c88494d3011 for manifest 29891864-a2ad-43b5-bc6b-da643d4edbc3 (1 parcels, total 8.25)
+15:04:07.329 [pool-12-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 9d5e54eb-1791-4af2-a9e8-fd1dfda6198c for manifest 3f233f18-58d6-4b2a-b69c-3f6961d30ba2 (1 parcels, total 8.25)
+15:04:07.330 [pool-12-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment f61ed7ba-b53b-4213-be8f-a7b12ae10727 for manifest 3f233f18-58d6-4b2a-b69c-3f6961d30ba2 (1 parcels, total 8.25)
+15:04:07.331 [pool-13-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 97795423-0320-411a-a9c3-6f93321e4fc4 for manifest 7464b681-d114-4581-a899-669de8737a1f (1 parcels, total 8.25)
+15:04:07.332 [pool-13-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 81e144f1-aad8-4705-9aa5-dd9d09537198 for manifest 7464b681-d114-4581-a899-669de8737a1f (1 parcels, total 8.25)
+15:04:07.333 [pool-14-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment b724f1a7-66ac-4ca3-9e3a-34a001afa951 for manifest 785f9f7d-fbc3-4367-98e3-b6bebf991d6e (1 parcels, total 8.25)
+15:04:07.333 [pool-14-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 7b0fb744-ed8c-479a-953d-804f85408c05 for manifest 785f9f7d-fbc3-4367-98e3-b6bebf991d6e (1 parcels, total 8.25)
+15:04:07.335 [pool-15-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 011aaf37-e856-4bc5-bccf-21d2d2fc946e for manifest e229fcee-1ee2-4b80-b5d5-49e679c83513 (1 parcels, total 8.25)
+15:04:07.335 [pool-15-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 508bca74-f829-4f3b-9198-16c79af36ed4 for manifest e229fcee-1ee2-4b80-b5d5-49e679c83513 (1 parcels, total 8.25)
+15:04:07.337 [pool-16-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 29879f35-140f-4492-9acf-ab5e54177145 for manifest 3b6f5b66-6b8a-41aa-be60-21d3e8f0aa98 (1 parcels, total 8.25)
+15:04:07.336 [pool-16-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 47b613dd-cb8c-44b7-9e0c-d9a679a28b47 for manifest 3b6f5b66-6b8a-41aa-be60-21d3e8f0aa98 (1 parcels, total 8.25)
+15:04:07.337 [pool-17-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 77a4c07f-9b54-44a3-93e1-dadd0b173b9f for manifest 928271df-b1e8-4c05-8d31-cf3db18584fa (1 parcels, total 8.25)
+15:04:07.337 [pool-17-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 64157d10-e94f-46c8-a01c-ab92ad2cf792 for manifest 928271df-b1e8-4c05-8d31-cf3db18584fa (1 parcels, total 8.25)
+15:04:07.339 [pool-18-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 0a8ec645-5498-4886-b112-a0bb0aba4a6e for manifest db2c8097-6a33-43a0-a221-5ab645b6b890 (1 parcels, total 8.25)
+15:04:07.339 [pool-18-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 2b7ea7d1-98fd-45b0-ab10-cd84b96fba2b for manifest db2c8097-6a33-43a0-a221-5ab645b6b890 (1 parcels, total 8.25)
+15:04:07.342 [pool-19-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 2ecea36c-69d8-478f-8222-11b71c64e8a9 for manifest d9676bff-6426-4b56-ad4b-616169c54dd4 (1 parcels, total 8.25)
+15:04:07.342 [pool-19-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment ff510f09-182a-4f50-bea1-18b3a9c8e6b7 for manifest d9676bff-6426-4b56-ad4b-616169c54dd4 (1 parcels, total 8.25)
+15:04:07.345 [pool-20-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment e52c7f7e-415c-4b2d-9f31-4883e5d93dad for manifest 26fd711e-e015-4ff8-b2ee-3330a02c5dde (1 parcels, total 8.25)
+15:04:07.345 [pool-20-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment cc30eb1a-e7a9-4cf4-b4bc-6a5c9ca2bca6 for manifest 26fd711e-e015-4ff8-b2ee-3330a02c5dde (1 parcels, total 8.25)
+15:04:07.347 [pool-21-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 361751d8-47a7-4ff5-b93a-454dc66babc8 for manifest 843d4c68-ae1f-4ca3-9fa2-b68e95949808 (1 parcels, total 8.25)
+15:04:07.347 [pool-21-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment e451895f-f3b2-48b1-8df2-3c88f5e2f98c for manifest 843d4c68-ae1f-4ca3-9fa2-b68e95949808 (1 parcels, total 8.25)
+M3: 2 threads -> 20 of 20 repetitions registered the manifest more than once
+15:04:07.650 [pool-22-thread-4] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 738394c9-ae16-4dea-98ad-5849022ccabe for manifest f6e0bc0f-78bd-47c2-9ddc-9be07de6c3b0 (1 parcels, total 8.25)
+15:04:07.650 [pool-22-thread-5] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment ee3a2ffa-6904-4ebc-8e9c-96204234e878 for manifest f6e0bc0f-78bd-47c2-9ddc-9be07de6c3b0 (1 parcels, total 8.25)
+15:04:07.650 [pool-22-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment fc1041f0-be5e-4118-b17e-8aa33947b829 for manifest f6e0bc0f-78bd-47c2-9ddc-9be07de6c3b0 (1 parcels, total 8.25)
+15:04:07.650 [pool-22-thread-3] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 6916b890-6d2f-4322-b00a-248ddd99e0ce for manifest f6e0bc0f-78bd-47c2-9ddc-9be07de6c3b0 (1 parcels, total 8.25)
+15:04:07.650 [pool-22-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment f751d2b2-2aaf-4bb6-a316-374ecb59851c for manifest f6e0bc0f-78bd-47c2-9ddc-9be07de6c3b0 (1 parcels, total 8.25)
+15:04:07.652 [pool-23-thread-5] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 011c6c4b-3c53-475c-8ad9-6217356fd3dc for manifest f5bbc126-1dd4-447b-838a-73faf4340a76 (1 parcels, total 8.25)
+15:04:07.652 [pool-23-thread-4] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 4359575f-edfd-4280-89ef-175003787221 for manifest f5bbc126-1dd4-447b-838a-73faf4340a76 (1 parcels, total 8.25)
+15:04:07.652 [pool-23-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment cfdf338f-1df1-4b6f-a3d9-fc17d45547b7 for manifest f5bbc126-1dd4-447b-838a-73faf4340a76 (1 parcels, total 8.25)
+15:04:07.652 [pool-23-thread-3] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Duplicate manifest f5bbc126-1dd4-447b-838a-73faf4340a76 rejected
+15:04:07.652 [pool-23-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 7f065c43-837a-4528-924d-ad7c260a4e5b for manifest f5bbc126-1dd4-447b-838a-73faf4340a76 (1 parcels, total 8.25)
+15:04:07.656 [pool-24-thread-4] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Duplicate manifest a97d8710-3395-444e-91b4-29838c6006f6 rejected
+15:04:07.656 [pool-24-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment a756b13f-d80d-4f89-b264-a2c0476dbc4d for manifest a97d8710-3395-444e-91b4-29838c6006f6 (1 parcels, total 8.25)
+15:04:07.656 [pool-24-thread-5] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 6aad92ea-af0f-4ec2-8d68-48de43e0efb6 for manifest a97d8710-3395-444e-91b4-29838c6006f6 (1 parcels, total 8.25)
+15:04:07.656 [pool-24-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment a1b0f8f2-32dd-4e62-935f-e352778f0547 for manifest a97d8710-3395-444e-91b4-29838c6006f6 (1 parcels, total 8.25)
+15:04:07.656 [pool-24-thread-3] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 641fbdd8-48c0-4b50-a0ac-ce6659ea95c3 for manifest a97d8710-3395-444e-91b4-29838c6006f6 (1 parcels, total 8.25)
+15:04:07.659 [pool-25-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment b38f4811-9896-475a-840e-62a0b2a03dca for manifest d4170da3-381f-4b1f-a814-fbc6d64b6733 (1 parcels, total 8.25)
+15:04:07.659 [pool-25-thread-5] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 01143652-9b5e-4886-839e-0d37dd776f3e for manifest d4170da3-381f-4b1f-a814-fbc6d64b6733 (1 parcels, total 8.25)
+15:04:07.659 [pool-25-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 483a69f5-4861-4e28-ac73-fbbe2602ca7d for manifest d4170da3-381f-4b1f-a814-fbc6d64b6733 (1 parcels, total 8.25)
+15:04:07.659 [pool-25-thread-4] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 6782126f-3ee3-4efd-8d1f-83800e047824 for manifest d4170da3-381f-4b1f-a814-fbc6d64b6733 (1 parcels, total 8.25)
+15:04:07.659 [pool-25-thread-3] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment bb795af9-27e8-402a-8efb-2fa2590d20b3 for manifest d4170da3-381f-4b1f-a814-fbc6d64b6733 (1 parcels, total 8.25)
+15:04:07.662 [pool-26-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment a5b99ae2-449d-4959-9aba-5a095dfc73d7 for manifest efcd2035-cd2b-49f2-9e96-1ef364bf3a3b (1 parcels, total 8.25)
+15:04:07.662 [pool-26-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment b79acb28-d332-4a31-a665-9c2c023f2ede for manifest efcd2035-cd2b-49f2-9e96-1ef364bf3a3b (1 parcels, total 8.25)
+15:04:07.662 [pool-26-thread-4] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 8de5a7fb-e5c8-45d7-afd2-f85fe313ad08 for manifest efcd2035-cd2b-49f2-9e96-1ef364bf3a3b (1 parcels, total 8.25)
+15:04:07.662 [pool-26-thread-3] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment f7932d98-cdc5-49bb-81aa-37e05975bdc1 for manifest efcd2035-cd2b-49f2-9e96-1ef364bf3a3b (1 parcels, total 8.25)
+15:04:07.663 [pool-26-thread-5] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 0ac2f677-67ff-40d3-a9aa-733491e9d91f for manifest efcd2035-cd2b-49f2-9e96-1ef364bf3a3b (1 parcels, total 8.25)
+15:04:07.666 [pool-27-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 86af9d38-c93f-4f57-87ad-a12f39415c4c for manifest 6dbf8a12-421d-4395-93d1-6b2d60280fdc (1 parcels, total 8.25)
+15:04:07.666 [pool-27-thread-5] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 87acf08e-6d90-452b-bb11-dc3fe15a30d2 for manifest 6dbf8a12-421d-4395-93d1-6b2d60280fdc (1 parcels, total 8.25)
+15:04:07.666 [pool-27-thread-3] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment f409c291-af1f-4b3d-be6a-c3c17927eab4 for manifest 6dbf8a12-421d-4395-93d1-6b2d60280fdc (1 parcels, total 8.25)
+15:04:07.666 [pool-27-thread-4] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 5de3e1c1-6a1f-4425-8d42-3173790b07b2 for manifest 6dbf8a12-421d-4395-93d1-6b2d60280fdc (1 parcels, total 8.25)
+15:04:07.666 [pool-27-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment a21a425f-8513-41a5-a9f3-4b851adb8c86 for manifest 6dbf8a12-421d-4395-93d1-6b2d60280fdc (1 parcels, total 8.25)
+15:04:07.668 [pool-28-thread-5] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Duplicate manifest 9b3e7e87-519c-426d-b3bd-ae02e00b2bb1 rejected
+15:04:07.668 [pool-28-thread-4] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Duplicate manifest 9b3e7e87-519c-426d-b3bd-ae02e00b2bb1 rejected
+15:04:07.668 [pool-28-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 1b6b8c81-e109-450c-8d64-7cfa32f41d71 for manifest 9b3e7e87-519c-426d-b3bd-ae02e00b2bb1 (1 parcels, total 8.25)
+15:04:07.668 [pool-28-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Duplicate manifest 9b3e7e87-519c-426d-b3bd-ae02e00b2bb1 rejected
+15:04:07.668 [pool-28-thread-3] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Duplicate manifest 9b3e7e87-519c-426d-b3bd-ae02e00b2bb1 rejected
+15:04:07.675 [pool-29-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 7f757231-58af-489c-968b-ac681b1ad708 for manifest 83f13274-3300-4637-aee8-09692bdc1dbd (1 parcels, total 8.25)
+15:04:07.675 [pool-29-thread-3] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment cc183b83-f4cb-43b0-8e9b-6d74411a0442 for manifest 83f13274-3300-4637-aee8-09692bdc1dbd (1 parcels, total 8.25)
+15:04:07.675 [pool-29-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 4c8a78f5-df36-4ea8-aa6a-3e64bc95c39e for manifest 83f13274-3300-4637-aee8-09692bdc1dbd (1 parcels, total 8.25)
+15:04:07.675 [pool-29-thread-4] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment f510bae3-c931-4403-91e2-443e164f8ee1 for manifest 83f13274-3300-4637-aee8-09692bdc1dbd (1 parcels, total 8.25)
+15:04:07.675 [pool-29-thread-5] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment a439259a-4e3e-4d38-95b9-94e7a7c7d173 for manifest 83f13274-3300-4637-aee8-09692bdc1dbd (1 parcels, total 8.25)
+15:04:07.679 [pool-30-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment f0037b6d-f9ba-4169-bffc-96a7ab35284b for manifest 892f8bf1-854b-4ad2-8efb-cf418f264994 (1 parcels, total 8.25)
+15:04:07.679 [pool-30-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment d455b0e7-8881-4946-9c2b-ae16f3dee1ea for manifest 892f8bf1-854b-4ad2-8efb-cf418f264994 (1 parcels, total 8.25)
+15:04:07.679 [pool-30-thread-3] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 1615236f-f1bd-4ab4-94b3-b68472511677 for manifest 892f8bf1-854b-4ad2-8efb-cf418f264994 (1 parcels, total 8.25)
+15:04:07.679 [pool-30-thread-5] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment c38f7efd-3bfa-4ba5-9a71-b07d419ae76e for manifest 892f8bf1-854b-4ad2-8efb-cf418f264994 (1 parcels, total 8.25)
+15:04:07.679 [pool-30-thread-4] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 76da55ab-cdb1-4c15-b4c3-603144efcb47 for manifest 892f8bf1-854b-4ad2-8efb-cf418f264994 (1 parcels, total 8.25)
+15:04:07.682 [pool-31-thread-4] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 92aaec36-0d11-42cb-a1c5-d5b379a82d4b for manifest fe784e42-04cc-4a59-a96d-3c0c9531a5ee (1 parcels, total 8.25)
+15:04:07.682 [pool-31-thread-5] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Duplicate manifest fe784e42-04cc-4a59-a96d-3c0c9531a5ee rejected
+15:04:07.682 [pool-31-thread-3] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 732fe138-dc57-4b0e-82d6-23348a17b379 for manifest fe784e42-04cc-4a59-a96d-3c0c9531a5ee (1 parcels, total 8.25)
+15:04:07.682 [pool-31-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 4d823b54-4952-4781-9dbb-d36543356f4c for manifest fe784e42-04cc-4a59-a96d-3c0c9531a5ee (1 parcels, total 8.25)
+15:04:07.682 [pool-31-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment aef1fe5e-bd6e-4416-8adf-65d57fcef6b1 for manifest fe784e42-04cc-4a59-a96d-3c0c9531a5ee (1 parcels, total 8.25)
+15:04:07.685 [pool-32-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 747d2b4d-1037-4670-a090-519a6c54c086 for manifest 036110f8-7733-4c55-8197-afe09a0b9186 (1 parcels, total 8.25)
+15:04:07.685 [pool-32-thread-5] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 55d97f61-cc88-4007-ad82-3457772e4dd8 for manifest 036110f8-7733-4c55-8197-afe09a0b9186 (1 parcels, total 8.25)
+15:04:07.686 [pool-32-thread-4] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment b569bcac-86ec-48a0-ab16-cf6a2181c7bc for manifest 036110f8-7733-4c55-8197-afe09a0b9186 (1 parcels, total 8.25)
+15:04:07.685 [pool-32-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 38369fd8-a212-4c27-b4ef-bd6adfd21986 for manifest 036110f8-7733-4c55-8197-afe09a0b9186 (1 parcels, total 8.25)
+15:04:07.686 [pool-32-thread-3] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 6249e2a1-111d-41ba-8630-d0c1d77463e5 for manifest 036110f8-7733-4c55-8197-afe09a0b9186 (1 parcels, total 8.25)
+15:04:07.698 [pool-33-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment f7b5cb0c-465f-4526-a5a8-050d1b0f544f for manifest 8dcc6279-171d-402b-8050-bcecde8f96bc (1 parcels, total 8.25)
+15:04:07.700 [pool-33-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment c1394e7d-aea3-451e-aa74-80cb04328e8b for manifest 8dcc6279-171d-402b-8050-bcecde8f96bc (1 parcels, total 8.25)
+15:04:07.699 [pool-33-thread-3] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment b9a6797e-3c66-4725-96f5-a27717b42991 for manifest 8dcc6279-171d-402b-8050-bcecde8f96bc (1 parcels, total 8.25)
+15:04:07.700 [pool-33-thread-5] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 12555849-b88b-4f5c-a993-21864fa63e51 for manifest 8dcc6279-171d-402b-8050-bcecde8f96bc (1 parcels, total 8.25)
+15:04:07.704 [pool-33-thread-4] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Duplicate manifest 8dcc6279-171d-402b-8050-bcecde8f96bc rejected
+15:04:07.713 [pool-34-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 4efb43bc-dfe9-4f71-b1f0-628f9783d6cb for manifest fe1bdedb-5964-4f99-89df-b26a4d6a7a87 (1 parcels, total 8.25)
+15:04:07.713 [pool-34-thread-4] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment f8a9de06-d546-4b9d-a80c-4974f5ca3419 for manifest fe1bdedb-5964-4f99-89df-b26a4d6a7a87 (1 parcels, total 8.25)
+15:04:07.713 [pool-34-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 2ffc43c2-16d5-4fa6-91db-60604b983c51 for manifest fe1bdedb-5964-4f99-89df-b26a4d6a7a87 (1 parcels, total 8.25)
+15:04:07.713 [pool-34-thread-5] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment eb5aa12e-116b-4971-b6c0-1058c4320254 for manifest fe1bdedb-5964-4f99-89df-b26a4d6a7a87 (1 parcels, total 8.25)
+15:04:07.713 [pool-34-thread-3] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 33e17749-a584-4819-97b4-c022b4112089 for manifest fe1bdedb-5964-4f99-89df-b26a4d6a7a87 (1 parcels, total 8.25)
+15:04:07.717 [pool-35-thread-3] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment b72645c6-c9b9-4cde-b0dd-870e4e264041 for manifest acee0008-0505-4928-b3d3-b68a2d77c982 (1 parcels, total 8.25)
+15:04:07.717 [pool-35-thread-5] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment d3376be3-e7f0-4899-a84b-f7e64e603659 for manifest acee0008-0505-4928-b3d3-b68a2d77c982 (1 parcels, total 8.25)
+15:04:07.718 [pool-35-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment ce942cea-2579-4550-b025-d9cc98f0c109 for manifest acee0008-0505-4928-b3d3-b68a2d77c982 (1 parcels, total 8.25)
+15:04:07.718 [pool-35-thread-4] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment ea69de1b-fcc1-465e-b37a-c2381fdc6e9b for manifest acee0008-0505-4928-b3d3-b68a2d77c982 (1 parcels, total 8.25)
+15:04:07.719 [pool-35-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 177a9851-95d7-45c2-963a-592da8506fab for manifest acee0008-0505-4928-b3d3-b68a2d77c982 (1 parcels, total 8.25)
+15:04:07.720 [pool-36-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment cf585f9c-8680-4340-b4d9-2fb861c96e9f for manifest 7d11e1fe-eb1b-4f8e-812c-d4b82a30ecd7 (1 parcels, total 8.25)
+15:04:07.721 [pool-36-thread-4] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment deccccfd-8d18-4772-8a3c-81d8048cd09c for manifest 7d11e1fe-eb1b-4f8e-812c-d4b82a30ecd7 (1 parcels, total 8.25)
+15:04:07.721 [pool-36-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment be1542d0-fca0-47a1-8b74-36eca9db8609 for manifest 7d11e1fe-eb1b-4f8e-812c-d4b82a30ecd7 (1 parcels, total 8.25)
+15:04:07.721 [pool-36-thread-3] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 485ee60c-4259-4ba2-965b-ae075b526912 for manifest 7d11e1fe-eb1b-4f8e-812c-d4b82a30ecd7 (1 parcels, total 8.25)
+15:04:07.721 [pool-36-thread-5] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment a9c3bb37-fc0e-49bd-8e16-b3a381b27564 for manifest 7d11e1fe-eb1b-4f8e-812c-d4b82a30ecd7 (1 parcels, total 8.25)
+15:04:07.723 [pool-37-thread-5] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 125caf2f-0cfe-4151-bcb3-1c87b71447bf for manifest c5283b45-9090-456b-bfdd-882876c74695 (1 parcels, total 8.25)
+15:04:07.724 [pool-37-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 0f6a15ed-cc0d-4344-ac34-4268058e5b5e for manifest c5283b45-9090-456b-bfdd-882876c74695 (1 parcels, total 8.25)
+15:04:07.723 [pool-37-thread-3] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 06848200-f530-4358-81f6-265924b08268 for manifest c5283b45-9090-456b-bfdd-882876c74695 (1 parcels, total 8.25)
+15:04:07.724 [pool-37-thread-4] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment d1c793ef-c49e-452b-b071-27b315c5a8bb for manifest c5283b45-9090-456b-bfdd-882876c74695 (1 parcels, total 8.25)
+15:04:07.724 [pool-37-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment e1dea8ac-df6c-42c8-a6b2-79777b7f4dde for manifest c5283b45-9090-456b-bfdd-882876c74695 (1 parcels, total 8.25)
+15:04:07.726 [pool-38-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment a59fbdfb-1261-42ce-980e-068d579ccb73 for manifest f6d22f5d-5a8b-44a3-be5c-678bd5b22b66 (1 parcels, total 8.25)
+15:04:07.726 [pool-38-thread-5] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 6d705d81-aa9d-41b5-9662-42bdacd408c3 for manifest f6d22f5d-5a8b-44a3-be5c-678bd5b22b66 (1 parcels, total 8.25)
+15:04:07.727 [pool-38-thread-3] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment a9b50dad-2d32-4fb8-b7aa-fcaf6d84a5ea for manifest f6d22f5d-5a8b-44a3-be5c-678bd5b22b66 (1 parcels, total 8.25)
+15:04:07.726 [pool-38-thread-4] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 3493d943-53ba-434a-81b3-bd749084b6b5 for manifest f6d22f5d-5a8b-44a3-be5c-678bd5b22b66 (1 parcels, total 8.25)
+15:04:07.726 [pool-38-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment adbec221-7182-48ae-a3b9-1826026763a9 for manifest f6d22f5d-5a8b-44a3-be5c-678bd5b22b66 (1 parcels, total 8.25)
+15:04:07.731 [pool-39-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 50eabf55-e273-4f35-bf5b-0dab874328ed for manifest 33aea051-9f31-4e52-a253-c0b98670369c (1 parcels, total 8.25)
+15:04:07.731 [pool-39-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 9389fa57-7a61-4170-b8c8-a390f3007002 for manifest 33aea051-9f31-4e52-a253-c0b98670369c (1 parcels, total 8.25)
+15:04:07.731 [pool-39-thread-5] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment e9a1eb9a-2cae-4237-9b7c-a0bedfcda73a for manifest 33aea051-9f31-4e52-a253-c0b98670369c (1 parcels, total 8.25)
+15:04:07.731 [pool-39-thread-4] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 013d8880-f194-45bd-994e-d9da27a63f1a for manifest 33aea051-9f31-4e52-a253-c0b98670369c (1 parcels, total 8.25)
+15:04:07.731 [pool-39-thread-3] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 36c20362-825b-4c33-80f4-36c54b22051e for manifest 33aea051-9f31-4e52-a253-c0b98670369c (1 parcels, total 8.25)
+15:04:07.736 [pool-40-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 8f36d986-5586-4635-981e-bc0e522d8f61 for manifest 4b612449-a708-425d-8393-99f593250bfb (1 parcels, total 8.25)
+15:04:07.736 [pool-40-thread-3] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 5e624018-71c7-49e8-9196-647ac7a64cd9 for manifest 4b612449-a708-425d-8393-99f593250bfb (1 parcels, total 8.25)
+15:04:07.738 [pool-40-thread-4] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 78f78f59-54cb-4471-935d-293f3c0c1517 for manifest 4b612449-a708-425d-8393-99f593250bfb (1 parcels, total 8.25)
+15:04:07.738 [pool-40-thread-5] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 4d899157-4b3a-43ef-ab6e-80de3e6c7af2 for manifest 4b612449-a708-425d-8393-99f593250bfb (1 parcels, total 8.25)
+15:04:07.738 [pool-40-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment e321dfd2-7986-4844-bb78-0b193177b9bc for manifest 4b612449-a708-425d-8393-99f593250bfb (1 parcels, total 8.25)
+15:04:07.741 [pool-41-thread-3] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment c57a8396-49ad-497c-b6a2-e3bb64435bb2 for manifest e92e2f63-1c5f-4bb5-89dc-7076d5647ef7 (1 parcels, total 8.25)
+15:04:07.741 [pool-41-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 5bf0f8eb-43f6-4521-9a2c-e275a9e38b58 for manifest e92e2f63-1c5f-4bb5-89dc-7076d5647ef7 (1 parcels, total 8.25)
+15:04:07.741 [pool-41-thread-4] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment c6df93a4-b15c-4464-b8d0-0549d48568d5 for manifest e92e2f63-1c5f-4bb5-89dc-7076d5647ef7 (1 parcels, total 8.25)
+15:04:07.741 [pool-41-thread-5] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 84cdc944-b1fa-4cb1-9a83-35324498ca03 for manifest e92e2f63-1c5f-4bb5-89dc-7076d5647ef7 (1 parcels, total 8.25)
+15:04:07.741 [pool-41-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 356f2c41-69bc-4c93-a25c-1ee56dd9c626 for manifest e92e2f63-1c5f-4bb5-89dc-7076d5647ef7 (1 parcels, total 8.25)
+M3: 5 threads -> 19 of 20 repetitions registered the manifest more than once
+15:04:07.756 [pool-42-thread-9] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Duplicate manifest 8d558765-5834-4606-bf2f-444a8570408c rejected
+15:04:07.757 [pool-42-thread-5] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Duplicate manifest 8d558765-5834-4606-bf2f-444a8570408c rejected
+15:04:07.757 [pool-42-thread-3] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment a8aec0c3-1180-4aa7-b1a9-d7c07a73373d for manifest 8d558765-5834-4606-bf2f-444a8570408c (1 parcels, total 8.25)
+15:04:07.756 [pool-42-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 4f6a62d6-1053-4442-bf9d-5a9b4b5b6cf9 for manifest 8d558765-5834-4606-bf2f-444a8570408c (1 parcels, total 8.25)
+15:04:07.757 [pool-42-thread-8] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Duplicate manifest 8d558765-5834-4606-bf2f-444a8570408c rejected
+15:04:07.757 [pool-42-thread-10] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Duplicate manifest 8d558765-5834-4606-bf2f-444a8570408c rejected
+15:04:07.758 [pool-42-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 73afa19d-7095-4a41-af27-6ecd0ad3c534 for manifest 8d558765-5834-4606-bf2f-444a8570408c (1 parcels, total 8.25)
+15:04:07.759 [pool-42-thread-4] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Duplicate manifest 8d558765-5834-4606-bf2f-444a8570408c rejected
+15:04:07.759 [pool-42-thread-7] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Duplicate manifest 8d558765-5834-4606-bf2f-444a8570408c rejected
+15:04:07.759 [pool-42-thread-6] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Duplicate manifest 8d558765-5834-4606-bf2f-444a8570408c rejected
+15:04:07.762 [pool-43-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 5a77d1d6-3c16-42a2-9ef8-f55901e34294 for manifest badd61d4-5495-47c4-bcc7-e15d3c0a6200 (1 parcels, total 8.25)
+15:04:07.762 [pool-43-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment bf195a7f-eb21-4070-9a31-9fb1882ddb88 for manifest badd61d4-5495-47c4-bcc7-e15d3c0a6200 (1 parcels, total 8.25)
+15:04:07.763 [pool-43-thread-3] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Duplicate manifest badd61d4-5495-47c4-bcc7-e15d3c0a6200 rejected
+15:04:07.763 [pool-43-thread-5] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Duplicate manifest badd61d4-5495-47c4-bcc7-e15d3c0a6200 rejected
+15:04:07.763 [pool-43-thread-7] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Duplicate manifest badd61d4-5495-47c4-bcc7-e15d3c0a6200 rejected
+15:04:07.763 [pool-43-thread-4] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Duplicate manifest badd61d4-5495-47c4-bcc7-e15d3c0a6200 rejected
+15:04:07.763 [pool-43-thread-9] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Duplicate manifest badd61d4-5495-47c4-bcc7-e15d3c0a6200 rejected
+15:04:07.763 [pool-43-thread-8] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Duplicate manifest badd61d4-5495-47c4-bcc7-e15d3c0a6200 rejected
+15:04:07.763 [pool-43-thread-10] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Duplicate manifest badd61d4-5495-47c4-bcc7-e15d3c0a6200 rejected
+15:04:07.763 [pool-43-thread-6] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Duplicate manifest badd61d4-5495-47c4-bcc7-e15d3c0a6200 rejected
+15:04:07.769 [pool-44-thread-10] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment bd65c561-b9d2-4e66-b172-e27b410ccbf1 for manifest ce6d449e-3f5e-4139-a14b-183731609b54 (1 parcels, total 8.25)
+15:04:07.769 [pool-44-thread-5] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Duplicate manifest ce6d449e-3f5e-4139-a14b-183731609b54 rejected
+15:04:07.769 [pool-44-thread-4] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Duplicate manifest ce6d449e-3f5e-4139-a14b-183731609b54 rejected
+15:04:07.769 [pool-44-thread-8] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment b9b844d1-c3bc-4178-929a-f9e8e6cf8496 for manifest ce6d449e-3f5e-4139-a14b-183731609b54 (1 parcels, total 8.25)
+15:04:07.769 [pool-44-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment de2c577b-3bec-489d-bec4-f4eee7ab7fde for manifest ce6d449e-3f5e-4139-a14b-183731609b54 (1 parcels, total 8.25)
+15:04:07.769 [pool-44-thread-9] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment f4226be3-317d-4159-aab3-ec9c436246c9 for manifest ce6d449e-3f5e-4139-a14b-183731609b54 (1 parcels, total 8.25)
+15:04:07.768 [pool-44-thread-7] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment ab4f1b6b-3299-48c2-a240-79a272c130e8 for manifest ce6d449e-3f5e-4139-a14b-183731609b54 (1 parcels, total 8.25)
+15:04:07.769 [pool-44-thread-6] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Duplicate manifest ce6d449e-3f5e-4139-a14b-183731609b54 rejected
+15:04:07.769 [pool-44-thread-3] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Duplicate manifest ce6d449e-3f5e-4139-a14b-183731609b54 rejected
+15:04:07.769 [pool-44-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 9d624c11-246c-4bf4-8fd3-624473c29d36 for manifest ce6d449e-3f5e-4139-a14b-183731609b54 (1 parcels, total 8.25)
+15:04:07.775 [pool-45-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment a97d1996-32cd-4226-abd9-862ae8a5d012 for manifest a1dcae33-0e70-4391-8184-6381d2cc6346 (1 parcels, total 8.25)
+15:04:07.775 [pool-45-thread-4] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment c7b914d7-7dc4-4249-91fc-2a01951a840c for manifest a1dcae33-0e70-4391-8184-6381d2cc6346 (1 parcels, total 8.25)
+15:04:07.775 [pool-45-thread-9] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 3b2d2857-2dc8-4ee0-8162-e485178901ff for manifest a1dcae33-0e70-4391-8184-6381d2cc6346 (1 parcels, total 8.25)
+15:04:07.775 [pool-45-thread-6] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 7f212d0d-d790-4b35-bf8a-86b24073d3a7 for manifest a1dcae33-0e70-4391-8184-6381d2cc6346 (1 parcels, total 8.25)
+15:04:07.777 [pool-45-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 9be7c69f-5a7b-4a39-89a1-b1d154cc4dc8 for manifest a1dcae33-0e70-4391-8184-6381d2cc6346 (1 parcels, total 8.25)
+15:04:07.775 [pool-45-thread-8] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 07ead9c8-b5da-4684-8083-51f3b8ecad73 for manifest a1dcae33-0e70-4391-8184-6381d2cc6346 (1 parcels, total 8.25)
+15:04:07.775 [pool-45-thread-5] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 561be095-ac09-4fe2-b8a6-cd395b3d3d71 for manifest a1dcae33-0e70-4391-8184-6381d2cc6346 (1 parcels, total 8.25)
+15:04:07.775 [pool-45-thread-3] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment fd4ce409-1a32-49bc-8aba-d7d63847e79a for manifest a1dcae33-0e70-4391-8184-6381d2cc6346 (1 parcels, total 8.25)
+15:04:07.777 [pool-45-thread-7] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment b7b9fe4f-b011-4235-ba61-237b6d0e1d56 for manifest a1dcae33-0e70-4391-8184-6381d2cc6346 (1 parcels, total 8.25)
+15:04:07.777 [pool-45-thread-10] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 883359e5-c2d9-4db2-842d-0a2af7580994 for manifest a1dcae33-0e70-4391-8184-6381d2cc6346 (1 parcels, total 8.25)
+15:04:07.782 [pool-46-thread-8] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 7e132cf7-69bc-4b95-802e-ecc875a25056 for manifest 8e703c4f-4c94-46b0-acf0-f2a68f9c57ed (1 parcels, total 8.25)
+15:04:07.782 [pool-46-thread-10] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 378500d3-9a6c-4b08-98e4-3d8f7bf35acd for manifest 8e703c4f-4c94-46b0-acf0-f2a68f9c57ed (1 parcels, total 8.25)
+15:04:07.783 [pool-46-thread-3] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment de4a2e3a-af2b-4dc2-93e4-8bd759545ed8 for manifest 8e703c4f-4c94-46b0-acf0-f2a68f9c57ed (1 parcels, total 8.25)
+15:04:07.783 [pool-46-thread-4] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 171c38c0-c7a0-4b55-bb8f-a75a3765781b for manifest 8e703c4f-4c94-46b0-acf0-f2a68f9c57ed (1 parcels, total 8.25)
+15:04:07.783 [pool-46-thread-7] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 7d43ac64-74e2-467d-a3ba-0a1fa297840d for manifest 8e703c4f-4c94-46b0-acf0-f2a68f9c57ed (1 parcels, total 8.25)
+15:04:07.783 [pool-46-thread-9] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 985696da-008e-421e-8e37-49a924e6ba2b for manifest 8e703c4f-4c94-46b0-acf0-f2a68f9c57ed (1 parcels, total 8.25)
+15:04:07.783 [pool-46-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment d8f97777-0fce-4c61-bad9-57b85055dfc5 for manifest 8e703c4f-4c94-46b0-acf0-f2a68f9c57ed (1 parcels, total 8.25)
+15:04:07.785 [pool-46-thread-5] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 8d22840f-43fa-4d6c-af25-59f637dddec3 for manifest 8e703c4f-4c94-46b0-acf0-f2a68f9c57ed (1 parcels, total 8.25)
+15:04:07.785 [pool-46-thread-6] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment b6e480b0-442d-474b-bbd6-410f826da67e for manifest 8e703c4f-4c94-46b0-acf0-f2a68f9c57ed (1 parcels, total 8.25)
+15:04:07.785 [pool-46-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 8ad502df-292f-4a11-afbe-e43c292a91b9 for manifest 8e703c4f-4c94-46b0-acf0-f2a68f9c57ed (1 parcels, total 8.25)
+15:04:07.788 [pool-47-thread-7] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 24102a19-e502-4a9f-8478-a8b5d0121c7a for manifest c41cd00d-fba3-430c-959b-8ec3d799aacb (1 parcels, total 8.25)
+15:04:07.788 [pool-47-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 4447b7fc-2b15-43f9-9849-1040214dc041 for manifest c41cd00d-fba3-430c-959b-8ec3d799aacb (1 parcels, total 8.25)
+15:04:07.788 [pool-47-thread-5] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 6f9ad072-06a8-45dd-bb5f-1baad5350a20 for manifest c41cd00d-fba3-430c-959b-8ec3d799aacb (1 parcels, total 8.25)
+15:04:07.789 [pool-47-thread-8] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment d786ef4f-41b0-49fc-b8cc-aa29d14c8cc9 for manifest c41cd00d-fba3-430c-959b-8ec3d799aacb (1 parcels, total 8.25)
+15:04:07.790 [pool-47-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment cc21c75d-6e51-4bff-897a-4d89e17d94d9 for manifest c41cd00d-fba3-430c-959b-8ec3d799aacb (1 parcels, total 8.25)
+15:04:07.789 [pool-47-thread-4] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 6b88b453-4c85-4da7-b67f-e38b1f393850 for manifest c41cd00d-fba3-430c-959b-8ec3d799aacb (1 parcels, total 8.25)
+15:04:07.789 [pool-47-thread-6] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 9c92f73d-07cb-42c2-a24e-4b3947762b40 for manifest c41cd00d-fba3-430c-959b-8ec3d799aacb (1 parcels, total 8.25)
+15:04:07.790 [pool-47-thread-10] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment bfaa2961-f7e9-4cfb-8f74-5f5d9fe21259 for manifest c41cd00d-fba3-430c-959b-8ec3d799aacb (1 parcels, total 8.25)
+15:04:07.790 [pool-47-thread-9] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 598f1d32-aa9b-4577-b822-2ad99e775256 for manifest c41cd00d-fba3-430c-959b-8ec3d799aacb (1 parcels, total 8.25)
+15:04:07.790 [pool-47-thread-3] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment b89d459d-d9a2-4a32-af29-b0d7e46092f6 for manifest c41cd00d-fba3-430c-959b-8ec3d799aacb (1 parcels, total 8.25)
+15:04:07.796 [pool-48-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 708b3a74-c047-4855-8bfe-077292708498 for manifest 62db23d3-c29a-4039-8abe-3799af61fda3 (1 parcels, total 8.25)
+15:04:07.796 [pool-48-thread-5] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 2396d8e0-fe7f-423f-9e85-9e9748bdd582 for manifest 62db23d3-c29a-4039-8abe-3799af61fda3 (1 parcels, total 8.25)
+15:04:07.796 [pool-48-thread-7] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 27c69f1e-fabd-408a-97ea-af0e9a689391 for manifest 62db23d3-c29a-4039-8abe-3799af61fda3 (1 parcels, total 8.25)
+15:04:07.796 [pool-48-thread-9] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 98d1121d-bd44-42f9-b8c6-c00be8699b32 for manifest 62db23d3-c29a-4039-8abe-3799af61fda3 (1 parcels, total 8.25)
+15:04:07.796 [pool-48-thread-10] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 00046df5-7ad9-4b59-ac5b-888e482ba14b for manifest 62db23d3-c29a-4039-8abe-3799af61fda3 (1 parcels, total 8.25)
+15:04:07.797 [pool-48-thread-8] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 37625b38-5f16-4167-af15-5662913175c2 for manifest 62db23d3-c29a-4039-8abe-3799af61fda3 (1 parcels, total 8.25)
+15:04:07.796 [pool-48-thread-4] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment eea49483-498f-4435-921b-31902dbed162 for manifest 62db23d3-c29a-4039-8abe-3799af61fda3 (1 parcels, total 8.25)
+15:04:07.797 [pool-48-thread-3] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 5d859f45-d301-4c53-8c6f-470f7a0ec700 for manifest 62db23d3-c29a-4039-8abe-3799af61fda3 (1 parcels, total 8.25)
+15:04:07.796 [pool-48-thread-6] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment d2be40f3-6f73-4bc4-911a-1590cbe766c1 for manifest 62db23d3-c29a-4039-8abe-3799af61fda3 (1 parcels, total 8.25)
+15:04:07.797 [pool-48-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 026d15fc-702a-4228-b55b-8cb8ae9f3944 for manifest 62db23d3-c29a-4039-8abe-3799af61fda3 (1 parcels, total 8.25)
+15:04:07.802 [pool-49-thread-4] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment f1d100d9-1e07-471d-a3ce-92526134b7e5 for manifest 98411ae3-3872-4a79-b079-104800dd5557 (1 parcels, total 8.25)
+15:04:07.802 [pool-49-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment ef14407b-e401-4ae8-a4b6-1c8110bb9cd6 for manifest 98411ae3-3872-4a79-b079-104800dd5557 (1 parcels, total 8.25)
+15:04:07.802 [pool-49-thread-10] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 9895ab88-ef00-41b6-81d8-698395d4a3d8 for manifest 98411ae3-3872-4a79-b079-104800dd5557 (1 parcels, total 8.25)
+15:04:07.802 [pool-49-thread-6] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment c5e59cce-b779-458c-9b70-f2de56a234b3 for manifest 98411ae3-3872-4a79-b079-104800dd5557 (1 parcels, total 8.25)
+15:04:07.802 [pool-49-thread-3] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 6b3acc8a-b654-44ec-ad06-80943a9db950 for manifest 98411ae3-3872-4a79-b079-104800dd5557 (1 parcels, total 8.25)
+15:04:07.802 [pool-49-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 77b03843-35a2-485e-82a5-84fb79aa6e12 for manifest 98411ae3-3872-4a79-b079-104800dd5557 (1 parcels, total 8.25)
+15:04:07.802 [pool-49-thread-5] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 4142377f-e7b1-43b7-867c-e9baf29c3185 for manifest 98411ae3-3872-4a79-b079-104800dd5557 (1 parcels, total 8.25)
+15:04:07.802 [pool-49-thread-9] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 7801c736-05c5-465e-af17-951beaa58186 for manifest 98411ae3-3872-4a79-b079-104800dd5557 (1 parcels, total 8.25)
+15:04:07.802 [pool-49-thread-8] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 241d2194-b3da-4a12-8903-a62d03f6f083 for manifest 98411ae3-3872-4a79-b079-104800dd5557 (1 parcels, total 8.25)
+15:04:07.802 [pool-49-thread-7] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 74c2f11c-f3e3-45d0-91be-9e177c26b236 for manifest 98411ae3-3872-4a79-b079-104800dd5557 (1 parcels, total 8.25)
+15:04:07.809 [pool-50-thread-6] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment de0ef942-2292-4999-a05e-aa3a0e9f2bfe for manifest a30ecc8d-e7b8-4dd8-9ca9-e4ea98107f85 (1 parcels, total 8.25)
+15:04:07.809 [pool-50-thread-10] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 563e2f61-dcc1-460f-977c-53f66abf82c4 for manifest a30ecc8d-e7b8-4dd8-9ca9-e4ea98107f85 (1 parcels, total 8.25)
+15:04:07.811 [pool-50-thread-3] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 96345335-ddd4-4adb-85eb-3ef4de265348 for manifest a30ecc8d-e7b8-4dd8-9ca9-e4ea98107f85 (1 parcels, total 8.25)
+15:04:07.809 [pool-50-thread-9] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment c6716858-1aa9-4d94-8542-f7f7d732d4c4 for manifest a30ecc8d-e7b8-4dd8-9ca9-e4ea98107f85 (1 parcels, total 8.25)
+15:04:07.809 [pool-50-thread-5] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment b3718340-e65a-44fc-bdba-f878ad5b3929 for manifest a30ecc8d-e7b8-4dd8-9ca9-e4ea98107f85 (1 parcels, total 8.25)
+15:04:07.810 [pool-50-thread-7] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment b12c460f-dd88-4a99-9645-5f1511e5ffd0 for manifest a30ecc8d-e7b8-4dd8-9ca9-e4ea98107f85 (1 parcels, total 8.25)
+15:04:07.809 [pool-50-thread-4] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 52fdc6f5-9323-474c-b9bd-1a3bffe58364 for manifest a30ecc8d-e7b8-4dd8-9ca9-e4ea98107f85 (1 parcels, total 8.25)
+15:04:07.811 [pool-50-thread-8] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 8190b01e-bcc5-4a18-b30e-eeacc7bf1095 for manifest a30ecc8d-e7b8-4dd8-9ca9-e4ea98107f85 (1 parcels, total 8.25)
+15:04:07.812 [pool-50-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 7cc4ed33-51e9-4fa1-a600-fa18f430023f for manifest a30ecc8d-e7b8-4dd8-9ca9-e4ea98107f85 (1 parcels, total 8.25)
+15:04:07.812 [pool-50-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment eec7fb60-ce09-4b6b-97cb-b5ed6d012b11 for manifest a30ecc8d-e7b8-4dd8-9ca9-e4ea98107f85 (1 parcels, total 8.25)
+15:04:07.817 [pool-51-thread-9] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Duplicate manifest 7ca13773-2ef6-4b7e-9e3b-47860e34da31 rejected
+15:04:07.817 [pool-51-thread-10] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Duplicate manifest 7ca13773-2ef6-4b7e-9e3b-47860e34da31 rejected
+15:04:07.817 [pool-51-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 2257ee19-4c2c-4f8c-9af9-24345b109091 for manifest 7ca13773-2ef6-4b7e-9e3b-47860e34da31 (1 parcels, total 8.25)
+15:04:07.817 [pool-51-thread-3] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 01722734-7fed-4e5b-bd5c-a78a8d7dc15e for manifest 7ca13773-2ef6-4b7e-9e3b-47860e34da31 (1 parcels, total 8.25)
+15:04:07.817 [pool-51-thread-7] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment ce612603-0a45-4a8e-b755-1c6aa3a506db for manifest 7ca13773-2ef6-4b7e-9e3b-47860e34da31 (1 parcels, total 8.25)
+15:04:07.817 [pool-51-thread-5] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 2718e848-7449-42c4-9dce-7b0a8c7be285 for manifest 7ca13773-2ef6-4b7e-9e3b-47860e34da31 (1 parcels, total 8.25)
+15:04:07.817 [pool-51-thread-6] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 6535a133-4bdc-490a-86ca-b5af6fb1c125 for manifest 7ca13773-2ef6-4b7e-9e3b-47860e34da31 (1 parcels, total 8.25)
+15:04:07.817 [pool-51-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 14e16797-5f86-4c06-93f9-461bac0e62fe for manifest 7ca13773-2ef6-4b7e-9e3b-47860e34da31 (1 parcels, total 8.25)
+15:04:07.817 [pool-51-thread-4] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment bc5df584-8f32-49d4-bf3b-8d76b182cd7a for manifest 7ca13773-2ef6-4b7e-9e3b-47860e34da31 (1 parcels, total 8.25)
+15:04:07.817 [pool-51-thread-8] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment bb9684b2-f625-438c-a3df-6f1c40c64bce for manifest 7ca13773-2ef6-4b7e-9e3b-47860e34da31 (1 parcels, total 8.25)
+15:04:07.823 [pool-52-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 30da0c01-3383-43f2-93a4-4e0e860e4633 for manifest 96cf5a6a-a7af-48cd-b561-37ec6d72bb2a (1 parcels, total 8.25)
+15:04:07.823 [pool-52-thread-6] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 96aa7777-4246-4b72-8ae0-5367ee4ab0b0 for manifest 96cf5a6a-a7af-48cd-b561-37ec6d72bb2a (1 parcels, total 8.25)
+15:04:07.824 [pool-52-thread-4] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment bb797a95-c6be-48d5-aec3-7a68379e0850 for manifest 96cf5a6a-a7af-48cd-b561-37ec6d72bb2a (1 parcels, total 8.25)
+15:04:07.824 [pool-52-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment d8ea4ef7-4f31-488f-a7a1-4a34c943907e for manifest 96cf5a6a-a7af-48cd-b561-37ec6d72bb2a (1 parcels, total 8.25)
+15:04:07.824 [pool-52-thread-3] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 15fa8a99-7059-4c60-8c1c-10d66401a4d6 for manifest 96cf5a6a-a7af-48cd-b561-37ec6d72bb2a (1 parcels, total 8.25)
+15:04:07.824 [pool-52-thread-5] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 6c460b56-1cd2-4ecf-aa1e-df24b18c5d70 for manifest 96cf5a6a-a7af-48cd-b561-37ec6d72bb2a (1 parcels, total 8.25)
+15:04:07.825 [pool-52-thread-10] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 87690509-4bbb-4705-90cd-926367594ae8 for manifest 96cf5a6a-a7af-48cd-b561-37ec6d72bb2a (1 parcels, total 8.25)
+15:04:07.825 [pool-52-thread-8] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment fadc795e-7fa0-41a1-9478-4047a3c62041 for manifest 96cf5a6a-a7af-48cd-b561-37ec6d72bb2a (1 parcels, total 8.25)
+15:04:07.825 [pool-52-thread-7] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 03b614f9-c602-43da-bbaa-cd5544a13c71 for manifest 96cf5a6a-a7af-48cd-b561-37ec6d72bb2a (1 parcels, total 8.25)
+15:04:07.825 [pool-52-thread-9] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 09418e2b-6147-42ff-98e8-383650c53dea for manifest 96cf5a6a-a7af-48cd-b561-37ec6d72bb2a (1 parcels, total 8.25)
+15:04:07.831 [pool-53-thread-3] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 4d9afbb4-beb8-4e91-93eb-47f83752d154 for manifest 63c73154-a5eb-4b4a-b1b5-3d6cc79d497e (1 parcels, total 8.25)
+15:04:07.832 [pool-53-thread-5] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment a588526e-ee14-4504-b4e4-f7b598b592bc for manifest 63c73154-a5eb-4b4a-b1b5-3d6cc79d497e (1 parcels, total 8.25)
+15:04:07.832 [pool-53-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment c5a8b506-b41c-4630-bdf0-79bffa0400c7 for manifest 63c73154-a5eb-4b4a-b1b5-3d6cc79d497e (1 parcels, total 8.25)
+15:04:07.832 [pool-53-thread-10] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Duplicate manifest 63c73154-a5eb-4b4a-b1b5-3d6cc79d497e rejected
+15:04:07.832 [pool-53-thread-4] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 905a977b-7ecd-40d1-8f44-5faa4efca05d for manifest 63c73154-a5eb-4b4a-b1b5-3d6cc79d497e (1 parcels, total 8.25)
+15:04:07.832 [pool-53-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 7deb3d3c-d64c-44e6-8146-bac0256f49aa for manifest 63c73154-a5eb-4b4a-b1b5-3d6cc79d497e (1 parcels, total 8.25)
+15:04:07.832 [pool-53-thread-9] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment d5e16da9-1d1c-438b-8476-c8ad5d93020c for manifest 63c73154-a5eb-4b4a-b1b5-3d6cc79d497e (1 parcels, total 8.25)
+15:04:07.832 [pool-53-thread-8] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment b2a1f204-500a-4a02-ab2c-115d70848b6a for manifest 63c73154-a5eb-4b4a-b1b5-3d6cc79d497e (1 parcels, total 8.25)
+15:04:07.832 [pool-53-thread-6] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 827035de-12e0-46f4-bb3c-ffa9b343ceae for manifest 63c73154-a5eb-4b4a-b1b5-3d6cc79d497e (1 parcels, total 8.25)
+15:04:07.832 [pool-53-thread-7] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment aaccf17e-27a9-450e-8d89-87dfd2b8f5d9 for manifest 63c73154-a5eb-4b4a-b1b5-3d6cc79d497e (1 parcels, total 8.25)
+15:04:07.837 [pool-54-thread-3] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 5c06c088-6be1-431f-a997-12cd08c4bdd1 for manifest 05d5cf05-801d-4378-ad09-061f0c2ea440 (1 parcels, total 8.25)
+15:04:07.837 [pool-54-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment ec82e719-ca18-493e-b859-6960f131896e for manifest 05d5cf05-801d-4378-ad09-061f0c2ea440 (1 parcels, total 8.25)
+15:04:07.837 [pool-54-thread-4] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 745e63ad-7e7c-4c98-9459-fa1343cdc7aa for manifest 05d5cf05-801d-4378-ad09-061f0c2ea440 (1 parcels, total 8.25)
+15:04:07.837 [pool-54-thread-5] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 994715ad-1556-419f-ae75-fec338616157 for manifest 05d5cf05-801d-4378-ad09-061f0c2ea440 (1 parcels, total 8.25)
+15:04:07.837 [pool-54-thread-7] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 0942257b-8ed6-4d60-999a-8fcdefe6d968 for manifest 05d5cf05-801d-4378-ad09-061f0c2ea440 (1 parcels, total 8.25)
+15:04:07.837 [pool-54-thread-9] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 962c6920-6651-47a0-be15-eef86927c957 for manifest 05d5cf05-801d-4378-ad09-061f0c2ea440 (1 parcels, total 8.25)
+15:04:07.837 [pool-54-thread-10] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 29090116-d4ac-4560-b894-9ccf329cbce0 for manifest 05d5cf05-801d-4378-ad09-061f0c2ea440 (1 parcels, total 8.25)
+15:04:07.837 [pool-54-thread-8] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment c3b3b23f-3996-4838-9f5b-a1b9d1a2fc9f for manifest 05d5cf05-801d-4378-ad09-061f0c2ea440 (1 parcels, total 8.25)
+15:04:07.837 [pool-54-thread-6] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment a9fd68f8-e395-46a4-85b8-8cc15bb1bfe3 for manifest 05d5cf05-801d-4378-ad09-061f0c2ea440 (1 parcels, total 8.25)
+15:04:07.840 [pool-54-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment bdcdc996-8bb6-4bb9-8300-ea18f4ce6db1 for manifest 05d5cf05-801d-4378-ad09-061f0c2ea440 (1 parcels, total 8.25)
+15:04:07.845 [pool-55-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 42cde7c8-e8da-4e20-b0ee-4c6e26d4ee09 for manifest 7491c448-ab14-474c-ac47-378b97b4a9e8 (1 parcels, total 8.25)
+15:04:07.845 [pool-55-thread-5] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 7ccb8794-8f43-466c-b2d8-12edb8855f31 for manifest 7491c448-ab14-474c-ac47-378b97b4a9e8 (1 parcels, total 8.25)
+15:04:07.845 [pool-55-thread-10] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Duplicate manifest 7491c448-ab14-474c-ac47-378b97b4a9e8 rejected
+15:04:07.845 [pool-55-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 4848e958-60c4-4e12-b8ed-66278fa23d5a for manifest 7491c448-ab14-474c-ac47-378b97b4a9e8 (1 parcels, total 8.25)
+15:04:07.846 [pool-55-thread-4] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 04ab19d9-ba63-474e-bfa0-147611d685d0 for manifest 7491c448-ab14-474c-ac47-378b97b4a9e8 (1 parcels, total 8.25)
+15:04:07.846 [pool-55-thread-9] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Duplicate manifest 7491c448-ab14-474c-ac47-378b97b4a9e8 rejected
+15:04:07.846 [pool-55-thread-3] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment ba5130e6-c0e9-4c9c-a0b1-8719e5e78797 for manifest 7491c448-ab14-474c-ac47-378b97b4a9e8 (1 parcels, total 8.25)
+15:04:07.846 [pool-55-thread-8] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment e00e290b-d8fd-4569-81f8-70211a90aac7 for manifest 7491c448-ab14-474c-ac47-378b97b4a9e8 (1 parcels, total 8.25)
+15:04:07.846 [pool-55-thread-7] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment ab047f95-48ed-4fe6-9868-41ec53c391c7 for manifest 7491c448-ab14-474c-ac47-378b97b4a9e8 (1 parcels, total 8.25)
+15:04:07.846 [pool-55-thread-6] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 9d050702-0fba-4af5-ab79-7a83144eb955 for manifest 7491c448-ab14-474c-ac47-378b97b4a9e8 (1 parcels, total 8.25)
+15:04:07.850 [pool-56-thread-5] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 5ed396e3-ecbe-4c35-936e-557409a2612c for manifest 1d8ed835-e9aa-4977-b94b-fea5bdf16794 (1 parcels, total 8.25)
+15:04:07.850 [pool-56-thread-4] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 7c928f3f-f5fe-4cf7-a74d-5ceda6bcab48 for manifest 1d8ed835-e9aa-4977-b94b-fea5bdf16794 (1 parcels, total 8.25)
+15:04:07.849 [pool-56-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment a10bd772-74e8-4724-9a12-51441036f8bf for manifest 1d8ed835-e9aa-4977-b94b-fea5bdf16794 (1 parcels, total 8.25)
+15:04:07.849 [pool-56-thread-7] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 3a0a089c-be9f-4a95-b0eb-f4cd1947570c for manifest 1d8ed835-e9aa-4977-b94b-fea5bdf16794 (1 parcels, total 8.25)
+15:04:07.850 [pool-56-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 169f2eb7-da44-40e0-8c0f-382638e8b975 for manifest 1d8ed835-e9aa-4977-b94b-fea5bdf16794 (1 parcels, total 8.25)
+15:04:07.850 [pool-56-thread-3] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment ebf81203-4045-4d5c-bb15-c6d567dd1746 for manifest 1d8ed835-e9aa-4977-b94b-fea5bdf16794 (1 parcels, total 8.25)
+15:04:07.850 [pool-56-thread-8] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 52503c10-eeb4-4e21-8864-5868ccf6614e for manifest 1d8ed835-e9aa-4977-b94b-fea5bdf16794 (1 parcels, total 8.25)
+15:04:07.850 [pool-56-thread-10] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 651567d7-4da8-4726-ac58-10abcd08c94c for manifest 1d8ed835-e9aa-4977-b94b-fea5bdf16794 (1 parcels, total 8.25)
+15:04:07.850 [pool-56-thread-9] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 859a977a-1dbf-4f05-820b-217af1af45ff for manifest 1d8ed835-e9aa-4977-b94b-fea5bdf16794 (1 parcels, total 8.25)
+15:04:07.852 [pool-56-thread-6] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment d37f0698-7ff2-4b60-a6da-105d48649404 for manifest 1d8ed835-e9aa-4977-b94b-fea5bdf16794 (1 parcels, total 8.25)
+15:04:07.856 [pool-57-thread-10] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 57a0d3d6-5af0-4e73-9b94-0012c38d5b41 for manifest 4b8f4789-f9da-46e7-9de3-ec54bc8265ac (1 parcels, total 8.25)
+15:04:07.856 [pool-57-thread-3] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 0ef37092-f0bf-4c78-a973-8aaaec6955b7 for manifest 4b8f4789-f9da-46e7-9de3-ec54bc8265ac (1 parcels, total 8.25)
+15:04:07.856 [pool-57-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment d31a92bf-d990-4b52-83ac-dc3434b5474a for manifest 4b8f4789-f9da-46e7-9de3-ec54bc8265ac (1 parcels, total 8.25)
+15:04:07.856 [pool-57-thread-4] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 498e748a-13fc-4d66-98df-f4ddf40246b0 for manifest 4b8f4789-f9da-46e7-9de3-ec54bc8265ac (1 parcels, total 8.25)
+15:04:07.856 [pool-57-thread-6] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 523c1c15-8fed-4d88-b4f8-26ad2b8e3bb3 for manifest 4b8f4789-f9da-46e7-9de3-ec54bc8265ac (1 parcels, total 8.25)
+15:04:07.856 [pool-57-thread-7] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 2f1eb47b-9b83-4b26-8db9-87e964f93173 for manifest 4b8f4789-f9da-46e7-9de3-ec54bc8265ac (1 parcels, total 8.25)
+15:04:07.857 [pool-57-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment bf556fa8-c206-4219-bd7c-b111eb7fbce2 for manifest 4b8f4789-f9da-46e7-9de3-ec54bc8265ac (1 parcels, total 8.25)
+15:04:07.857 [pool-57-thread-8] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 7744c3af-279f-4385-a61c-2ef1292eda0e for manifest 4b8f4789-f9da-46e7-9de3-ec54bc8265ac (1 parcels, total 8.25)
+15:04:07.857 [pool-57-thread-9] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment a3dd1150-c826-4370-af04-3c7de380b3c6 for manifest 4b8f4789-f9da-46e7-9de3-ec54bc8265ac (1 parcels, total 8.25)
+15:04:07.857 [pool-57-thread-5] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment a82421f2-d2aa-42ba-b708-b2cf495e0efa for manifest 4b8f4789-f9da-46e7-9de3-ec54bc8265ac (1 parcels, total 8.25)
+15:04:07.862 [pool-58-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 85caea41-63fb-44bb-8adb-d98e6a013573 for manifest 53f4b24f-ad4b-43f3-8b18-a3840729ef3d (1 parcels, total 8.25)
+15:04:07.862 [pool-58-thread-8] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Duplicate manifest 53f4b24f-ad4b-43f3-8b18-a3840729ef3d rejected
+15:04:07.862 [pool-58-thread-10] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Duplicate manifest 53f4b24f-ad4b-43f3-8b18-a3840729ef3d rejected
+15:04:07.862 [pool-58-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 49c820ac-2dc6-4b6a-a917-43051e6bc86c for manifest 53f4b24f-ad4b-43f3-8b18-a3840729ef3d (1 parcels, total 8.25)
+15:04:07.862 [pool-58-thread-6] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment ea23ca4d-2799-48e8-8458-470646fd0e81 for manifest 53f4b24f-ad4b-43f3-8b18-a3840729ef3d (1 parcels, total 8.25)
+15:04:07.862 [pool-58-thread-9] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 7f0afa41-6794-47b1-bd00-660a31bb041d for manifest 53f4b24f-ad4b-43f3-8b18-a3840729ef3d (1 parcels, total 8.25)
+15:04:07.862 [pool-58-thread-3] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 1e8b6722-e149-44a9-9f26-c96d529b2273 for manifest 53f4b24f-ad4b-43f3-8b18-a3840729ef3d (1 parcels, total 8.25)
+15:04:07.862 [pool-58-thread-7] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment ba396413-efb1-4d04-b07f-52ccf9c98e0f for manifest 53f4b24f-ad4b-43f3-8b18-a3840729ef3d (1 parcels, total 8.25)
+15:04:07.862 [pool-58-thread-5] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 5802c5e1-a769-4833-b2f0-658f3bb71fd6 for manifest 53f4b24f-ad4b-43f3-8b18-a3840729ef3d (1 parcels, total 8.25)
+15:04:07.862 [pool-58-thread-4] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 5890ec1a-a06a-4d39-90b6-25315c52b27d for manifest 53f4b24f-ad4b-43f3-8b18-a3840729ef3d (1 parcels, total 8.25)
+15:04:07.874 [pool-59-thread-7] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 1a46bf86-bdf7-4e97-a098-c44b2c44a17e for manifest 47af1178-c6ac-40bf-ae8e-51548e1359f1 (1 parcels, total 8.25)
+15:04:07.874 [pool-59-thread-4] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 3b18dcbb-689f-440d-b691-631fc59fa776 for manifest 47af1178-c6ac-40bf-ae8e-51548e1359f1 (1 parcels, total 8.25)
+15:04:07.874 [pool-59-thread-6] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment cab306d5-c2f7-4ca3-9bbd-429018f1ecf6 for manifest 47af1178-c6ac-40bf-ae8e-51548e1359f1 (1 parcels, total 8.25)
+15:04:07.874 [pool-59-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 1b824927-68f2-42b7-86bf-d7501a58a2ec for manifest 47af1178-c6ac-40bf-ae8e-51548e1359f1 (1 parcels, total 8.25)
+15:04:07.877 [pool-59-thread-5] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 58f774a4-0300-45fb-a0ef-55dda237c260 for manifest 47af1178-c6ac-40bf-ae8e-51548e1359f1 (1 parcels, total 8.25)
+15:04:07.877 [pool-59-thread-8] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 517be23f-7af6-49ab-a50e-f30a61673598 for manifest 47af1178-c6ac-40bf-ae8e-51548e1359f1 (1 parcels, total 8.25)
+15:04:07.879 [pool-59-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 202432ec-a73b-44bc-bfce-45f51b2d443b for manifest 47af1178-c6ac-40bf-ae8e-51548e1359f1 (1 parcels, total 8.25)
+15:04:07.879 [pool-59-thread-3] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 26d93907-c5bc-425f-8eb5-03fba58c4978 for manifest 47af1178-c6ac-40bf-ae8e-51548e1359f1 (1 parcels, total 8.25)
+15:04:07.881 [pool-59-thread-9] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment ef02963f-a9c3-44e7-b6a8-a605d7bcc242 for manifest 47af1178-c6ac-40bf-ae8e-51548e1359f1 (1 parcels, total 8.25)
+15:04:07.881 [pool-59-thread-10] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment bc1c10c0-77c5-4692-887a-b38ca55841f8 for manifest 47af1178-c6ac-40bf-ae8e-51548e1359f1 (1 parcels, total 8.25)
+15:04:07.886 [pool-60-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 15d1734c-bd52-4e83-a672-1c132501cc3f for manifest 9eb98995-46f7-4ea0-a6ae-d34070fe9e0e (1 parcels, total 8.25)
+15:04:07.886 [pool-60-thread-3] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 9fe8d3ed-efca-46f5-abae-688b61b239c0 for manifest 9eb98995-46f7-4ea0-a6ae-d34070fe9e0e (1 parcels, total 8.25)
+15:04:07.886 [pool-60-thread-5] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment d5942d3e-e0cf-4b71-86c9-c1d594cf2d63 for manifest 9eb98995-46f7-4ea0-a6ae-d34070fe9e0e (1 parcels, total 8.25)
+15:04:07.886 [pool-60-thread-7] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment e7cf5042-d5b9-4b94-a58c-bd49fb0d735d for manifest 9eb98995-46f7-4ea0-a6ae-d34070fe9e0e (1 parcels, total 8.25)
+15:04:07.886 [pool-60-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 26eb53a5-7d53-4483-b591-0caae10b57b7 for manifest 9eb98995-46f7-4ea0-a6ae-d34070fe9e0e (1 parcels, total 8.25)
+15:04:07.886 [pool-60-thread-4] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment d763dc1d-52ed-4ce4-b0f6-3bb7009b5539 for manifest 9eb98995-46f7-4ea0-a6ae-d34070fe9e0e (1 parcels, total 8.25)
+15:04:07.886 [pool-60-thread-10] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 84a9be37-a68c-45b1-a057-28ef1365f728 for manifest 9eb98995-46f7-4ea0-a6ae-d34070fe9e0e (1 parcels, total 8.25)
+15:04:07.886 [pool-60-thread-9] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 1c81ef91-97f2-4ab4-9930-1f42063f76c1 for manifest 9eb98995-46f7-4ea0-a6ae-d34070fe9e0e (1 parcels, total 8.25)
+15:04:07.887 [pool-60-thread-8] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment ff885a10-eaff-49a3-88ee-11eece0e610e for manifest 9eb98995-46f7-4ea0-a6ae-d34070fe9e0e (1 parcels, total 8.25)
+15:04:07.887 [pool-60-thread-6] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment e539c732-8bc0-487a-9ee8-f6ce3153c61a for manifest 9eb98995-46f7-4ea0-a6ae-d34070fe9e0e (1 parcels, total 8.25)
+15:04:07.892 [pool-61-thread-10] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Duplicate manifest ad5b1826-c410-43c6-a784-07bf0857eafb rejected
+15:04:07.892 [pool-61-thread-2] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment d36b10bf-20fe-4f79-88a7-a8fb3d1717c8 for manifest ad5b1826-c410-43c6-a784-07bf0857eafb (1 parcels, total 8.25)
+15:04:07.892 [pool-61-thread-5] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 693f78dc-501a-46a1-ab40-53e94561cff9 for manifest ad5b1826-c410-43c6-a784-07bf0857eafb (1 parcels, total 8.25)
+15:04:07.892 [pool-61-thread-4] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment f14c2518-d09c-4942-b492-0842202c8bfc for manifest ad5b1826-c410-43c6-a784-07bf0857eafb (1 parcels, total 8.25)
+15:04:07.892 [pool-61-thread-1] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 50003b25-e4aa-4e69-89cc-9cccf9573e09 for manifest ad5b1826-c410-43c6-a784-07bf0857eafb (1 parcels, total 8.25)
+15:04:07.893 [pool-61-thread-7] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 1a6fdb3f-0ae5-49ac-a9e7-8d9030a9a10f for manifest ad5b1826-c410-43c6-a784-07bf0857eafb (1 parcels, total 8.25)
+15:04:07.893 [pool-61-thread-6] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment c30f156e-c223-4ead-b406-41d0b73c71a6 for manifest ad5b1826-c410-43c6-a784-07bf0857eafb (1 parcels, total 8.25)
+15:04:07.893 [pool-61-thread-3] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 40afde62-e612-4d02-a6c9-92d4058d861a for manifest ad5b1826-c410-43c6-a784-07bf0857eafb (1 parcels, total 8.25)
+15:04:07.893 [pool-61-thread-8] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 4ed5faa2-eaef-4f85-b412-9b681eb8147d for manifest ad5b1826-c410-43c6-a784-07bf0857eafb (1 parcels, total 8.25)
+15:04:07.893 [pool-61-thread-9] INFO de.campusshop.dispatch.service.ShipmentRegistrationService -- Registered shipment 622771b7-85f0-4520-bb16-91905f5dc3cd for manifest ad5b1826-c410-43c6-a784-07bf0857eafb (1 parcels, total 8.25)
+M3: 10 threads -> 20 of 20 repetitions registered the manifest more than once
+[ERROR] Tests run: 3, Failures: 3, Errors: 0, Skipped: 0, Time elapsed: 1.175 s <<< FAILURE! -- in de.campusshop.dispatch.service.ConcurrentRegistrationTest
+[ERROR] de.campusshop.dispatch.service.ConcurrentRegistrationTest.concurrentDuplicatesAreRegisteredOnlyOnce(int)[1] -- Time elapsed: 0.725 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+
+expected: 0
+ but was: 20
+	at de.campusshop.dispatch.service.ConcurrentRegistrationTest.concurrentDuplicatesAreRegisteredOnlyOnce(ConcurrentRegistrationTest.java:77)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+[ERROR] de.campusshop.dispatch.service.ConcurrentRegistrationTest.concurrentDuplicatesAreRegisteredOnlyOnce(int)[2] -- Time elapsed: 0.104 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+
+expected: 0
+ but was: 19
+	at de.campusshop.dispatch.service.ConcurrentRegistrationTest.concurrentDuplicatesAreRegisteredOnlyOnce(ConcurrentRegistrationTest.java:77)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+[ERROR] de.campusshop.dispatch.service.ConcurrentRegistrationTest.concurrentDuplicatesAreRegisteredOnlyOnce(int)[3] -- Time elapsed: 0.150 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+
+expected: 0
+ but was: 20
+	at de.campusshop.dispatch.service.ConcurrentRegistrationTest.concurrentDuplicatesAreRegisteredOnlyOnce(ConcurrentRegistrationTest.java:77)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   ConcurrentRegistrationTest.concurrentDuplicatesAreRegisteredOnlyOnce:77 
+expected: 0
+ but was: 20
+[ERROR]   ConcurrentRegistrationTest.concurrentDuplicatesAreRegisteredOnlyOnce:77 
+expected: 0
+ but was: 19
+[ERROR]   ConcurrentRegistrationTest.concurrentDuplicatesAreRegisteredOnlyOnce:77 
+expected: 0
+ but was: 20
+[INFO] 
+[ERROR] Tests run: 3, Failures: 3, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  12.110 s
+[INFO] Finished at: 2026-12-02T15:04:08Z
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.5.2:test (default-test) on project dispatch-manifest-hub: There are test failures.
+[ERROR] 
+[ERROR] See C:\Users\bbvru\OneDrive - University of Edinburgh\year 3\ILP\CW2 template\submission\source\target\surefire-reports for the individual test results.
+[ERROR] See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
