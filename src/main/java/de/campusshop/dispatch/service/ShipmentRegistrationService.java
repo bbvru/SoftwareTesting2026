@@ -74,47 +74,50 @@ public class ShipmentRegistrationService {
 
         archive.archive(manifestKey, rawManifest);
 
-        List<RatedParcel> ratedParcels = new ArrayList<>();
-        BigDecimal totalCharge = BigDecimal.ZERO;
-
-        for (int i = 0; i < manifest.parcels().size(); i++) {
-            ParcelDto parcel = manifest.parcels().get(i);
-            int parcelNo = i + 1;
-
-            Optional<Tariff> tariff = tariffClient.findTariff(parcel.tariffCode());
-
-            if (tariff.isPresent()) {
-                BigDecimal charge = calculator.charge(tariff.get(), parcel.weightKg());
-                ratedParcels.add(new RatedParcel(parcelNo, parcel.tariffCode(), parcel.weightKg(), tariff.get(), charge));
-                totalCharge = totalCharge.add(charge);   // 5. only RATED parcels count
-            } else {
-                log.warn("Parcel {} ({}) of shipment {} is UNRATED", parcelNo, parcel.tariffCode(), shipmentRef);
-                ratedParcels.add(new RatedParcel(parcelNo, parcel.tariffCode(), parcel.weightKg(), null, null));
-            }
-        }
-
-        ShipmentItem item = new ShipmentItem(
-                shipmentRef,
-                manifestNo,
-                carrierId,
-                manifest.dispatchDate(),
-                Instant.now(clock),
-                ShipmentState.REGISTERED,
-                ratedParcels.size(),
-                totalCharge,
-                manifestKey);
-
+        // Everything after the archive is covered: if pricing or the DynamoDB write fails,
+        // the archived manifest is removed so S3 and DynamoDB never disagree (R8).
         try {
+            List<RatedParcel> ratedParcels = new ArrayList<>();
+            BigDecimal totalCharge = BigDecimal.ZERO;
+
+            for (int i = 0; i < manifest.parcels().size(); i++) {
+                ParcelDto parcel = manifest.parcels().get(i);
+                int parcelNo = i + 1;
+
+                Optional<Tariff> tariff = tariffClient.findTariff(parcel.tariffCode());
+
+                if (tariff.isPresent()) {
+                    BigDecimal charge = calculator.charge(tariff.get(), parcel.weightKg());
+                    ratedParcels.add(new RatedParcel(parcelNo, parcel.tariffCode(), parcel.weightKg(), tariff.get(), charge));
+                    totalCharge = totalCharge.add(charge);   // only RATED parcels count
+                } else {
+                    log.warn("Parcel {} ({}) of shipment {} is UNRATED", parcelNo, parcel.tariffCode(), shipmentRef);
+                    ratedParcels.add(new RatedParcel(parcelNo, parcel.tariffCode(), parcel.weightKg(), null, null));
+                }
+            }
+
+            ShipmentItem item = new ShipmentItem(
+                    shipmentRef,
+                    manifestNo,
+                    carrierId,
+                    manifest.dispatchDate(),
+                    Instant.now(clock),
+                    ShipmentState.REGISTERED,
+                    ratedParcels.size(),
+                    totalCharge,
+                    manifestKey);
+
             shipments.put(item);
+
+            log.info("Registered shipment {} for manifest {} ({} parcels, total {})",
+                    shipmentRef, manifestNo, item.parcelCount(), totalCharge);
+
+            return mapper.toRecord(item, ratedParcels);
+
         } catch (RuntimeException e) {
-            log.error("DynamoDB write failed for shipment {}; removing archived manifest {}", shipmentRef, manifestKey, e);
+            log.error("Registration of shipment {} failed; removing archived manifest {}", shipmentRef, manifestKey, e);
             archive.remove(manifestKey);
             throw e;
         }
-
-        log.info("Registered shipment {} for manifest {} ({} parcels, total {})",
-                shipmentRef, manifestNo, item.parcelCount(), totalCharge);
-
-        return mapper.toRecord(item, ratedParcels);
     }
 }
