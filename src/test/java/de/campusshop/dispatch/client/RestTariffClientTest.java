@@ -12,11 +12,13 @@ import org.springframework.http.MediaType;
 import org.springframework.test.web.client.MockRestServiceServer;
 import org.springframework.web.client.RestClient;
 
+import java.net.SocketTimeoutException;
 import java.util.Optional;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.springframework.test.web.client.match.MockRestRequestMatchers.method;
 import static org.springframework.test.web.client.match.MockRestRequestMatchers.requestTo;
+import static org.springframework.test.web.client.response.MockRestResponseCreators.withException;
 import static org.springframework.test.web.client.response.MockRestResponseCreators.withResourceNotFound;
 import static org.springframework.test.web.client.response.MockRestResponseCreators.withServerError;
 import static org.springframework.test.web.client.response.MockRestResponseCreators.withSuccess;
@@ -74,7 +76,7 @@ class RestTariffClientTest {
         server.verify();
     }
 
-    // 2a
+    // Q1: a failure must be diagnosable from the log alone
     @Test
     void notFoundIsLoggedWithItsStatus(CapturedOutput output) {
         server.expect(requestTo(BASE_URL + "/tariffs/TRF-350"))
@@ -93,5 +95,37 @@ class RestTariffClientTest {
         client.findTariff("TRF-1");
 
         assertThat(output).contains("TRF-1").contains("500");
+    }
+
+    // T4 (R6): a timeout ends as "no tariff", never an exception, and the cause is logged
+    @Test
+    void timeoutGivesEmptyAndIsLogged(CapturedOutput output) {
+        server.expect(requestTo(BASE_URL + "/tariffs/TRF-1"))
+                .andRespond(withException(new SocketTimeoutException("Read timed out")));
+
+        assertThat(client.findTariff("TRF-1")).isEmpty();
+        assertThat(output).contains("TRF-1").contains("timed out");
+        server.verify();
+    }
+
+    // T4 (R6): 200 with an empty body
+    @Test
+    void emptyBodyGivesEmpty(CapturedOutput output) {
+        server.expect(requestTo(BASE_URL + "/tariffs/TRF-1"))
+                .andRespond(withSuccess());
+
+        assertThat(client.findTariff("TRF-1")).isEmpty();
+        assertThat(output).contains("empty body");
+        server.verify();
+    }
+
+    // T4 (R6): 200 with a body that is not valid JSON
+    @Test
+    void malformedBodyGivesEmpty() {
+        server.expect(requestTo(BASE_URL + "/tariffs/TRF-1"))
+                .andRespond(withSuccess("{not json", MediaType.APPLICATION_JSON));
+
+        assertThat(client.findTariff("TRF-1")).isEmpty();
+        server.verify();
     }
 }
