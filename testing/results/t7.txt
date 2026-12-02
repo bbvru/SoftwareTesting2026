@@ -1,0 +1,73 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------< de.campusshop:dispatch-manifest-hub >-----------------
+[INFO] Building dispatch-manifest-hub cw2
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (prepare-agent) @ dispatch-manifest-hub ---
+[INFO] argLine set to "-javaagent:C:\\Users\\bbvru\\.m2\\repository\\org\\jacoco\\org.jacoco.agent\\0.8.12\\org.jacoco.agent-0.8.12-runtime.jar=destfile=C:\\Users\\bbvru\\OneDrive - University of Edinburgh\\year 3\\ILP\\CW2 template\\submission\\source\\target\\jacoco.exec"
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ dispatch-manifest-hub ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ dispatch-manifest-hub ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ dispatch-manifest-hub ---
+[INFO] skip non existing resourceDirectory C:\Users\bbvru\OneDrive - University of Edinburgh\year 3\ILP\CW2 template\submission\source\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ dispatch-manifest-hub ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 10 source files with javac [debug parameters release 21] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.5.2:test (default-test) @ dispatch-manifest-hub ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running de.campusshop.dispatch.controller.ShipmentApiIntegrationTest
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+18:56:50.324 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [de.campusshop.dispatch.controller.ShipmentApiIntegrationTest]: ShipmentApiIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+18:56:51.256 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration de.campusshop.dispatch.DispatchApplication for test class de.campusshop.dispatch.controller.ShipmentApiIntegrationTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.4.1)
+
+2026-12-02T18:56:54.810Z  INFO 5340 --- [dispatch-manifest-hub] [           main] d.c.d.c.ShipmentApiIntegrationTest       : Starting ShipmentApiIntegrationTest using Java 21.0.12.1 with PID 5340 (started by bbvru in C:\Users\bbvru\OneDrive - University of Edinburgh\year 3\ILP\CW2 template\submission\source)
+2026-12-02T18:56:54.821Z  INFO 5340 --- [dispatch-manifest-hub] [           main] d.c.d.c.ShipmentApiIntegrationTest       : The following 1 profile is active: "inmemory"
+2026-12-02T18:57:03.979Z  INFO 5340 --- [dispatch-manifest-hub] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-02T18:57:03.981Z  INFO 5340 --- [dispatch-manifest-hub] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-02T18:57:04.017Z  INFO 5340 --- [dispatch-manifest-hub] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoints beneath base path '/actuator'
+2026-12-02T18:57:04.067Z  INFO 5340 --- [dispatch-manifest-hub] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 84 ms
+2026-12-02T18:57:04.303Z  INFO 5340 --- [dispatch-manifest-hub] [           main] d.c.d.c.ShipmentApiIntegrationTest       : Started ShipmentApiIntegrationTest in 11.988 seconds (process running for 17.198)
+2026-12-02T18:57:08.559Z  INFO 5340 --- [dispatch-manifest-hub] [           main] d.c.d.s.ShipmentRegistrationService      : Registered shipment afc1f751-705b-4ad7-97c2-598a81c898b4 for manifest 55555555-5555-4555-8555-555555555555 (1 parcels, total 6.27)
+2026-12-02T18:57:09.027Z  INFO 5340 --- [dispatch-manifest-hub] [           main] d.c.d.service.ShipmentQueryService       : Deleted shipment afc1f751-705b-4ad7-97c2-598a81c898b4 and its archived manifest manifests/eeeeeeee-eeee-4eee-8eee-eeeeeeeeeeee/afc1f751-705b-4ad7-97c2-598a81c898b4.json
+2026-12-02T18:57:09.822Z  INFO 5340 --- [dispatch-manifest-hub] [           main] d.c.d.s.ShipmentRegistrationService      : Registered shipment dd99cd6f-2a46-45ea-9ef2-9e385b1989c5 for manifest 11111111-1111-4111-8111-111111111111 (2 parcels, total 16.99)
+2026-12-02T18:57:09.960Z  INFO 5340 --- [dispatch-manifest-hub] [           main] d.c.d.service.ShipmentQueryService       : Deleted shipment dd99cd6f-2a46-45ea-9ef2-9e385b1989c5 and its archived manifest manifests/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa/dd99cd6f-2a46-45ea-9ef2-9e385b1989c5.json
+2026-12-02T18:57:10.466Z  INFO 5340 --- [dispatch-manifest-hub] [           main] d.c.d.s.ShipmentRegistrationService      : Registered shipment da026535-5455-4a57-aea8-b27ae1bee8f9 for manifest 33333333-3333-4333-8333-333333333333 (1 parcels, total 8.25)
+2026-12-02T18:57:10.480Z  INFO 5340 --- [dispatch-manifest-hub] [           main] d.c.d.s.ShipmentRegistrationService      : Duplicate manifest 33333333-3333-4333-8333-333333333333 rejected
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 21.26 s -- in de.campusshop.dispatch.controller.ShipmentApiIntegrationTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jacoco:0.8.12:report (report) @ dispatch-manifest-hub ---
+[INFO] Loading execution data file C:\Users\bbvru\OneDrive - University of Edinburgh\year 3\ILP\CW2 template\submission\source\target\jacoco.exec
+[INFO] Analyzed bundle 'dispatch-manifest-hub' with 40 classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  41.258 s
+[INFO] Finished at: 2026-12-02T18:57:13Z
+[INFO] ------------------------------------------------------------------------

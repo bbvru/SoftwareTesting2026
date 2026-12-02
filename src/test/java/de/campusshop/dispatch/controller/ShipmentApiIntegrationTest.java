@@ -20,6 +20,9 @@ import org.junit.jupiter.params.provider.Arguments;
 import org.junit.jupiter.params.provider.MethodSource;
 import java.util.stream.Stream;
 
+import de.campusshop.dispatch.repository.ManifestArchive;
+import static org.assertj.core.api.Assertions.assertThat;
+
 /**
  * Drives the whole API in-process with the {@code inmemory} profile (in-memory S3 and DynamoDB
  * replacements) and simulated tariffs, so no Docker is needed.
@@ -31,6 +34,9 @@ class ShipmentApiIntegrationTest {
 
     @Autowired
     private MockMvc mvc;
+
+    @Autowired
+    private ManifestArchive archive;   // the in-memory S3 replacement, to check the object directly
 
     @Test
     void healthIsUp() throws Exception {
@@ -172,6 +178,40 @@ class ShipmentApiIntegrationTest {
         mvc.perform(get("/carriers/{id}/shipments", T6_CARRIER))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.length()").value(0));   // nothing was stored
+    }
+
+    // T7 (R10): delete removes the archived manifest too; unknown refs give 404 on every endpoint
+    @Test
+    void deleteRemovesTheArchivedManifestAndUnknownRefsAre404() throws Exception {
+        String body = """
+                {
+                  "manifestNo": "55555555-5555-4555-8555-555555555555",
+                  "carrier": { "carrierId": "eeeeeeee-eeee-4eee-8eee-eeeeeeeeeeee", "name": "Campus Couriers", "contactEmail": "ops@campus-couriers.example" },
+                  "dispatchDate": "2026-11-20",
+                  "parcels": [ { "tariffCode": "TRF-1", "weightKg": 1 } ]
+                }
+                """;
+        String response = mvc.perform(post("/dispatch/manifests").contentType(MediaType.APPLICATION_JSON).content(body))
+                .andExpect(status().isCreated())
+                .andReturn().getResponse().getContentAsString();
+        String ref = JsonPath.read(response, "$.shipmentRef");
+        String key = JsonPath.read(response, "$.manifestKey");
+        assertThat(archive.fetch(key)).isPresent();          // archived after registration
+
+        mvc.perform(delete("/shipments/{ref}", ref)).andExpect(status().isNoContent());
+
+        assertThat(archive.fetch(key)).isEmpty();            // the S3 object itself is gone
+        mvc.perform(get("/shipments/{ref}/manifest", ref))
+                .andExpect(status().isNotFound())
+                .andExpect(jsonPath("$.errorCode").value("SHIPMENT_NOT_FOUND"));
+
+        String unknown = "00000000-0000-4000-8000-000000000000";
+        mvc.perform(get("/shipments/{ref}/manifest", unknown))
+                .andExpect(status().isNotFound())
+                .andExpect(jsonPath("$.errorCode").value("SHIPMENT_NOT_FOUND"));
+        mvc.perform(delete("/shipments/{ref}", unknown))
+                .andExpect(status().isNotFound())
+                .andExpect(jsonPath("$.errorCode").value("SHIPMENT_NOT_FOUND"));
     }
 
 }
