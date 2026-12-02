@@ -1,5 +1,8 @@
 # Defects found
 
-| # | Defect | Requirement | Found by (technique) | Test | Fixed in |
-|---|---|---|---|---|---|
-| D1 | Archived manifest left in S3 when pricing fails after archiving (e.g. a tariff with no baseFee) | R8 | Fault injection (T1); suspected from code reading | `ShipmentRegistrationServiceTest.failureWhilePricingRemovesTheArchivedManifest` | `edf9c5f` (red) → `2341f76` (green) |
+| #  | Defect                                                                                                              | Requirement | Found by (technique)                              | Test                                                                            | Fixed in                             |
+|----|---------------------------------------------------------------------------------------------------------------------|-------------|---------------------------------------------------|---------------------------------------------------------------------------------|--------------------------------------|
+| D1 | Archived manifest left in S3 when pricing fails after archiving (e.g. a tariff with no baseFee)                     | R8          | Fault injection (T1); suspected from code reading | `ShipmentRegistrationServiceTest.failureWhilePricingRemovesTheArchivedManifest` | `edf9c5f` (red) -> `2341f76` (green) |
+| D2 | Concurrent requests with the same manifestNo all pass the duplicate check (59/60 repetitions registered duplicates) | R2, M3      | Concurrency testing (T2)                          | `ConcurrentRegistrationTest`                                                    | `39d59b1` (red) -> `f3b2c97` (green) |
+|----|---------------------------------------------------------------------------------------------------------------------|-------------|---------------------------------------------------|---------------------------------------------------------------------------------|--------------------------------------|
+|----|---------------------------------------------------------------------------------------------------------------------|-------------|---------------------------------------------------|---------------------------------------------------------------------------------|--------------------------------------|
