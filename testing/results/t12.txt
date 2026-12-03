@@ -1,0 +1,7 @@
+T12: run 1 -> UP after 6282 ms
+T12: run 2 -> UP after 5548 ms
+T12: run 3 -> UP after 5470 ms
+T12: run 4 -> UP after 5420 ms
+T12: run 5 -> UP after 5569 ms
+T12: runs=5  min=5420 ms  mean=5658 ms  max=6282 ms
+T12 PASS: slowest start 6282 ms < 90 s
