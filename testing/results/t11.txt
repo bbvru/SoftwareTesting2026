@@ -1,0 +1,6 @@
+T11: waiting for http://localhost:8080/actuator/health ...
+T11: 10 warm-up requests (not measured)
+T11: 100 measured requests
+T11: n=100  mean=49.6 ms  sd=12.3 ms  median=46.1 ms  p95=68.8 ms  max=126.9 ms
+T11: 95% confidence interval for the mean: [47.2, 52.0] ms
+T11 PASS: p95 68.8 ms < 500 ms
