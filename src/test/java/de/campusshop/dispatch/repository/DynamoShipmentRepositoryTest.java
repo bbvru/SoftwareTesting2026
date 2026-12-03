@@ -30,6 +30,10 @@ import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
+import software.amazon.awssdk.services.dynamodb.model.ScanRequest;
+import java.util.List;
+import static org.mockito.Mockito.never;
+
 @ExtendWith(MockitoExtension.class)
 class DynamoShipmentRepositoryTest {
 
@@ -112,5 +116,34 @@ class DynamoShipmentRepositoryTest {
         ArgumentCaptor<DeleteItemRequest> captor = ArgumentCaptor.forClass(DeleteItemRequest.class);
         verify(dynamo).deleteItem(captor.capture());
         assertEquals(item.shipmentRef(), captor.getValue().key().get("shipmentRef").s());
+    }
+
+    // T9 (C3, R9): listByCarrier queries the carrier-dispatch-index, ascending, and never scans
+    @Test
+    void listByCarrierQueriesTheCarrierIndexAscendingAndNeverScans() {
+        Map<String, AttributeValue> stored = Map.of(
+                "shipmentRef", AttributeValue.fromS(item.shipmentRef()),
+                "manifestNo", AttributeValue.fromS(item.manifestNo()),
+                "carrierId", AttributeValue.fromS(item.carrierId()),
+                "dispatchDate", AttributeValue.fromS("2026-11-20"),
+                "registeredAt", AttributeValue.fromS("2026-11-20T09:15:00Z"),
+                "state", AttributeValue.fromS("REGISTERED"),
+                "parcelCount", AttributeValue.fromN("2"),
+                "totalCharge", AttributeValue.fromN("16.99"),
+                "manifestKey", AttributeValue.fromS(item.manifestKey()));
+        // queryPaginator is a default method on the client: let it run for real, so it calls query()
+        when(dynamo.queryPaginator(any(QueryRequest.class))).thenCallRealMethod();
+        when(dynamo.query(any(QueryRequest.class)))
+                .thenReturn(QueryResponse.builder().items(stored).count(1).build());
+
+        List<ShipmentItem> result = repository.listByCarrier(item.carrierId());
+
+        assertEquals(List.of(item), result);
+        ArgumentCaptor<QueryRequest> captor = ArgumentCaptor.forClass(QueryRequest.class);
+        verify(dynamo).query(captor.capture());
+        assertEquals("carrier-dispatch-index", captor.getValue().indexName());
+        assertEquals(item.carrierId(), captor.getValue().expressionAttributeValues().get(":c").s());
+        assertTrue(captor.getValue().scanIndexForward());          // ascending = oldest dispatchDate first
+        verify(dynamo, never()).scan(any(ScanRequest.class));     // C3: never a Scan
     }
 }
