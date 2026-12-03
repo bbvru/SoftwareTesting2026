@@ -214,4 +214,18 @@ class ShipmentApiIntegrationTest {
                 .andExpect(jsonPath("$.errorCode").value("SHIPMENT_NOT_FOUND"));
     }
 
+    // Kills the PIT survivor in ManifestReader.describe: a validation error must say which field is wrong and why
+    @Test
+    void validationErrorNamesTheFieldAndTheProblem() throws Exception {
+        mvc.perform(post("/dispatch/manifests").contentType(MediaType.APPLICATION_JSON).content("""
+                        { "manifestNo": "66666666-6666-4666-8666-666666666666",
+                          "carrier": { "name": "Campus Couriers", "contactEmail": "ops@campus-couriers.example" },
+                          "dispatchDate": "2026-11-20",
+                          "parcels": [ { "tariffCode": "TRF-1", "weightKg": 1 } ] }
+                        """))
+                .andExpect(status().isBadRequest())
+                .andExpect(jsonPath("$.violations[0]").value(org.hamcrest.Matchers.containsString("carrier.carrierId")))
+                .andExpect(jsonPath("$.violations[0]").value(org.hamcrest.Matchers.containsString("must not be blank")));
+    }
+
 }

@@ -94,6 +94,42 @@
                     </execution>
                 </executions>
             </plugin>
+            <plugin>
+                <groupId>org.pitest</groupId>
+                <artifactId>pitest-maven</artifactId>
+                <version>1.17.1</version>
+                <dependencies>
+                    <dependency>
+                        <groupId>org.pitest</groupId>
+                        <artifactId>pitest-junit5-plugin</artifactId>
+                        <version>1.2.1</version>
+                    </dependency>
+                </dependencies>
+                <configuration>
+                    <targetClasses>
+                        <param>de.campusshop.dispatch.service.*</param>
+                        <param>de.campusshop.dispatch.mapper.*</param>
+                        <param>de.campusshop.dispatch.client.RestTariffClient</param>
+                    </targetClasses>
+                    <targetTests>
+                        <param>de.campusshop.dispatch.*</param>
+                    </targetTests>
+                    <!-- slow timing / multi-threaded tests: run separately, not per mutant -->
+                    <excludedTestClasses>
+                        <param>de.campusshop.dispatch.service.TariffHangTimingTest</param>
+                        <param>de.campusshop.dispatch.service.ConcurrentRegistrationTest</param>
+                    </excludedTestClasses>
+                    <jvmArgs>
+                        <value>-XX:+EnableDynamicAgentLoading</value>
+                        <value>-Dnet.bytebuddy.experimental=true</value>
+                    </jvmArgs>
+                    <timestampedReports>false</timestampedReports>
+                    <outputFormats>
+                        <param>HTML</param>
+                        <param>CSV</param>
+                    </outputFormats>
+                </configuration>
+            </plugin>
         </plugins>
     </build>
 </project>
