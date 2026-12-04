@@ -17,7 +17,8 @@ public class ChargeCalculator {
     public BigDecimal charge(Tariff tariff, BigDecimal weightKg) {
        BigDecimal beforeSurcharge = tariff.baseFee().add(tariff.pricePerKg().multiply(weightKg));
        BigDecimal surcharge = tariff.fuelSurchargeRate().add(BigDecimal.ONE);
-       return beforeSurcharge.multiply(surcharge).setScale(2, RoundingMode.HALF_UP);
+       //return beforeSurcharge.multiply(surcharge).setScale(2, RoundingMode.HALF_UP);
+        return beforeSurcharge.multiply(surcharge).setScale(2, RoundingMode.HALF_DOWN);
     }
 }
 
